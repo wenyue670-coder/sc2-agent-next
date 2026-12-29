@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="66" viewBox="0 0 428 66" role="img" aria-labelledby="title">
+  <title id="title">下载 Windows 一键启动包 · x64 · 59.6 MB</title>
+  <rect x="0.5" y="0.5" width="427" height="65" rx="12" fill="#0c202f" stroke="#2ba9ac"/>
+  <path d="M12 1H305V65H12A11 11 0 0 1 1 54V12A11 11 0 0 1 12 1Z" fill="#5eefe6"/>
+  <path d="M34 19V37M25 29L34 38L43 29M21 40V44Q21 47 24 47H44Q47 47 47 44V40" fill="none" stroke="#0c202f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" text-anchor="middle" font-weight="700">
+    <text x="176" y="40" fill="#0c202f" font-size="20">下载 Windows 一键启动包</text>
+    <text x="366" y="28" fill="#f5ffff" font-size="16">x64 · ZIP</text>
+    <text x="366" y="49" fill="#88e9e3" font-size="14" font-weight="500">59.6 MB</text>
+  </g>
+</svg>

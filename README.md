@@ -2,6 +2,12 @@
 
 **《星际争霸 II》本地指挥台。** 引擎负责运营和进攻，你可以接管小队、用中文下令，或让大模型参与决策。
 
+[![下载 Windows 一键启动包（64 位，59.6 MB）](docs/media/download-windows.svg)](https://github.com/wenyue670-coder/sc2-agent-next/releases/download/v0.2.0a3/SC2-Agent-Next-0.2.0a3-Win64.zip)
+
+**[直接下载 ZIP](https://github.com/wenyue670-coder/sc2-agent-next/releases/download/v0.2.0a3/SC2-Agent-Next-0.2.0a3-Win64.zip)**　·　Windows 10 / 11 x64　·　[v0.2.0a3 预览版说明与校验值](https://github.com/wenyue670-coder/sc2-agent-next/releases/tag/v0.2.0a3)
+
+准备好《星际争霸 II》和一张本地 1v1 地图。右键 ZIP 选「全部解压」，双击 `SC2 Agent Next.exe`，浏览器会自动打开指挥中心。**无需另装 Python，本地对局无需 API 密钥。**
+
 [安装](#安装) · [第一局](#开始第一局) · [指挥中心](docs/COMMAND.md) · [模型](#模型可选) · [实战对照](docs/MATCHES.md) · [架构](docs/ARCHITECTURE.md)
 
 [![SC2 Agent Next 实战演示。人族对阵困难虫族，点击下载一分钟实战视频](docs/media/cover.jpg)](https://github.com/wenyue670-coder/sc2-agent-next/raw/refs/heads/main/docs/media/demo.mp4)
@@ -36,6 +42,16 @@ SC2 Agent Next is a local StarCraft II command center for matches against the bu
 
 ## 安装
 
+### Windows 一键启动包
+
+1. 用战网更新《星际争霸 II》，正常启动一次后退出。把解压好的 1v1 地图（`.SC2Map`）放到游戏安装目录下的 `Maps` 文件夹。
+2. [下载 Win64 压缩包](https://github.com/wenyue670-coder/sc2-agent-next/releases/download/v0.2.0a3/SC2-Agent-Next-0.2.0a3-Win64.zip)并全部解压。保留同级的 `runtime` 文件夹，双击 `SC2 Agent Next.exe`。若找不到游戏，选择包含 `Versions` 和 `Support64` 的安装目录。
+3. 等浏览器自动打开，直接跳到[开始第一局](#开始第一局)。误关网页时可以在启动器里点「打开指挥中心」。
+
+启动器需要 .NET Framework 4.8，尚未进行代码签名，Windows 可能提示未知发布者。包内不含游戏、地图或独立桌面 HUD。
+
+### 从源码运行
+
 推荐 Windows、PowerShell 7.4+、CPython 3.12。实战需要玩家自己的 SC2 客户端和本机可用的 1v1 地图。仓库中的游戏画面仅用于演示，不含客户端、地图包、原生贴图或游戏回放文件。基础运行不要求 API 密钥。
 
 在解压后的项目根目录运行以下 PowerShell 命令。若使用 Git，请先进入克隆得到的目录。
@@ -52,25 +68,26 @@ py -3.12 -m venv .venv
 .\browser\command_runtime\launch.ps1 -PlanOnly
 ```
 
-第二条命令只检查启动参数和本地文件。地图与客户端能否完成开局仍需实测。
-
-## 开始第一局
-
-1. 先关闭已开的游戏客户端。在上面的 PowerShell 窗口执行下方启动命令，保持终端开启。
-2. 打开[新版指挥中心](http://127.0.0.1:8000/static/command/index.html)，选择「对局管理」。默认预选 AcropolisLE，若本机没有这张图，选择已安装的标准 1v1 地图。
-3. 用人族对阵电脑虫族，保留「持续步兵进攻」和「自动运营」。点击「启动对局」，等游戏时钟和资源数值更新。
-4. 在「原生」和「战术图」之间切换。收到有效的本局画面后可查看玩家视角。镜头暂不可用时仍可使用战术图。
-5. 通过「对局管理」停止对局。结束使用时退出本地服务，等启动脚本完成清理。
+第二条命令只检查启动参数和本地文件。确认无误后，先关闭已开的游戏客户端，执行以下命令并保持终端开启。
 
 ```powershell
 .\browser\command_runtime\launch.ps1 -Difficulty medium
 ```
 
+用默认端口从源码启动时，打开[新版指挥中心](http://127.0.0.1:8000/static/command/index.html)。一键启动包遇到端口占用会自动换端口，请使用启动器打开的页面。
+
+## 开始第一局
+
+1. 在指挥中心选择「对局管理」。默认预选 Acropolis LE，若本机没有这张图，选择已安装的标准 1v1 地图。
+2. 用人族对阵电脑虫族，保留「持续步兵进攻」和「自动运营」。点击「启动对局」，等游戏时钟和资源数值更新。
+3. 在「原生」和「战术图」之间切换。收到有效的本局画面后可查看玩家视角。镜头暂不可用时仍可使用战术图。
+4. 换局时在「对局管理」里点「停止对局」。结束使用时，在启动器里点「停止服务」。从源码运行的用户请退出本地服务，等启动脚本完成清理。
+
 [经典 SC2 指挥舱](http://127.0.0.1:8000/) 和 [HUD](http://127.0.0.1:8000/hud) 仍然可用。它们与新页面控制同一局，建议仅用一个页面发令。经典桌面入口的安装见[本机使用说明](docs/LOCAL_PLAY.md)。
 
 ## 模型可选
 
-打开[连接设置](http://127.0.0.1:8000/setup)，填写兼容接口的服务地址、模型名和密钥，保存后重启。也可以用进程环境变量 `OPENAI_BASE_URL`、`LLM_MODEL` 和 `OPENAI_API_KEY`。不要把密钥写进源码或问题报告。
+一键启动包可在启动器中打开「模型设置」。从源码按默认端口启动时，打开[连接设置](http://127.0.0.1:8000/setup)，填写兼容接口的服务地址、模型名和密钥，保存后重启。也可以用进程环境变量 `OPENAI_BASE_URL`、`LLM_MODEL` 和 `OPENAI_API_KEY`。不要把密钥写进源码或问题报告。
 
 启用外部模型会将相关指挥文本、战况摘要或候选项发送给选定服务，可能产生费用。自动委托需要在页面上确认开启。战况变化时，引擎可拒绝过时建议。详见[界面与回退](docs/COMMAND.md)和[隐私说明](SECURITY.md)。
 
