@@ -4,9 +4,9 @@
 
 [安装](#安装) · [第一局](#开始第一局) · [指挥中心](docs/COMMAND.md) · [模型](#模型可选) · [实战对照](docs/MATCHES.md) · [架构](docs/ARCHITECTURE.md)
 
-[![SC2 Agent Next 实战演示。人族对阵困难虫族，点击查看一分钟视频](docs/media/cover.jpg)](docs/media/demo.mp4)
+[![SC2 Agent Next 实战演示。人族对阵困难虫族，点击下载一分钟实战视频](docs/media/cover.jpg)](https://github.com/wenyue670-coder/sc2-agent-next/raw/refs/heads/main/docs/media/demo.mp4)
 
-**[观看实战 · 1 分钟](docs/media/demo.mp4)**　`00:15` 接敌后撤　`00:20` 战术图　`00:31` 调整兵种　`00:46` 攻入主矿
+**[下载 1 分钟实战 · MP4 · 8.84 MiB](https://github.com/wenyue670-coder/sc2-agent-next/raw/refs/heads/main/docs/media/demo.mp4)**　`00:15` 接敌后撤　`00:20` 战术图　`00:31` 调整兵种　`00:46` 攻入主矿
 
 **游戏时间 03:47**，第一波步兵在虫族基地外遇阻。引擎下令撤退，把下一波的集结目标从 8 人提高到 13 人。第二次后撤后，兵营继续补兵，重工厂优先出坦克。人族在 **09:30** 获胜。
 
