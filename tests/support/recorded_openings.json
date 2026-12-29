@@ -1,0 +1,326 @@
+[
+  {
+    "id": "N101",
+    "ms": 4094,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "这盘我想攀科技树的，先把挣钱那摊子铺开。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"经\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "N102",
+    "ms": 3838,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "速度整点家底，后面咱耗得起。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"经\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "N103",
+    "ms": 6841,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "矿线给我盘活喽，先别拿命换血。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"经\",\"先别拿命换血\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "N104",
+    "ms": 4895,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "这局探路勤快些，别老等人敲门才知道。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"侦\",\"别老等人敲门才知道\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "N105",
+    "ms": 8608,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "哎咱得有点儿情报差啊，他起啥楼我都想晓得。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"侦\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "N106",
+    "ms": 7277,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "对面去哪儿了我心里得有谱，麻烦你多开开眼。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"侦\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "N107",
+    "ms": 6967,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "自家篱笆扎紧，干活那帮可经不起折腾。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"守\",\"干活那帮可经不起折腾\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "N108",
+    "ms": 5668,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "就一件事，替我护着挖矿的兄弟们。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"守\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "N109",
+    "ms": 4241,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "我怕他摸进来偷鸡，咱先守住这片儿。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"守\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "N110",
+    "ms": 7300,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "得让他到处救火，能咬一口是一口。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"压\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "N111",
+    "ms": 4191,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "多给对面找点麻烦，看见大部队就撤。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"压\",\"看见大部队就撤\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "N112",
+    "ms": 4803,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "这回主动出点难题给人家，等我喊行才出门。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"压\",\"等我喊行才出门\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "H01",
+    "ms": 3550,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "这把走富矿流，先把腰包撑鼓。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"经\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "H02",
+    "ms": 4571,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "地图得给我点亮喽，我可不爱开盲盒。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"侦\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "H03",
+    "ms": 4891,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "别让对面舒服地攒兵，逮空就去刮他一下。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"压\",\"逮空就去刮他一下\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "H04",
+    "ms": 5002,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "看好咱挖矿那帮人最重要，顺便多搞点情报。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"守侦\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "H05",
+    "ms": 7079,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "先让采矿转起来，防守放第二，除非我喊冲否则别出门。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"经守\",\"除非我喊冲否则别出门\"]]]",
+    "kind": "whole"
+  },
+  {
+    "id": "T36",
+    "ms": 4911,
+    "prompt": [
+      {
+        "i": 1,
+        "say": "这盘先发展经济，也要保证侦察，没我的口令不能压出去。",
+        "current": "",
+        "plans": [],
+        "roles": {},
+        "human": [],
+        "alarm": false,
+        "selected": 0
+      }
+    ],
+    "raw": "[[1,[\"open\",\"经侦\",\"没我的口令不能压出去\"]]]",
+    "kind": "whole"
+  }
+]

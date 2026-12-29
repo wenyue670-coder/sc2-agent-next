@@ -1,0 +1,2156 @@
+[
+  {
+    "name": "adaptive-01@80.893",
+    "source": "artifacts/depot-resolution-20261024-200852/adaptive-01/native-placement.jsonl",
+    "error": "SC2 \u62d2\u7edd\u6267\u884c 319\uff1a208",
+    "placement": [
+      29.0,
+      140.0
+    ],
+    "requested_target": [
+      36.5,
+      141.5
+    ],
+    "builder": {
+      "tag": 4350017537,
+      "type": "SCV",
+      "pos": [
+        27.37353515625,
+        139.327880859375
+      ],
+      "radius": 0.375,
+      "progress": 1.0,
+      "orders": [
+        {
+          "ability": 3666,
+          "target": 4315152385
+        }
+      ]
+    },
+    "nearby": [
+      {
+        "tag": 4352638978,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          31.0,
+          142.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4358144001,
+        "type": "BARRACKS",
+        "pos": [
+          38.5,
+          139.5
+        ],
+        "radius": 1.8125,
+        "progress": 0.8451923131942749,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4348444673,
+        "type": "COMMANDCENTER",
+        "pos": [
+          33.5,
+          138.5
+        ],
+        "radius": 2.75,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 524,
+            "target": 0
+          }
+        ],
+        "group": "structure"
+      },
+      {
+        "tag": 4302307329,
+        "type": "LABMINERALFIELD750",
+        "pos": [
+          28.0,
+          143.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4304666625,
+        "type": "LABMINERALFIELD",
+        "pos": [
+          27.0,
+          138.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4316725249,
+        "type": "LABMINERALFIELD",
+        "pos": [
+          27.0,
+          140.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4319084545,
+        "type": "LABMINERALFIELD750",
+        "pos": [
+          33.0,
+          145.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4315152385,
+        "type": "LABMINERALFIELD750",
+        "pos": [
+          26.0,
+          139.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4324589569,
+        "type": "LABMINERALFIELD",
+        "pos": [
+          34.0,
+          144.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4304404481,
+        "type": "LABMINERALFIELD750",
+        "pos": [
+          27.0,
+          142.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4332716033,
+        "type": "LABMINERALFIELD",
+        "pos": [
+          31.0,
+          144.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4303355905,
+        "type": "SPACEPLATFORMGEYSER",
+        "pos": [
+          37.5,
+          145.5
+        ],
+        "radius": 1.5,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4323540993,
+        "type": "SPACEPLATFORMGEYSER",
+        "pos": [
+          26.5,
+          135.5
+        ],
+        "radius": 1.5,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4360503297,
+        "type": "SCV",
+        "pos": [
+          28.306396484375,
+          141.824462890625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4304404481
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4348706817,
+        "type": "SCV",
+        "pos": [
+          32.044677734375,
+          142.935546875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4332716033
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4349231105,
+        "type": "SCV",
+        "pos": [
+          30.780517578125,
+          140.173828125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4351590401,
+        "type": "SCV",
+        "pos": [
+          29.99755859375,
+          139.577880859375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4351328257,
+        "type": "SCV",
+        "pos": [
+          29.36962890625,
+          143.4384765625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 0
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4358930434,
+        "type": "SCV",
+        "pos": [
+          28.680419921875,
+          142.656494140625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4302307329
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4350279681,
+        "type": "SCV",
+        "pos": [
+          33.866455078125,
+          142.91455078125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4324589569
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4356571137,
+        "type": "SCV",
+        "pos": [
+          28.23193359375,
+          139.228515625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4357881857,
+        "type": "SCV",
+        "pos": [
+          38.5,
+          140.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 321,
+            "target": [
+              38.5,
+              139.5
+            ]
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4350803969,
+        "type": "SCV",
+        "pos": [
+          28.379150390625,
+          138.5087890625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4349755393,
+        "type": "SCV",
+        "pos": [
+          31.56689453125,
+          143.660888671875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 0
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4349493249,
+        "type": "SCV",
+        "pos": [
+          32.783203125,
+          143.632080078125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4352376835,
+        "type": "SCV",
+        "pos": [
+          33.928466796875,
+          143.665283203125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4324589569
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4351066113,
+        "type": "SCV",
+        "pos": [
+          28.248046875,
+          141.731689453125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4304404481
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4350541825,
+        "type": "SCV",
+        "pos": [
+          32.6875,
+          144.6318359375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4319084545
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4348968961,
+        "type": "SCV",
+        "pos": [
+          28.36474609375,
+          140.076904296875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4316725249
+          }
+        ],
+        "group": "unit"
+      }
+    ]
+  },
+  {
+    "name": "adaptive-02@250.0",
+    "source": "artifacts/depot-resolution-20261024-200852/adaptive-02/native-placement.jsonl",
+    "error": "SC2 \u62d2\u7edd\u6267\u884c 319\uff1a44",
+    "placement": [
+      146.0,
+      35.0
+    ],
+    "requested_target": [
+      145.5,
+      36.5
+    ],
+    "builder": {
+      "tag": 4350017537,
+      "type": "SCV",
+      "pos": [
+        146.987060546875,
+        33.971923828125
+      ],
+      "radius": 0.375,
+      "progress": 1.0,
+      "orders": [
+        {
+          "ability": 3666,
+          "target": 4303618049
+        }
+      ]
+    },
+    "nearby": [
+      {
+        "tag": 4365484033,
+        "type": "BARRACKS",
+        "pos": [
+          151.5,
+          30.5
+        ],
+        "radius": 1.8125,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 560,
+            "target": 0
+          }
+        ],
+        "group": "structure"
+      },
+      {
+        "tag": 4365746178,
+        "type": "BARRACKS",
+        "pos": [
+          149.5,
+          40.5
+        ],
+        "radius": 1.8125,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 560,
+            "target": 0
+          }
+        ],
+        "group": "structure"
+      },
+      {
+        "tag": 4359454721,
+        "type": "BARRACKS",
+        "pos": [
+          141.5,
+          40.5
+        ],
+        "radius": 1.8125,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 560,
+            "target": 0
+          }
+        ],
+        "group": "structure"
+      },
+      {
+        "tag": 4360765441,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          146.0,
+          31.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4363124738,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          146.0,
+          29.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4348444673,
+        "type": "COMMANDCENTER",
+        "pos": [
+          142.5,
+          33.5
+        ],
+        "radius": 2.75,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 524,
+            "target": 0
+          }
+        ],
+        "group": "structure"
+      },
+      {
+        "tag": 4352114690,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          142.0,
+          29.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4364173314,
+        "type": "REFINERY",
+        "pos": [
+          149.5,
+          36.5
+        ],
+        "radius": 1.6875,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4369940481,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          146.0,
+          33.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4358144001,
+        "type": "BARRACKS",
+        "pos": [
+          145.5,
+          38.5
+        ],
+        "radius": 1.8125,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 560,
+            "target": 0
+          }
+        ],
+        "group": "structure"
+      },
+      {
+        "tag": 4319346689,
+        "type": "LABMINERALFIELD750",
+        "pos": [
+          150.0,
+          32.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4308860929,
+        "type": "LABMINERALFIELD",
+        "pos": [
+          149.0,
+          33.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4307550209,
+        "type": "LABMINERALFIELD",
+        "pos": [
+          145.0,
+          27.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4297326593,
+        "type": "LABMINERALFIELD",
+        "pos": [
+          142.0,
+          27.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4299423745,
+        "type": "LABMINERALFIELD750",
+        "pos": [
+          143.0,
+          26.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4311220225,
+        "type": "LABMINERALFIELD750",
+        "pos": [
+          148.0,
+          28.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4299161601,
+        "type": "LABMINERALFIELD750",
+        "pos": [
+          149.0,
+          29.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4303618049,
+        "type": "LABMINERALFIELD",
+        "pos": [
+          149.0,
+          31.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4316463105,
+        "type": "SPACEPLATFORMGEYSER",
+        "pos": [
+          149.5,
+          36.5
+        ],
+        "radius": 1.5,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4327735297,
+        "type": "SPACEPLATFORMGEYSER",
+        "pos": [
+          138.5,
+          26.5
+        ],
+        "radius": 1.5,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4367581188,
+        "type": "MARINE",
+        "pos": [
+          149.5,
+          38.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4370989058,
+        "type": "MARINE",
+        "pos": [
+          142.925048828125,
+          38.894775390625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4357357569,
+        "type": "SCV",
+        "pos": [
+          148.06591796875,
+          32.5068359375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4349493249,
+        "type": "SCV",
+        "pos": [
+          143.727294921875,
+          30.5546875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4366270466,
+        "type": "MARINE",
+        "pos": [
+          145.5,
+          36.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4368629762,
+        "type": "MARINE",
+        "pos": [
+          146.221923828125,
+          36.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4350279681,
+        "type": "SCV",
+        "pos": [
+          147.694091796875,
+          35.58251953125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4364173314
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4359192577,
+        "type": "SCV",
+        "pos": [
+          148.2109375,
+          30.363525390625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4299161601
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4369154050,
+        "type": "MARINE",
+        "pos": [
+          141.5,
+          38.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4351590401,
+        "type": "SCV",
+        "pos": [
+          148.665771484375,
+          32.6328125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4319346689
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4359716866,
+        "type": "SCV",
+        "pos": [
+          148.197509765625,
+          32.37158203125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4303618049
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4350803969,
+        "type": "SCV",
+        "pos": [
+          143.314453125,
+          27.353515625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4299423745
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4348968961,
+        "type": "SCV",
+        "pos": [
+          143.3203125,
+          27.369873046875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4299423745
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4370726914,
+        "type": "MARINE",
+        "pos": [
+          152.221923828125,
+          28.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4370202625,
+        "type": "MARINE",
+        "pos": [
+          144.77783203125,
+          36.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4362600452,
+        "type": "MARINE",
+        "pos": [
+          140.77783203125,
+          38.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4350541825,
+        "type": "SCV",
+        "pos": [
+          140.91357421875,
+          26.62158203125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4311220225
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4354211842,
+        "type": "SCV",
+        "pos": [
+          143.197509765625,
+          28.25927734375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4297326593
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4348706817,
+        "type": "SCV",
+        "pos": [
+          146.586669921875,
+          34.26904296875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4311220225
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4356571137,
+        "type": "SCV",
+        "pos": [
+          145.70068359375,
+          34.27880859375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4357881857,
+        "type": "SCV",
+        "pos": [
+          143.08642578125,
+          30.56884765625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4299423745
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4356308995,
+        "type": "SCV",
+        "pos": [
+          147.0546875,
+          33.9208984375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4299161601
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4351066113,
+        "type": "SCV",
+        "pos": [
+          145.272705078125,
+          34.77685546875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4361551876,
+        "type": "MARINE",
+        "pos": [
+          146.925048828125,
+          36.894775390625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4370464769,
+        "type": "MARINE",
+        "pos": [
+          151.5,
+          28.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4361814017,
+        "type": "SCV",
+        "pos": [
+          148.65625,
+          32.638427734375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4319346689
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4372037634,
+        "type": "MARINE",
+        "pos": [
+          144.07470703125,
+          36.89501953125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4351328257,
+        "type": "SCV",
+        "pos": [
+          147.5908203125,
+          31.4658203125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4368105474,
+        "type": "MARINE",
+        "pos": [
+          142.221923828125,
+          38.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4349755393,
+        "type": "SCV",
+        "pos": [
+          143.30126953125,
+          29.42138671875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      }
+    ]
+  },
+  {
+    "name": "adaptive-02@442.5",
+    "source": "artifacts/depot-resolution-20261024-200852/adaptive-02/native-placement.jsonl",
+    "error": "SC2 \u62d2\u7edd\u6267\u884c 319\uff1a208",
+    "placement": [
+      142.0,
+      37.0
+    ],
+    "requested_target": [
+      145.5,
+      36.5
+    ],
+    "builder": {
+      "tag": 4351066113,
+      "type": "SCV",
+      "pos": [
+        147.634521484375,
+        36.41259765625
+      ],
+      "radius": 0.375,
+      "progress": 1.0,
+      "orders": [
+        {
+          "ability": 3666,
+          "target": 4364173314
+        }
+      ]
+    },
+    "nearby": [
+      {
+        "tag": 4365746178,
+        "type": "BARRACKS",
+        "pos": [
+          149.5,
+          40.5
+        ],
+        "radius": 1.8125,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 560,
+            "target": 0
+          }
+        ],
+        "group": "structure"
+      },
+      {
+        "tag": 4371251202,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          146.0,
+          35.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4359454721,
+        "type": "BARRACKS",
+        "pos": [
+          141.5,
+          40.5
+        ],
+        "radius": 1.8125,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 560,
+            "target": 0
+          }
+        ],
+        "group": "structure"
+      },
+      {
+        "tag": 4377018370,
+        "type": "BARRACKSTECHLAB",
+        "pos": [
+          152.0,
+          40.0
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4375445505,
+        "type": "BARRACKSTECHLAB",
+        "pos": [
+          154.0,
+          30.0
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4372561923,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          152.0,
+          35.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4348444673,
+        "type": "COMMANDCENTER",
+        "pos": [
+          142.5,
+          33.5
+        ],
+        "radius": 2.75,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4358144001,
+        "type": "BARRACKS",
+        "pos": [
+          145.5,
+          38.5
+        ],
+        "radius": 1.8125,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 560,
+            "target": 0
+          }
+        ],
+        "group": "structure"
+      },
+      {
+        "tag": 4365221890,
+        "type": "BARRACKS",
+        "pos": [
+          137.5,
+          34.5
+        ],
+        "radius": 1.8125,
+        "progress": 0.3153846263885498,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4352376836,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          146.0,
+          41.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4360765441,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          146.0,
+          31.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4369940481,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          146.0,
+          33.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4377804801,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          152.0,
+          33.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4365484033,
+        "type": "BARRACKS",
+        "pos": [
+          151.5,
+          30.5
+        ],
+        "radius": 1.8125,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 560,
+            "target": 0
+          }
+        ],
+        "group": "structure"
+      },
+      {
+        "tag": 4364173314,
+        "type": "REFINERY",
+        "pos": [
+          149.5,
+          36.5
+        ],
+        "radius": 1.6875,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4352114690,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          142.0,
+          29.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4363124738,
+        "type": "SUPPLYDEPOT",
+        "pos": [
+          146.0,
+          29.0
+        ],
+        "radius": 1.25,
+        "progress": 1.0,
+        "orders": [],
+        "group": "structure"
+      },
+      {
+        "tag": 4299161601,
+        "type": "LABMINERALFIELD750",
+        "pos": [
+          149.0,
+          29.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4297326593,
+        "type": "LABMINERALFIELD",
+        "pos": [
+          142.0,
+          27.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4308860929,
+        "type": "LABMINERALFIELD",
+        "pos": [
+          149.0,
+          33.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4319346689,
+        "type": "LABMINERALFIELD750",
+        "pos": [
+          150.0,
+          32.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4311220225,
+        "type": "LABMINERALFIELD750",
+        "pos": [
+          148.0,
+          28.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4303618049,
+        "type": "LABMINERALFIELD",
+        "pos": [
+          149.0,
+          31.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4307550209,
+        "type": "LABMINERALFIELD",
+        "pos": [
+          145.0,
+          27.5
+        ],
+        "radius": 1.125,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4316463105,
+        "type": "SPACEPLATFORMGEYSER",
+        "pos": [
+          149.5,
+          36.5
+        ],
+        "radius": 1.5,
+        "progress": 1.0,
+        "orders": [],
+        "group": "resource"
+      },
+      {
+        "tag": 4357881857,
+        "type": "SCV",
+        "pos": [
+          147.552001953125,
+          33.492919921875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4299161601
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4351328257,
+        "type": "SCV",
+        "pos": [
+          148.20556640625,
+          30.364501953125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4299161601
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4376231938,
+        "type": "MARAUDER",
+        "pos": [
+          150.424560546875,
+          38.4375
+        ],
+        "radius": 0.5625,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4348968961,
+        "type": "SCV",
+        "pos": [
+          143.19775390625,
+          28.26220703125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4297326593
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4349231105,
+        "type": "SCV",
+        "pos": [
+          145.701416015625,
+          36.2919921875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4369678341,
+        "type": "MARAUDER",
+        "pos": [
+          148.5751953125,
+          38.4375
+        ],
+        "radius": 0.5625,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4367319045,
+        "type": "MARINE",
+        "pos": [
+          145.91259765625,
+          36.3125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4372299779,
+        "type": "MARINE",
+        "pos": [
+          142.221923828125,
+          38.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4377280514,
+        "type": "MARINE",
+        "pos": [
+          143.375,
+          39.489013671875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4350803969,
+        "type": "SCV",
+        "pos": [
+          143.203125,
+          28.2880859375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4366008325,
+        "type": "MARAUDER",
+        "pos": [
+          149.4375,
+          30.3125
+        ],
+        "radius": 0.5625,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4361814017,
+        "type": "SCV",
+        "pos": [
+          148.073974609375,
+          34.636474609375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4376494082,
+        "type": "MARINE",
+        "pos": [
+          141.5,
+          38.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4355522562,
+        "type": "MARINE",
+        "pos": [
+          147.625,
+          41.07763671875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4350541825,
+        "type": "SCV",
+        "pos": [
+          138.625,
+          35.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 321,
+            "target": [
+              137.5,
+              34.5
+            ]
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4358930436,
+        "type": "MARAUDER",
+        "pos": [
+          147.4375,
+          40.19189453125
+        ],
+        "radius": 0.5625,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4374134785,
+        "type": "SCV",
+        "pos": [
+          147.590087890625,
+          30.646240234375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4311220225
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4359192577,
+        "type": "SCV",
+        "pos": [
+          144.542724609375,
+          35.52587890625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4308860929
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4373610507,
+        "type": "MARINE",
+        "pos": [
+          147.12060546875,
+          36.975830078125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4378853381,
+        "type": "MARINE",
+        "pos": [
+          140.07470703125,
+          38.89501953125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4375707656,
+        "type": "MARINE",
+        "pos": [
+          142.925048828125,
+          38.894775390625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4354211842,
+        "type": "SCV",
+        "pos": [
+          143.30859375,
+          29.51708984375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4311220225
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4350279681,
+        "type": "SCV",
+        "pos": [
+          146.169189453125,
+          36.2958984375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4364435458,
+        "type": "MARAUDER",
+        "pos": [
+          152.57861328125,
+          28.4375
+        ],
+        "radius": 0.5625,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4350017537,
+        "type": "SCV",
+        "pos": [
+          145.123046875,
+          36.066162109375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4319346689
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4367581191,
+        "type": "MARINE",
+        "pos": [
+          153.375,
+          31.366455078125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4356571137,
+        "type": "SCV",
+        "pos": [
+          148.2919921875,
+          34.369873046875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4308860929
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4357357569,
+        "type": "SCV",
+        "pos": [
+          150.322265625,
+          33.387451171875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3667,
+            "target": 4348444673
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4371775491,
+        "type": "MARAUDER",
+        "pos": [
+          147.64501953125,
+          39.059814453125
+        ],
+        "radius": 0.5625,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4375969794,
+        "type": "MARINE",
+        "pos": [
+          149.5,
+          38.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4364959750,
+        "type": "MARINE",
+        "pos": [
+          140.77783203125,
+          38.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4348706817,
+        "type": "SCV",
+        "pos": [
+          144.642578125,
+          28.355224609375
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4307550209
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4351590401,
+        "type": "SCV",
+        "pos": [
+          146.207275390625,
+          36.34228515625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4364173314
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4354473986,
+        "type": "MARAUDER",
+        "pos": [
+          150.421142578125,
+          28.4375
+        ],
+        "radius": 0.5625,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4349755393,
+        "type": "SCV",
+        "pos": [
+          148.201416015625,
+          32.37353515625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4303618049
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4367843330,
+        "type": "MARINE",
+        "pos": [
+          144.489013671875,
+          36.625
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4356308995,
+        "type": "SCV",
+        "pos": [
+          150.323974609375,
+          33.360107421875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4319346689
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4370989060,
+        "type": "MARAUDER",
+        "pos": [
+          151.5,
+          28.4375
+        ],
+        "radius": 0.5625,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4349493249,
+        "type": "SCV",
+        "pos": [
+          143.697509765625,
+          30.626953125
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [
+          {
+            "ability": 3666,
+            "target": 4307550209
+          }
+        ],
+        "group": "unit"
+      },
+      {
+        "tag": 4367056899,
+        "type": "MARINE",
+        "pos": [
+          146.493896484375,
+          36.6875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      },
+      {
+        "tag": 4362338306,
+        "type": "MARINE",
+        "pos": [
+          145.22705078125,
+          36.63671875
+        ],
+        "radius": 0.375,
+        "progress": 1.0,
+        "orders": [],
+        "group": "unit"
+      }
+    ]
+  }
+]

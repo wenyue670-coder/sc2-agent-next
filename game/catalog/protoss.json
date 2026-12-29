@@ -1,0 +1,1429 @@
+{
+  "catalog_schema_version": 1,
+  "race": "protoss",
+  "units": [
+    {
+      "id": "protoss/probe",
+      "kind": "worker",
+      "sc2_name": "PROBE",
+      "display_name_zh": "探机",
+      "description_zh": "星灵基础工人，负责采集与建造。",
+      "aliases_zh": [
+        "农民",
+        "探针"
+      ],
+      "roles": [
+        "worker"
+      ],
+      "capabilities": [
+        "build",
+        "gather",
+        "gather_gas"
+      ],
+      "tags": [
+        "light",
+        "mechanical",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 0
+      },
+      "supply_cost": 1,
+      "build_time": 12,
+      "produced_by": [
+        "protoss/nexus"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "NEXUSTRAIN_PROBE"
+    },
+    {
+      "id": "protoss/zealot",
+      "kind": "army",
+      "sc2_name": "ZEALOT",
+      "display_name_zh": "狂热者",
+      "description_zh": "星灵基础近战单位。",
+      "aliases_zh": [
+        "叉叉",
+        "狂徒"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 0
+      },
+      "supply_cost": 2,
+      "build_time": 27,
+      "produced_by": [
+        "protoss/gateway"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "GATEWAYTRAIN_ZEALOT"
+    },
+    {
+      "id": "protoss/stalker",
+      "kind": "army",
+      "sc2_name": "STALKER",
+      "display_name_zh": "追猎者",
+      "description_zh": "星灵远程单位，可闪烁。",
+      "aliases_zh": [
+        "追猎"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "ground",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 125,
+        "vespene": 50
+      },
+      "supply_cost": 2,
+      "build_time": 28,
+      "produced_by": [
+        "protoss/gateway"
+      ],
+      "requires": [
+        "protoss/cybernetics_core"
+      ],
+      "requires_addon": null,
+      "production_ability": "GATEWAYTRAIN_STALKER"
+    },
+    {
+      "id": "protoss/adept",
+      "kind": "army",
+      "sc2_name": "ADEPT",
+      "display_name_zh": "使徒",
+      "description_zh": "星灵远程单位，可投射虚影。",
+      "aliases_zh": [
+        "使徒"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 25
+      },
+      "supply_cost": 2,
+      "build_time": 30,
+      "produced_by": [
+        "protoss/gateway"
+      ],
+      "requires": [
+        "protoss/cybernetics_core"
+      ],
+      "requires_addon": null,
+      "production_ability": "TRAIN_ADEPT"
+    },
+    {
+      "id": "protoss/sentry",
+      "kind": "army",
+      "sc2_name": "SENTRY",
+      "display_name_zh": "哨兵",
+      "description_zh": "星灵施法单位，可放力场和护盾。",
+      "aliases_zh": [
+        "哨兵"
+      ],
+      "roles": [
+        "army",
+        "caster"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 100
+      },
+      "supply_cost": 2,
+      "build_time": 30,
+      "produced_by": [
+        "protoss/gateway"
+      ],
+      "requires": [
+        "protoss/cybernetics_core"
+      ],
+      "requires_addon": null,
+      "production_ability": "GATEWAYTRAIN_SENTRY"
+    },
+    {
+      "id": "protoss/high_templar",
+      "kind": "army",
+      "sc2_name": "HIGHTEMPLAR",
+      "display_name_zh": "高阶圣堂武士",
+      "description_zh": "星灵强力施法单位，可合体执政官。",
+      "aliases_zh": [
+        "电兵",
+        "高阶圣堂"
+      ],
+      "roles": [
+        "army",
+        "caster"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 150
+      },
+      "supply_cost": 2,
+      "build_time": 40,
+      "produced_by": [
+        "protoss/gateway"
+      ],
+      "requires": [
+        "protoss/templar_archives"
+      ],
+      "requires_addon": null,
+      "production_ability": "GATEWAYTRAIN_HIGHTEMPLAR"
+    },
+    {
+      "id": "protoss/dark_templar",
+      "kind": "army",
+      "sc2_name": "DARKTEMPLAR",
+      "display_name_zh": "黑暗圣堂武士",
+      "description_zh": "永久隐形的星灵近战刺客。",
+      "aliases_zh": [
+        "隐刀"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack",
+        "cloak"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 125,
+        "vespene": 125
+      },
+      "supply_cost": 2,
+      "build_time": 40,
+      "produced_by": [
+        "protoss/gateway"
+      ],
+      "requires": [
+        "protoss/dark_shrine"
+      ],
+      "requires_addon": null,
+      "production_ability": "GATEWAYTRAIN_DARKTEMPLAR"
+    },
+    {
+      "id": "protoss/immortal",
+      "kind": "army",
+      "sc2_name": "IMMORTAL",
+      "display_name_zh": "不朽者",
+      "description_zh": "重甲远程单位，对高伤害攻击有护盾。",
+      "aliases_zh": [
+        "不朽"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "supply_cost": 4,
+      "build_time": 39,
+      "produced_by": [
+        "protoss/robotics_facility"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "ROBOTICSFACILITYTRAIN_IMMORTAL"
+    },
+    {
+      "id": "protoss/colossus",
+      "kind": "army",
+      "sc2_name": "COLOSSUS",
+      "display_name_zh": "巨像",
+      "description_zh": "大型远程单位，可跨越地形攻击。",
+      "aliases_zh": [
+        "巨像"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "ground",
+        "massive"
+      ],
+      "costs": {
+        "minerals": 300,
+        "vespene": 200
+      },
+      "supply_cost": 6,
+      "build_time": 60,
+      "produced_by": [
+        "protoss/robotics_facility"
+      ],
+      "requires": [
+        "protoss/robotics_bay"
+      ],
+      "requires_addon": null,
+      "production_ability": "ROBOTICSFACILITYTRAIN_COLOSSUS"
+    },
+    {
+      "id": "protoss/archon",
+      "kind": "army",
+      "sc2_name": "ARCHON",
+      "display_name_zh": "执政官",
+      "description_zh": "由两个圣堂武士合体的能量单位。",
+      "aliases_zh": [
+        "白球"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 0,
+        "vespene": 0
+      },
+      "supply_cost": 4,
+      "build_time": 0,
+      "produced_by": [
+        "protoss/high_templar",
+        "protoss/dark_templar"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": null
+    },
+    {
+      "id": "protoss/observer",
+      "kind": "army",
+      "sc2_name": "OBSERVER",
+      "display_name_zh": "观察者",
+      "description_zh": "隐形侦测单位。",
+      "aliases_zh": [
+        "OB",
+        "叮当"
+      ],
+      "roles": [
+        "army",
+        "detector"
+      ],
+      "capabilities": [
+        "fly",
+        "detect"
+      ],
+      "tags": [
+        "light",
+        "mechanical",
+        "air"
+      ],
+      "costs": {
+        "minerals": 25,
+        "vespene": 75
+      },
+      "supply_cost": 1,
+      "build_time": 25,
+      "produced_by": [
+        "protoss/robotics_facility"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "ROBOTICSFACILITYTRAIN_OBSERVER"
+    },
+    {
+      "id": "protoss/warp_prism",
+      "kind": "army",
+      "sc2_name": "WARPPRISM",
+      "display_name_zh": "折跃棱镜",
+      "description_zh": "可运输并展开折跃场。",
+      "aliases_zh": [
+        "棱镜"
+      ],
+      "roles": [
+        "army",
+        "transport"
+      ],
+      "capabilities": [
+        "fly",
+        "transport"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "air"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 0
+      },
+      "supply_cost": 2,
+      "build_time": 30,
+      "produced_by": [
+        "protoss/robotics_facility"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "ROBOTICSFACILITYTRAIN_WARPPRISM"
+    },
+    {
+      "id": "protoss/phoenix",
+      "kind": "army",
+      "sc2_name": "PHOENIX",
+      "display_name_zh": "凤凰",
+      "description_zh": "高速对空战机，可抬升单位。",
+      "aliases_zh": [
+        "凤凰"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "fly",
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "mechanical",
+        "air"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 100
+      },
+      "supply_cost": 2,
+      "build_time": 30,
+      "produced_by": [
+        "protoss/stargate"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "STARGATETRAIN_PHOENIX"
+    },
+    {
+      "id": "protoss/void_ray",
+      "kind": "army",
+      "sc2_name": "VOIDRAY",
+      "display_name_zh": "虚空辉光舰",
+      "description_zh": "光束持续增强的空中战舰。",
+      "aliases_zh": [
+        "虚空"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "fly",
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "air"
+      ],
+      "costs": {
+        "minerals": 250,
+        "vespene": 150
+      },
+      "supply_cost": 4,
+      "build_time": 43,
+      "produced_by": [
+        "protoss/stargate"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "STARGATETRAIN_VOIDRAY"
+    },
+    {
+      "id": "protoss/oracle",
+      "kind": "army",
+      "sc2_name": "ORACLE",
+      "display_name_zh": "先知",
+      "description_zh": "施法侦察单位，可释放静滞陷阱。",
+      "aliases_zh": [
+        "先知"
+      ],
+      "roles": [
+        "army",
+        "caster",
+        "detector"
+      ],
+      "capabilities": [
+        "fly",
+        "detect"
+      ],
+      "tags": [
+        "light",
+        "mechanical",
+        "air",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "supply_cost": 3,
+      "build_time": 40,
+      "produced_by": [
+        "protoss/stargate"
+      ],
+      "requires": [
+        "protoss/fleet_beacon"
+      ],
+      "requires_addon": null,
+      "production_ability": "STARGATETRAIN_ORACLE"
+    },
+    {
+      "id": "protoss/tempest",
+      "kind": "army",
+      "sc2_name": "TEMPEST",
+      "display_name_zh": "风暴战舰",
+      "description_zh": "超远程对空对地战舰。",
+      "aliases_zh": [
+        "风暴"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "fly",
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "air",
+        "massive"
+      ],
+      "costs": {
+        "minerals": 300,
+        "vespene": 200
+      },
+      "supply_cost": 5,
+      "build_time": 50,
+      "produced_by": [
+        "protoss/stargate"
+      ],
+      "requires": [
+        "protoss/fleet_beacon"
+      ],
+      "requires_addon": null,
+      "production_ability": "STARGATETRAIN_TEMPEST"
+    },
+    {
+      "id": "protoss/carrier",
+      "kind": "army",
+      "sc2_name": "CARRIER",
+      "display_name_zh": "航母",
+      "description_zh": "释放拦截机的星灵航母。",
+      "aliases_zh": [
+        "航母"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "fly",
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "air",
+        "massive"
+      ],
+      "costs": {
+        "minerals": 350,
+        "vespene": 250
+      },
+      "supply_cost": 6,
+      "build_time": 60,
+      "produced_by": [
+        "protoss/stargate"
+      ],
+      "requires": [
+        "protoss/fleet_beacon"
+      ],
+      "requires_addon": null,
+      "production_ability": "STARGATETRAIN_CARRIER"
+    },
+    {
+      "id": "protoss/mothership",
+      "kind": "army",
+      "sc2_name": "MOTHERSHIP",
+      "display_name_zh": "母舰",
+      "description_zh": "星灵终极旗舰，可群体隐形。",
+      "aliases_zh": [
+        "母舰"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "fly",
+        "attack",
+        "cloak"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "air",
+        "massive",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 400,
+        "vespene": 400
+      },
+      "supply_cost": 8,
+      "build_time": 100,
+      "produced_by": [
+        "protoss/nexus"
+      ],
+      "requires": [
+        "protoss/fleet_beacon"
+      ],
+      "requires_addon": null,
+      "production_ability": "NEXUSTRAINMOTHERSHIP_MOTHERSHIP"
+    },
+    {
+      "id": "protoss/disruptor",
+      "kind": "army",
+      "sc2_name": "DISRUPTOR",
+      "display_name_zh": "干扰者",
+      "description_zh": "发射毁灭新星的范围伤害单位。",
+      "aliases_zh": [
+        "自爆球"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "supply_cost": 3,
+      "build_time": 40,
+      "produced_by": [
+        "protoss/robotics_facility"
+      ],
+      "requires": [
+        "protoss/robotics_bay"
+      ],
+      "requires_addon": null,
+      "production_ability": "TRAIN_DISRUPTOR"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "protoss/nexus",
+      "kind": "structure",
+      "sc2_name": "NEXUS",
+      "display_name_zh": "星灵枢纽",
+      "description_zh": "星灵主基地，生产探针。",
+      "aliases_zh": [
+        "基地",
+        "主基地"
+      ],
+      "roles": [
+        "town_hall",
+        "production"
+      ],
+      "capabilities": [
+        "train",
+        "receive_resources"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 400,
+        "vespene": 0
+      },
+      "build_time": 71,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [],
+      "production_ability": "PROTOSSBUILD_NEXUS",
+      "footprint_size": 5,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 15
+    },
+    {
+      "id": "protoss/pylon",
+      "kind": "structure",
+      "sc2_name": "PYLON",
+      "display_name_zh": "水晶塔",
+      "description_zh": "提供星灵建筑能源与补给。",
+      "aliases_zh": [
+        "水晶"
+      ],
+      "roles": [
+        "supply"
+      ],
+      "capabilities": [
+        "provide_power",
+        "provide_supply"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 0
+      },
+      "build_time": 25,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [],
+      "production_ability": "PROTOSSBUILD_PYLON",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 8,
+      "layers_provided": [
+        {
+          "layer_id": "power",
+          "radius": 6.5
+        }
+      ]
+    },
+    {
+      "id": "protoss/assimilator",
+      "kind": "structure",
+      "sc2_name": "ASSIMILATOR",
+      "display_name_zh": "吸收站",
+      "description_zh": "建在气矿上，采集瓦斯。",
+      "aliases_zh": [
+        "气矿",
+        "同化器"
+      ],
+      "roles": [
+        "resource"
+      ],
+      "capabilities": [
+        "gather_gas"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 75,
+        "vespene": 0
+      },
+      "build_time": 21,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [],
+      "production_ability": "PROTOSSBUILD_ASSIMILATOR",
+      "footprint_size": 3,
+      "place_on_geyser": true,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/gateway",
+      "kind": "structure",
+      "sc2_name": "GATEWAY",
+      "display_name_zh": "传送门",
+      "description_zh": "生产星灵地面单位。",
+      "aliases_zh": [
+        "兵营",
+        "BG"
+      ],
+      "roles": [
+        "production"
+      ],
+      "capabilities": [
+        "train"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 0
+      },
+      "build_time": 46,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [
+        "protoss/pylon"
+      ],
+      "production_ability": "PROTOSSBUILD_GATEWAY",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/warp_gate",
+      "kind": "structure",
+      "sc2_name": "WARPGATE",
+      "display_name_zh": "折跃门",
+      "description_zh": "由传送门在折跃门改造完成后变形而来；不排队生产，改为在能量场覆盖处按冷却折跃单位。",
+      "aliases_zh": [
+        "折跃门",
+        "WG"
+      ],
+      "roles": [
+        "production"
+      ],
+      "capabilities": [
+        "train"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 0
+      },
+      "build_time": 46,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [
+        "protoss/warp_gate_research"
+      ],
+      "production_ability": null,
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": "protoss/gateway",
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/cybernetics_core",
+      "kind": "structure",
+      "sc2_name": "CYBERNETICSCORE",
+      "display_name_zh": "控制核心",
+      "description_zh": "解锁星灵进阶单位与升级。",
+      "aliases_zh": [
+        "BY",
+        "控制核心"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 0
+      },
+      "build_time": 36,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [
+        "protoss/gateway"
+      ],
+      "production_ability": "PROTOSSBUILD_CYBERNETICSCORE",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/forge",
+      "kind": "structure",
+      "sc2_name": "FORGE",
+      "display_name_zh": "熔炉",
+      "description_zh": "研究星灵武器与护甲升级。",
+      "aliases_zh": [
+        "BF"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 0
+      },
+      "build_time": 40,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [],
+      "production_ability": "PROTOSSBUILD_FORGE",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/shield_battery",
+      "kind": "structure",
+      "sc2_name": "SHIELDBATTERY",
+      "display_name_zh": "护盾电池",
+      "description_zh": "为友军恢复护盾。",
+      "aliases_zh": [
+        "电池"
+      ],
+      "roles": [
+        "defense"
+      ],
+      "capabilities": [
+        "heal"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 0
+      },
+      "build_time": 25,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [],
+      "production_ability": "BUILD_SHIELDBATTERY",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/photon_cannon",
+      "kind": "structure",
+      "sc2_name": "PHOTONCANNON",
+      "display_name_zh": "光子炮台",
+      "description_zh": "星灵防御建筑，可对空对地并侦测。",
+      "aliases_zh": [
+        "光炮"
+      ],
+      "roles": [
+        "defense",
+        "detector"
+      ],
+      "capabilities": [
+        "attack",
+        "detect"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 0
+      },
+      "build_time": 30,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [
+        "protoss/forge"
+      ],
+      "production_ability": "PROTOSSBUILD_PHOTONCANNON",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/twilight_council",
+      "kind": "structure",
+      "sc2_name": "TWILIGHTCOUNCIL",
+      "display_name_zh": "暮光议会",
+      "description_zh": "解锁高阶科技与升级。",
+      "aliases_zh": [
+        "VC"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 100
+      },
+      "build_time": 40,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [
+        "protoss/cybernetics_core"
+      ],
+      "production_ability": "PROTOSSBUILD_TWILIGHTCOUNCIL",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/templar_archives",
+      "kind": "structure",
+      "sc2_name": "TEMPLARARCHIVE",
+      "display_name_zh": "圣堂武士文献馆",
+      "description_zh": "解锁高阶圣堂武士与科技。",
+      "aliases_zh": [
+        "VT"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 200
+      },
+      "build_time": 50,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [
+        "protoss/twilight_council"
+      ],
+      "production_ability": "PROTOSSBUILD_TEMPLARARCHIVE",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/robotics_facility",
+      "kind": "structure",
+      "sc2_name": "ROBOTICSFACILITY",
+      "display_name_zh": "机械台",
+      "description_zh": "生产星灵机械单位。",
+      "aliases_zh": [
+        "VR"
+      ],
+      "roles": [
+        "production"
+      ],
+      "capabilities": [
+        "train"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 200,
+        "vespene": 100
+      },
+      "build_time": 46,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [
+        "protoss/cybernetics_core"
+      ],
+      "production_ability": "PROTOSSBUILD_ROBOTICSFACILITY",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/robotics_bay",
+      "kind": "structure",
+      "sc2_name": "ROBOTICSBAY",
+      "display_name_zh": "机械研究所",
+      "description_zh": "解锁巨像等高级机械单位。",
+      "aliases_zh": [
+        "VB"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 200,
+        "vespene": 200
+      },
+      "build_time": 50,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [
+        "protoss/robotics_facility"
+      ],
+      "production_ability": "PROTOSSBUILD_ROBOTICSBAY",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/stargate",
+      "kind": "structure",
+      "sc2_name": "STARGATE",
+      "display_name_zh": "星门",
+      "description_zh": "生产星灵空中单位。",
+      "aliases_zh": [
+        "VS"
+      ],
+      "roles": [
+        "production"
+      ],
+      "capabilities": [
+        "train"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 50,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [
+        "protoss/cybernetics_core"
+      ],
+      "production_ability": "PROTOSSBUILD_STARGATE",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/fleet_beacon",
+      "kind": "structure",
+      "sc2_name": "FLEETBEACON",
+      "display_name_zh": "舰队航标",
+      "description_zh": "解锁航母、风暴等高级空军。",
+      "aliases_zh": [
+        "VF"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 300,
+        "vespene": 200
+      },
+      "build_time": 60,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [
+        "protoss/stargate"
+      ],
+      "production_ability": "PROTOSSBUILD_FLEETBEACON",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "protoss/dark_shrine",
+      "kind": "structure",
+      "sc2_name": "DARKSHRINE",
+      "display_name_zh": "黑暗圣坛",
+      "description_zh": "解锁黑暗圣堂武士。",
+      "aliases_zh": [
+        "黑暗圣坛"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 250
+      },
+      "build_time": 60,
+      "produced_by": [
+        "protoss/probe"
+      ],
+      "requires": [
+        "protoss/twilight_council"
+      ],
+      "production_ability": "PROTOSSBUILD_DARKSHRINE",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": true,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "protoss/warp_gate_research",
+      "kind": "upgrade",
+      "sc2_name": "WARPGATERESEARCH",
+      "display_name_zh": "折跃门研究",
+      "description_zh": "允许传送门变形为折跃门。",
+      "aliases_zh": [
+        "折跃"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 50,
+        "vespene": 50
+      },
+      "build_time": 60,
+      "researched_from": [
+        "protoss/cybernetics_core"
+      ],
+      "requires_techlab": false,
+      "research_ability": "RESEARCH_WARPGATE"
+    },
+    {
+      "id": "protoss/charge",
+      "kind": "upgrade",
+      "sc2_name": "CHARGE",
+      "display_name_zh": "冲锋",
+      "description_zh": "狂热者获得冲锋能力。",
+      "aliases_zh": [
+        "冲锋"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 80,
+      "researched_from": [
+        "protoss/twilight_council"
+      ],
+      "requires_techlab": false,
+      "research_ability": "RESEARCH_CHARGE"
+    },
+    {
+      "id": "protoss/blink",
+      "kind": "upgrade",
+      "sc2_name": "BLINK",
+      "display_name_zh": "闪烁",
+      "description_zh": "追猎者获得闪烁能力。",
+      "aliases_zh": [
+        "闪烁"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 80,
+      "researched_from": [
+        "protoss/twilight_council"
+      ],
+      "requires_techlab": false,
+      "research_ability": "RESEARCH_BLINK"
+    },
+    {
+      "id": "protoss/extended_thermal_lance",
+      "kind": "upgrade",
+      "sc2_name": "EXTENDEDTHERMALLANCE",
+      "display_name_zh": "热射线延长",
+      "description_zh": "提升巨像射程。",
+      "aliases_zh": [
+        "巨像射程"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 200,
+        "vespene": 200
+      },
+      "build_time": 100,
+      "researched_from": [
+        "protoss/robotics_bay"
+      ],
+      "requires_techlab": false,
+      "research_ability": "RESEARCH_EXTENDEDTHERMALLANCE"
+    }
+  ],
+  "display_name_zh": "星灵",
+  "aliases_zh": [
+    "神族",
+    "星灵",
+    "P"
+  ]
+}

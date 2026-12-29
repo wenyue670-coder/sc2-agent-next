@@ -1,0 +1,86 @@
+{
+  "source": "artifacts/reliability-stage1-20261024-180843/adaptive-01/trace/events.jsonl",
+  "source_sha256": "6b6e61398d03e3f7ac62d421d24cdbeb64739bf07b0b0e2c98db7f56c935760a",
+  "t": 679.4642857142858,
+  "unit": {
+    "ref": "4376231938",
+    "owner": 0,
+    "type": "terran/marauder",
+    "pos": [
+      134.41064453125,
+      39.6201171875
+    ],
+    "orders": [
+      {
+        "ability": "ATTACK",
+        "target": "4351852550",
+        "target_point": null,
+        "target_tag": 4351852550
+      },
+      {
+        "ability": "MOVE",
+        "target": "(136.798095703125, 40.904541015625)",
+        "target_point": {
+          "x": 136.798095703125,
+          "y": 40.904541015625
+        },
+        "target_tag": null
+      }
+    ]
+  },
+  "expectations": [
+    {
+      "ability": "ATTACK",
+      "target": [
+        "point",
+        [
+          142.5,
+          33.5
+        ]
+      ],
+      "created": 594.6428571428572,
+      "seen": 679.2857142857143
+    },
+    {
+      "ability": "ATTACK",
+      "target": [
+        "point",
+        [
+          142.5,
+          33.5
+        ]
+      ],
+      "created": 669.6428571428572,
+      "seen": null
+    },
+    {
+      "ability": "ATTACK",
+      "target": [
+        "point",
+        [
+          142.5,
+          33.5
+        ]
+      ],
+      "created": 674.6428571428572,
+      "seen": null
+    }
+  ],
+  "hostile_refs": [
+    "4359716873",
+    "4315152386",
+    "4351852550"
+  ],
+  "native_target": {
+    "present": true,
+    "source": "enemy_structures",
+    "native_type": "HATCHERY",
+    "is_mine": false,
+    "is_enemy": true,
+    "position": [
+      142.5,
+      33.5
+    ],
+    "health": 619.828125
+  }
+}

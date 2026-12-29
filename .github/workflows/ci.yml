@@ -1,0 +1,46 @@
+name: Offline checks
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    env:
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Install project and test dependencies
+        run: python -m pip install -c requirements/constraints-win-py312.txt -e ".[dev,api,driver]"
+      - name: Lint
+        run: python -m ruff check .
+      - name: Formatting
+        run: python -m ruff format --check .
+      - name: Type check
+        run: python -m mypy core game mechanics flow planner runtime tactics planning driver agent api view browser/command_runtime scripts/check_wheel.py
+      - name: Test and measure coverage
+        run: python -m pytest -q --cov=core --cov=runtime --cov=flow --cov=planner --cov=game --cov=mechanics --cov-report=term --cov-fail-under=86
+      - name: Offline benchmark
+        run: python tools/benchmark.py --offline --frames 11 --out artifacts/bench-offline.json
+      - name: Architecture decision index
+        run: python tools/gen_adr_index.py --check
+      - name: Build wheel locally
+        run: python -m pip wheel . --no-deps --wheel-dir dist
+      - name: Check runtime assets
+        shell: pwsh
+        run: |
+          $wheel = Get-ChildItem -Path dist -Filter *.whl
+          if ($wheel.Count -ne 1) { throw 'Expected one wheel' }
+          python scripts/check_wheel.py $wheel.FullName

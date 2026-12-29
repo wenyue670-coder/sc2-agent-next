@@ -1,0 +1,2228 @@
+{
+  "catalog_schema_version": 1,
+  "race": "terran",
+  "units": [
+    {
+      "id": "terran/scv",
+      "kind": "worker",
+      "sc2_name": "SCV",
+      "display_name_zh": "工程车",
+      "description_zh": "人族基础工人，负责采集、建造与修理。",
+      "aliases_zh": [
+        "SCV",
+        "农民",
+        "工程车"
+      ],
+      "roles": [
+        "worker"
+      ],
+      "capabilities": [
+        "build",
+        "gather",
+        "gather_gas",
+        "repair"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "mechanical",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 0
+      },
+      "supply_cost": 1,
+      "build_time": 12,
+      "produced_by": [
+        "terran/command_center",
+        "terran/orbital_command",
+        "terran/planetary_fortress"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "COMMANDCENTERTRAIN_SCV"
+    },
+    {
+      "id": "terran/marine",
+      "kind": "army",
+      "sc2_name": "MARINE",
+      "display_name_zh": "机枪兵",
+      "description_zh": "人族基础步兵，可对空对地。",
+      "aliases_zh": [
+        "枪兵",
+        "陆战队员"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 0
+      },
+      "supply_cost": 1,
+      "build_time": 18,
+      "produced_by": [
+        "terran/barracks"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "BARRACKSTRAIN_MARINE"
+    },
+    {
+      "id": "terran/reaper",
+      "kind": "army",
+      "sc2_name": "REAPER",
+      "display_name_zh": "死神",
+      "description_zh": "高机动轻甲步兵，擅长侦察与骚扰。",
+      "aliases_zh": [
+        "死神兵"
+      ],
+      "roles": [
+        "army",
+        "scout"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 50
+      },
+      "supply_cost": 1,
+      "build_time": 31,
+      "produced_by": [
+        "terran/barracks"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "BARRACKSTRAIN_REAPER"
+    },
+    {
+      "id": "terran/marauder",
+      "kind": "army",
+      "sc2_name": "MARAUDER",
+      "display_name_zh": "劫掠者",
+      "description_zh": "重甲步兵，对重甲单位伤害高。",
+      "aliases_zh": [
+        "光头",
+        "掠夺者"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "biological",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 25
+      },
+      "supply_cost": 2,
+      "build_time": 25,
+      "produced_by": [
+        "terran/barracks"
+      ],
+      "requires": [],
+      "requires_addon": "techlab",
+      "production_ability": "BARRACKSTRAIN_MARAUDER"
+    },
+    {
+      "id": "terran/ghost",
+      "kind": "army",
+      "sc2_name": "GHOST",
+      "display_name_zh": "幽灵",
+      "description_zh": "隐形特工，擅长施法与狙击。",
+      "aliases_zh": [
+        "鬼兵"
+      ],
+      "roles": [
+        "army",
+        "caster"
+      ],
+      "capabilities": [
+        "attack",
+        "cloak"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "supply_cost": 2,
+      "build_time": 40,
+      "produced_by": [
+        "terran/barracks"
+      ],
+      "requires": [
+        "terran/ghost_academy"
+      ],
+      "requires_addon": "techlab",
+      "production_ability": "BARRACKSTRAIN_GHOST"
+    },
+    {
+      "id": "terran/hellion",
+      "kind": "army",
+      "sc2_name": "HELLION",
+      "display_name_zh": "恶火",
+      "description_zh": "快速轻型车辆，直线火焰伤害。",
+      "aliases_zh": [
+        "火车",
+        "恶火"
+      ],
+      "roles": [
+        "army",
+        "scout"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "mechanical",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 0
+      },
+      "supply_cost": 2,
+      "build_time": 21,
+      "produced_by": [
+        "terran/factory"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "FACTORYTRAIN_HELLION"
+    },
+    {
+      "id": "terran/hellbat",
+      "kind": "army",
+      "sc2_name": "HELLIONTANK",
+      "display_name_zh": "地狱火",
+      "description_zh": "地狱犬变形的重甲喷火单位。",
+      "aliases_zh": [
+        "火车侠",
+        "地狱火"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "mechanical",
+        "biological",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 0
+      },
+      "supply_cost": 2,
+      "build_time": 21,
+      "produced_by": [
+        "terran/factory"
+      ],
+      "requires": [
+        "terran/armory"
+      ],
+      "requires_addon": null,
+      "production_ability": "TRAIN_HELLBAT"
+    },
+    {
+      "id": "terran/widow_mine",
+      "kind": "army",
+      "sc2_name": "WIDOWMINE",
+      "display_name_zh": "寡妇雷",
+      "description_zh": "埋地后自动攻击的爆炸单位。",
+      "aliases_zh": [
+        "地雷",
+        "寡妇"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "mechanical",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 75,
+        "vespene": 25
+      },
+      "supply_cost": 2,
+      "build_time": 20,
+      "produced_by": [
+        "terran/factory"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "FACTORYTRAIN_WIDOWMINE"
+    },
+    {
+      "id": "terran/cyclone",
+      "kind": "army",
+      "sc2_name": "CYCLONE",
+      "display_name_zh": "旋风",
+      "description_zh": "高机动对空对地导弹车。",
+      "aliases_zh": [
+        "导弹车",
+        "旋风"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 100
+      },
+      "supply_cost": 2,
+      "build_time": 32,
+      "produced_by": [
+        "terran/factory"
+      ],
+      "requires": [],
+      "requires_addon": "techlab",
+      "production_ability": "TRAIN_CYCLONE"
+    },
+    {
+      "id": "terran/siege_tank",
+      "kind": "army",
+      "sc2_name": "SIEGETANK",
+      "display_name_zh": "攻城坦克",
+      "description_zh": "可架起的远程火炮单位。",
+      "aliases_zh": [
+        "坦克",
+        "攻城坦克"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 125
+      },
+      "supply_cost": 3,
+      "build_time": 32,
+      "produced_by": [
+        "terran/factory"
+      ],
+      "requires": [],
+      "requires_addon": "techlab",
+      "production_ability": "FACTORYTRAIN_SIEGETANK"
+    },
+    {
+      "id": "terran/thor",
+      "kind": "army",
+      "sc2_name": "THOR",
+      "display_name_zh": "雷神",
+      "description_zh": "重型机甲，对空对地火力强大。",
+      "aliases_zh": [
+        "雷神"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "ground",
+        "massive"
+      ],
+      "costs": {
+        "minerals": 300,
+        "vespene": 200
+      },
+      "supply_cost": 4,
+      "build_time": 45,
+      "produced_by": [
+        "terran/factory"
+      ],
+      "requires": [
+        "terran/armory"
+      ],
+      "requires_addon": "techlab",
+      "production_ability": "FACTORYTRAIN_THOR"
+    },
+    {
+      "id": "terran/medivac",
+      "kind": "army",
+      "sc2_name": "MEDIVAC",
+      "display_name_zh": "医疗运输机",
+      "description_zh": "治疗友军并运输部队的飞行单位。",
+      "aliases_zh": [
+        "医疗艇",
+        "运输机"
+      ],
+      "roles": [
+        "army",
+        "transport"
+      ],
+      "capabilities": [
+        "fly",
+        "heal",
+        "transport"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "air"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "supply_cost": 2,
+      "build_time": 30,
+      "produced_by": [
+        "terran/starport"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "STARPORTTRAIN_MEDIVAC"
+    },
+    {
+      "id": "terran/viking",
+      "kind": "army",
+      "sc2_name": "VIKINGFIGHTER",
+      "display_name_zh": "维京战机",
+      "description_zh": "可在战斗机与突击机甲间变形。",
+      "aliases_zh": [
+        "维京"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "fly",
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "air"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 75
+      },
+      "supply_cost": 2,
+      "build_time": 30,
+      "produced_by": [
+        "terran/starport"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "STARPORTTRAIN_VIKINGFIGHTER"
+    },
+    {
+      "id": "terran/liberator",
+      "kind": "army",
+      "sc2_name": "LIBERATOR",
+      "display_name_zh": "解放者",
+      "description_zh": "可变形的对地压制/对空战机。",
+      "aliases_zh": [
+        "解放者"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "fly",
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "air"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 75
+      },
+      "supply_cost": 2,
+      "build_time": 43,
+      "produced_by": [
+        "terran/starport"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "STARPORTTRAIN_LIBERATOR"
+    },
+    {
+      "id": "terran/banshee",
+      "kind": "army",
+      "sc2_name": "BANSHEE",
+      "display_name_zh": "女妖",
+      "description_zh": "隐形对地攻击机。",
+      "aliases_zh": [
+        "女妖战机"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "fly",
+        "attack",
+        "cloak"
+      ],
+      "tags": [
+        "light",
+        "mechanical",
+        "air"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 100
+      },
+      "supply_cost": 3,
+      "build_time": 40,
+      "produced_by": [
+        "terran/starport"
+      ],
+      "requires": [],
+      "requires_addon": "techlab",
+      "production_ability": "STARPORTTRAIN_BANSHEE"
+    },
+    {
+      "id": "terran/raven",
+      "kind": "army",
+      "sc2_name": "RAVEN",
+      "display_name_zh": "乌鸦",
+      "description_zh": "侦测与施法支援飞行单位。",
+      "aliases_zh": [
+        "乌鸦"
+      ],
+      "roles": [
+        "army",
+        "caster",
+        "detector"
+      ],
+      "capabilities": [
+        "fly",
+        "detect"
+      ],
+      "tags": [
+        "light",
+        "mechanical",
+        "air"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 200
+      },
+      "supply_cost": 2,
+      "build_time": 51,
+      "produced_by": [
+        "terran/starport"
+      ],
+      "requires": [],
+      "requires_addon": "techlab",
+      "production_ability": "STARPORTTRAIN_RAVEN"
+    },
+    {
+      "id": "terran/battlecruiser",
+      "kind": "army",
+      "sc2_name": "BATTLECRUISER",
+      "display_name_zh": "战列巡航舰",
+      "description_zh": "人族终极重型空中战舰。",
+      "aliases_zh": [
+        "大和",
+        "战巡"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "fly",
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "mechanical",
+        "air",
+        "massive"
+      ],
+      "costs": {
+        "minerals": 400,
+        "vespene": 300
+      },
+      "supply_cost": 6,
+      "build_time": 64,
+      "produced_by": [
+        "terran/starport"
+      ],
+      "requires": [
+        "terran/fusion_core"
+      ],
+      "requires_addon": "techlab",
+      "production_ability": "STARPORTTRAIN_BATTLECRUISER"
+    },
+    {
+      "id": "terran/auto_turret",
+      "kind": "army",
+      "sc2_name": "AUTOTURRET",
+      "display_name_zh": "自动炮塔",
+      "description_zh": "乌鸦部署的临时自动炮塔。",
+      "aliases_zh": [
+        "炮塔"
+      ],
+      "roles": [
+        "summon"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "mechanical",
+        "ground",
+        "structure"
+      ],
+      "costs": {
+        "minerals": 75,
+        "vespene": 0
+      },
+      "supply_cost": null,
+      "build_time": null,
+      "produced_by": [
+        "terran/raven"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "BUILDAUTOTURRET_AUTOTURRET"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "terran/command_center",
+      "kind": "structure",
+      "sc2_name": "COMMANDCENTER",
+      "display_name_zh": "指挥中心",
+      "description_zh": "人族主基地，生产 SCV 并支持升级。",
+      "aliases_zh": [
+        "基地",
+        "主基地",
+        "CC"
+      ],
+      "roles": [
+        "town_hall",
+        "production"
+      ],
+      "capabilities": [
+        "train",
+        "receive_resources"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 400,
+        "vespene": 0
+      },
+      "build_time": 71,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [],
+      "production_ability": "TERRANBUILD_COMMANDCENTER",
+      "footprint_size": 5,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 15
+    },
+    {
+      "id": "terran/orbital_command",
+      "kind": "structure",
+      "sc2_name": "ORBITALCOMMAND",
+      "display_name_zh": "轨道指挥基地",
+      "description_zh": "指挥中心升级形态，可使用扫描与空投技能。",
+      "aliases_zh": [
+        "星轨",
+        "轨道中心",
+        "OC"
+      ],
+      "roles": [
+        "town_hall",
+        "production"
+      ],
+      "capabilities": [
+        "train",
+        "receive_resources"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 0
+      },
+      "build_time": 25,
+      "produced_by": [
+        "terran/command_center"
+      ],
+      "requires": [
+        "terran/barracks"
+      ],
+      "production_ability": "UPGRADETOORBITAL_ORBITALCOMMAND",
+      "footprint_size": 5,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": "terran/command_center",
+      "supply_provided": 15
+    },
+    {
+      "id": "terran/planetary_fortress",
+      "kind": "structure",
+      "sc2_name": "PLANETARYFORTRESS",
+      "display_name_zh": "行星要塞",
+      "description_zh": "指挥中心升级的防御形态，可自主攻击。",
+      "aliases_zh": [
+        "要塞",
+        "PF"
+      ],
+      "roles": [
+        "town_hall",
+        "production"
+      ],
+      "capabilities": [
+        "train",
+        "receive_resources",
+        "attack"
+      ],
+      "tags": [
+        "structure",
+        "ground",
+        "armored"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 50,
+      "produced_by": [
+        "terran/command_center"
+      ],
+      "requires": [
+        "terran/engineering_bay"
+      ],
+      "production_ability": "UPGRADETOPLANETARYFORTRESS_PLANETARYFORTRESS",
+      "footprint_size": 5,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": "terran/command_center",
+      "supply_provided": 15
+    },
+    {
+      "id": "terran/supply_depot",
+      "kind": "structure",
+      "sc2_name": "SUPPLYDEPOT",
+      "display_name_zh": "补给站",
+      "description_zh": "提供 8 点人口补给，可降下让路。",
+      "aliases_zh": [
+        "房子",
+        "补给",
+        "SD"
+      ],
+      "roles": [
+        "supply"
+      ],
+      "capabilities": [
+        "provide_supply"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 0
+      },
+      "build_time": 21,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [],
+      "production_ability": "TERRANBUILD_SUPPLYDEPOT",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 8
+    },
+    {
+      "id": "terran/barracks",
+      "kind": "structure",
+      "sc2_name": "BARRACKS",
+      "display_name_zh": "兵营",
+      "description_zh": "生产人族基础步兵。",
+      "aliases_zh": [
+        "BB",
+        "兵营"
+      ],
+      "roles": [
+        "production"
+      ],
+      "capabilities": [
+        "train"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 0
+      },
+      "build_time": 45,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [
+        "terran/supply_depot"
+      ],
+      "production_ability": "TERRANBUILD_BARRACKS",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/refinery",
+      "kind": "structure",
+      "sc2_name": "REFINERY",
+      "display_name_zh": "精炼厂",
+      "description_zh": "建在气矿上，采集瓦斯。",
+      "aliases_zh": [
+        "气矿",
+        "气站"
+      ],
+      "roles": [
+        "resource"
+      ],
+      "capabilities": [
+        "gather_gas"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 75,
+        "vespene": 0
+      },
+      "build_time": 21,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [],
+      "production_ability": "TERRANBUILD_REFINERY",
+      "footprint_size": 3,
+      "place_on_geyser": true,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/engineering_bay",
+      "kind": "structure",
+      "sc2_name": "ENGINEERINGBAY",
+      "display_name_zh": "工程站",
+      "description_zh": "研究步兵武器与护甲升级。",
+      "aliases_zh": [
+        "BE",
+        "工程湾"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 125,
+        "vespene": 0
+      },
+      "build_time": 35,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [
+        "terran/command_center"
+      ],
+      "production_ability": "TERRANBUILD_ENGINEERINGBAY",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/bunker",
+      "kind": "structure",
+      "sc2_name": "BUNKER",
+      "display_name_zh": "地堡",
+      "description_zh": "步兵可进入开火的防御建筑。",
+      "aliases_zh": [
+        "地堡"
+      ],
+      "roles": [
+        "defense"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 0
+      },
+      "build_time": 30,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [
+        "terran/barracks"
+      ],
+      "production_ability": "TERRANBUILD_BUNKER",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/missile_turret",
+      "kind": "structure",
+      "sc2_name": "MISSILETURRET",
+      "display_name_zh": "导弹塔",
+      "description_zh": "对空防御建筑，可侦测隐形。",
+      "aliases_zh": [
+        "防空塔",
+        "BT"
+      ],
+      "roles": [
+        "defense",
+        "detector"
+      ],
+      "capabilities": [
+        "attack",
+        "detect"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 0
+      },
+      "build_time": 18,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [
+        "terran/engineering_bay"
+      ],
+      "production_ability": "TERRANBUILD_MISSILETURRET",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/sensor_tower",
+      "kind": "structure",
+      "sc2_name": "SENSORTOWER",
+      "display_name_zh": "感应塔",
+      "description_zh": "提供大范围预警视野。",
+      "aliases_zh": [
+        "感应塔"
+      ],
+      "roles": [
+        "detector"
+      ],
+      "capabilities": [
+        "detect"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 25,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [
+        "terran/engineering_bay"
+      ],
+      "production_ability": "TERRANBUILD_SENSORTOWER",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/factory",
+      "kind": "structure",
+      "sc2_name": "FACTORY",
+      "display_name_zh": "重工厂",
+      "description_zh": "生产人族机械单位。",
+      "aliases_zh": [
+        "VF",
+        "重工"
+      ],
+      "roles": [
+        "production"
+      ],
+      "capabilities": [
+        "train"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 100
+      },
+      "build_time": 43,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [
+        "terran/barracks"
+      ],
+      "production_ability": "TERRANBUILD_FACTORY",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/starport",
+      "kind": "structure",
+      "sc2_name": "STARPORT",
+      "display_name_zh": "星港",
+      "description_zh": "生产人族飞行单位。",
+      "aliases_zh": [
+        "VS",
+        "机场"
+      ],
+      "roles": [
+        "production"
+      ],
+      "capabilities": [
+        "train"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 100
+      },
+      "build_time": 42,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [
+        "terran/factory"
+      ],
+      "production_ability": "TERRANBUILD_STARPORT",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/armory",
+      "kind": "structure",
+      "sc2_name": "ARMORY",
+      "display_name_zh": "军械库",
+      "description_zh": "研究车辆与舰船升级。",
+      "aliases_zh": [
+        "VA",
+        "军械"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 50
+      },
+      "build_time": 32,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [
+        "terran/factory"
+      ],
+      "production_ability": "TERRANBUILD_ARMORY",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/fusion_core",
+      "kind": "structure",
+      "sc2_name": "FUSIONCORE",
+      "display_name_zh": "聚变核心",
+      "description_zh": "解锁战列巡航舰与高阶舰船升级。",
+      "aliases_zh": [
+        "聚变"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 45,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [
+        "terran/starport"
+      ],
+      "production_ability": "TERRANBUILD_FUSIONCORE",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/ghost_academy",
+      "kind": "structure",
+      "sc2_name": "GHOSTACADEMY",
+      "display_name_zh": "幽灵军校",
+      "description_zh": "解锁幽灵并研究幽灵科技。",
+      "aliases_zh": [
+        "幽灵学院"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 50
+      },
+      "build_time": 40,
+      "produced_by": [
+        "terran/scv"
+      ],
+      "requires": [
+        "terran/barracks"
+      ],
+      "production_ability": "TERRANBUILD_GHOSTACADEMY",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/barracks_tech_lab",
+      "kind": "addon",
+      "sc2_name": "BARRACKSTECHLAB",
+      "display_name_zh": "兵营科技实验室",
+      "description_zh": "兵营挂件，解锁科技兵种与升级。",
+      "aliases_zh": [
+        "兵营科技挂件",
+        "科技挂件"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "addon"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 25
+      },
+      "build_time": 25,
+      "produced_by": [
+        "terran/barracks"
+      ],
+      "requires": [],
+      "production_ability": "BUILD_TECHLAB_BARRACKS",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": true,
+      "addon_of": "terran/barracks",
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/barracks_reactor",
+      "kind": "addon",
+      "sc2_name": "BARRACKSREACTOR",
+      "display_name_zh": "兵营反应堆",
+      "description_zh": "兵营挂件，可同时训练两个单位。",
+      "aliases_zh": [
+        "兵营双倍挂件",
+        "反应堆"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "train"
+      ],
+      "tags": [
+        "structure",
+        "addon"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 50
+      },
+      "build_time": 35,
+      "produced_by": [
+        "terran/barracks"
+      ],
+      "requires": [],
+      "production_ability": "BUILD_REACTOR_BARRACKS",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": true,
+      "addon_of": "terran/barracks",
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/factory_tech_lab",
+      "kind": "addon",
+      "sc2_name": "FACTORYTECHLAB",
+      "display_name_zh": "重工厂科技实验室",
+      "description_zh": "重工厂挂件，解锁科技单位与升级。",
+      "aliases_zh": [
+        "重工科技挂件"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "addon"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 25
+      },
+      "build_time": 25,
+      "produced_by": [
+        "terran/factory"
+      ],
+      "requires": [],
+      "production_ability": "BUILD_TECHLAB_FACTORY",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": true,
+      "addon_of": "terran/factory",
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/factory_reactor",
+      "kind": "addon",
+      "sc2_name": "FACTORYREACTOR",
+      "display_name_zh": "重工厂反应堆",
+      "description_zh": "重工厂挂件，可同时训练两个单位。",
+      "aliases_zh": [
+        "重工双倍挂件"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "train"
+      ],
+      "tags": [
+        "structure",
+        "addon"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 50
+      },
+      "build_time": 35,
+      "produced_by": [
+        "terran/factory"
+      ],
+      "requires": [],
+      "production_ability": "BUILD_REACTOR_FACTORY",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": true,
+      "addon_of": "terran/factory",
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/starport_tech_lab",
+      "kind": "addon",
+      "sc2_name": "STARPORTTECHLAB",
+      "display_name_zh": "星港科技实验室",
+      "description_zh": "星港挂件，解锁科技单位与升级。",
+      "aliases_zh": [
+        "星港科技挂件"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "addon"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 25
+      },
+      "build_time": 25,
+      "produced_by": [
+        "terran/starport"
+      ],
+      "requires": [],
+      "production_ability": "BUILD_TECHLAB_STARPORT",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": true,
+      "addon_of": "terran/starport",
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "terran/starport_reactor",
+      "kind": "addon",
+      "sc2_name": "STARPORTREACTOR",
+      "display_name_zh": "星港反应堆",
+      "description_zh": "星港挂件，可同时训练两个单位。",
+      "aliases_zh": [
+        "星港双倍挂件"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "train"
+      ],
+      "tags": [
+        "structure",
+        "addon"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 50
+      },
+      "build_time": 35,
+      "produced_by": [
+        "terran/starport"
+      ],
+      "requires": [],
+      "production_ability": "BUILD_REACTOR_STARPORT",
+      "footprint_size": 2,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": true,
+      "addon_of": "terran/starport",
+      "morphs_from": null,
+      "supply_provided": 0
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "terran/stimpack",
+      "kind": "upgrade",
+      "sc2_name": "STIMPACK",
+      "display_name_zh": "兴奋剂",
+      "description_zh": "机枪兵与劫掠者可消耗生命提升攻速移速。",
+      "aliases_zh": [
+        "打针"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 80,
+      "researched_from": [
+        "terran/barracks"
+      ],
+      "requires_techlab": true,
+      "research_ability": "BARRACKSTECHLABRESEARCH_STIMPACK"
+    },
+    {
+      "id": "terran/combat_shield",
+      "kind": "upgrade",
+      "sc2_name": "SHIELDWALL",
+      "display_name_zh": "战斗盾牌",
+      "description_zh": "提升机枪兵生命值。注意 SC2 枚举名是 SHIELDWALL。",
+      "aliases_zh": [
+        "盾牌"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 75,
+      "researched_from": [
+        "terran/barracks"
+      ],
+      "requires_techlab": true,
+      "research_ability": "RESEARCH_COMBATSHIELD"
+    },
+    {
+      "id": "terran/concussive_shells",
+      "kind": "upgrade",
+      "sc2_name": "PUNISHERGRENADES",
+      "display_name_zh": "震荡弹",
+      "description_zh": "劫掠者攻击附带减速。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 50,
+        "vespene": 50
+      },
+      "build_time": 60,
+      "researched_from": [
+        "terran/barracks"
+      ],
+      "requires_techlab": true,
+      "research_ability": "RESEARCH_CONCUSSIVESHELLS"
+    },
+    {
+      "id": "terran/infantry_weapons_1",
+      "kind": "upgrade",
+      "sc2_name": "TERRANINFANTRYWEAPONSLEVEL1",
+      "display_name_zh": "步兵武器等级 1",
+      "description_zh": "提升步兵攻击力。",
+      "aliases_zh": [
+        "枪兵攻 1"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/engineering_bay"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ENGINEERINGBAYRESEARCH_TERRANINFANTRYWEAPONSLEVEL1"
+    },
+    {
+      "id": "terran/infantry_weapons_2",
+      "kind": "upgrade",
+      "sc2_name": "TERRANINFANTRYWEAPONSLEVEL2",
+      "display_name_zh": "步兵武器等级 2",
+      "description_zh": "提升步兵攻击力。",
+      "aliases_zh": [
+        "枪兵攻 2"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 175,
+        "vespene": 175
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/engineering_bay"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ENGINEERINGBAYRESEARCH_TERRANINFANTRYWEAPONSLEVEL2"
+    },
+    {
+      "id": "terran/infantry_weapons_3",
+      "kind": "upgrade",
+      "sc2_name": "TERRANINFANTRYWEAPONSLEVEL3",
+      "display_name_zh": "步兵武器等级 3",
+      "description_zh": "提升步兵攻击力。",
+      "aliases_zh": [
+        "枪兵攻 3"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 250,
+        "vespene": 250
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/engineering_bay"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ENGINEERINGBAYRESEARCH_TERRANINFANTRYWEAPONSLEVEL3"
+    },
+    {
+      "id": "terran/infantry_armor_1",
+      "kind": "upgrade",
+      "sc2_name": "TERRANINFANTRYARMORSLEVEL1",
+      "display_name_zh": "步兵护甲等级 1",
+      "description_zh": "提升步兵护甲。",
+      "aliases_zh": [
+        "枪兵防 1"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/engineering_bay"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ENGINEERINGBAYRESEARCH_TERRANINFANTRYARMORLEVEL1"
+    },
+    {
+      "id": "terran/infantry_armor_2",
+      "kind": "upgrade",
+      "sc2_name": "TERRANINFANTRYARMORSLEVEL2",
+      "display_name_zh": "步兵护甲等级 2",
+      "description_zh": "提升步兵护甲。",
+      "aliases_zh": [
+        "枪兵防 2"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 175,
+        "vespene": 175
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/engineering_bay"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ENGINEERINGBAYRESEARCH_TERRANINFANTRYARMORLEVEL2"
+    },
+    {
+      "id": "terran/infantry_armor_3",
+      "kind": "upgrade",
+      "sc2_name": "TERRANINFANTRYARMORSLEVEL3",
+      "display_name_zh": "步兵护甲等级 3",
+      "description_zh": "提升步兵护甲。",
+      "aliases_zh": [
+        "枪兵防 3"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 250,
+        "vespene": 250
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/engineering_bay"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ENGINEERINGBAYRESEARCH_TERRANINFANTRYARMORLEVEL3"
+    },
+    {
+      "id": "terran/building_armor",
+      "kind": "upgrade",
+      "sc2_name": "TERRANBUILDINGARMOR",
+      "display_name_zh": "建筑装甲",
+      "description_zh": "提升人族建筑护甲。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 100,
+      "researched_from": [
+        "terran/engineering_bay"
+      ],
+      "requires_techlab": false,
+      "research_ability": "RESEARCH_TERRANSTRUCTUREARMORUPGRADE"
+    },
+    {
+      "id": "terran/hisec_auto_tracking",
+      "kind": "upgrade",
+      "sc2_name": "HISECAUTOTRACKING",
+      "display_name_zh": "高安全自动追踪",
+      "description_zh": "提升人族防御建筑射程。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 75,
+      "researched_from": [
+        "terran/engineering_bay"
+      ],
+      "requires_techlab": false,
+      "research_ability": "RESEARCH_HISECAUTOTRACKING"
+    },
+    {
+      "id": "terran/vehicle_weapons_1",
+      "kind": "upgrade",
+      "sc2_name": "TERRANVEHICLEWEAPONSLEVEL1",
+      "display_name_zh": "车辆武器等级 1",
+      "description_zh": "提升车辆攻击力。",
+      "aliases_zh": [
+        "车辆攻 1"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/armory"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ARMORYRESEARCH_TERRANVEHICLEWEAPONSLEVEL1"
+    },
+    {
+      "id": "terran/vehicle_weapons_2",
+      "kind": "upgrade",
+      "sc2_name": "TERRANVEHICLEWEAPONSLEVEL2",
+      "display_name_zh": "车辆武器等级 2",
+      "description_zh": "提升车辆攻击力。",
+      "aliases_zh": [
+        "车辆攻 2"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 175,
+        "vespene": 175
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/armory"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ARMORYRESEARCH_TERRANVEHICLEWEAPONSLEVEL2"
+    },
+    {
+      "id": "terran/vehicle_weapons_3",
+      "kind": "upgrade",
+      "sc2_name": "TERRANVEHICLEWEAPONSLEVEL3",
+      "display_name_zh": "车辆武器等级 3",
+      "description_zh": "提升车辆攻击力。",
+      "aliases_zh": [
+        "车辆攻 3"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 250,
+        "vespene": 250
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/armory"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ARMORYRESEARCH_TERRANVEHICLEWEAPONSLEVEL3"
+    },
+    {
+      "id": "terran/ship_weapons_1",
+      "kind": "upgrade",
+      "sc2_name": "TERRANSHIPWEAPONSLEVEL1",
+      "display_name_zh": "舰船武器等级 1",
+      "description_zh": "提升舰船攻击力。",
+      "aliases_zh": [
+        "舰船攻 1"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/armory"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ARMORYRESEARCH_TERRANSHIPWEAPONSLEVEL1"
+    },
+    {
+      "id": "terran/ship_weapons_2",
+      "kind": "upgrade",
+      "sc2_name": "TERRANSHIPWEAPONSLEVEL2",
+      "display_name_zh": "舰船武器等级 2",
+      "description_zh": "提升舰船攻击力。",
+      "aliases_zh": [
+        "舰船攻 2"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 175,
+        "vespene": 175
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/armory"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ARMORYRESEARCH_TERRANSHIPWEAPONSLEVEL2"
+    },
+    {
+      "id": "terran/ship_weapons_3",
+      "kind": "upgrade",
+      "sc2_name": "TERRANSHIPWEAPONSLEVEL3",
+      "display_name_zh": "舰船武器等级 3",
+      "description_zh": "提升舰船攻击力。",
+      "aliases_zh": [
+        "舰船攻 3"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 250,
+        "vespene": 250
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/armory"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ARMORYRESEARCH_TERRANSHIPWEAPONSLEVEL3"
+    },
+    {
+      "id": "terran/vehicle_ship_plating_1",
+      "kind": "upgrade",
+      "sc2_name": "TERRANVEHICLEANDSHIPARMORSLEVEL1",
+      "display_name_zh": "车辆舰船护甲等级 1",
+      "description_zh": "提升车辆与舰船护甲。",
+      "aliases_zh": [
+        "机械防 1"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/armory"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ARMORYRESEARCH_TERRANVEHICLEANDSHIPPLATINGLEVEL1"
+    },
+    {
+      "id": "terran/vehicle_ship_plating_2",
+      "kind": "upgrade",
+      "sc2_name": "TERRANVEHICLEANDSHIPARMORSLEVEL2",
+      "display_name_zh": "车辆舰船护甲等级 2",
+      "description_zh": "提升车辆与舰船护甲。",
+      "aliases_zh": [
+        "机械防 2"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 175,
+        "vespene": 175
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/armory"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ARMORYRESEARCH_TERRANVEHICLEANDSHIPPLATINGLEVEL2"
+    },
+    {
+      "id": "terran/vehicle_ship_plating_3",
+      "kind": "upgrade",
+      "sc2_name": "TERRANVEHICLEANDSHIPARMORSLEVEL3",
+      "display_name_zh": "车辆舰船护甲等级 3",
+      "description_zh": "提升车辆与舰船护甲。",
+      "aliases_zh": [
+        "机械防 3"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 250,
+        "vespene": 250
+      },
+      "build_time": 65,
+      "researched_from": [
+        "terran/armory"
+      ],
+      "requires_techlab": false,
+      "research_ability": "ARMORYRESEARCH_TERRANVEHICLEANDSHIPPLATINGLEVEL3"
+    },
+    {
+      "id": "terran/drilling_claws",
+      "kind": "upgrade",
+      "sc2_name": "DRILLCLAWS",
+      "display_name_zh": "钻地爪",
+      "description_zh": "地狱犬变形速度大幅提升。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 60,
+      "researched_from": [
+        "terran/factory"
+      ],
+      "requires_techlab": true,
+      "research_ability": "RESEARCH_DRILLINGCLAWS"
+    },
+    {
+      "id": "terran/smart_servos",
+      "kind": "upgrade",
+      "sc2_name": "SMARTSERVOS",
+      "display_name_zh": "智能伺服系统",
+      "description_zh": "提升雷神与维京模式切换速度。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 40,
+      "researched_from": [
+        "terran/factory"
+      ],
+      "requires_techlab": true,
+      "research_ability": "RESEARCH_SMARTSERVOS"
+    },
+    {
+      "id": "terran/infernal_preigniter",
+      "kind": "upgrade",
+      "sc2_name": "HIGHCAPACITYBARRELS",
+      "display_name_zh": "地狱火预燃器",
+      "description_zh": "提升地狱火对轻甲伤害。SC2 枚举名 HIGHCAPACITYBARRELS 与游戏名不一致。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 60,
+      "researched_from": [
+        "terran/factory"
+      ],
+      "requires_techlab": true,
+      "research_ability": "RESEARCH_INFERNALPREIGNITER"
+    },
+    {
+      "id": "terran/cyclone_lock_on_damage",
+      "kind": "upgrade",
+      "sc2_name": "CYCLONELOCKONDAMAGEUPGRADE",
+      "display_name_zh": "飓风锁定伤害",
+      "description_zh": "提升飓风锁定伤害。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 60,
+      "researched_from": [
+        "terran/factory"
+      ],
+      "requires_techlab": true,
+      "research_ability": "RESEARCH_CYCLONELOCKONDAMAGE"
+    },
+    {
+      "id": "terran/banshee_cloak",
+      "kind": "upgrade",
+      "sc2_name": "BANSHEECLOAK",
+      "display_name_zh": "女妖隐形",
+      "description_zh": "女妖获得隐形能力。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 80,
+      "researched_from": [
+        "terran/starport"
+      ],
+      "requires_techlab": true,
+      "research_ability": "RESEARCH_BANSHEECLOAKINGFIELD"
+    },
+    {
+      "id": "terran/banshee_speed",
+      "kind": "upgrade",
+      "sc2_name": "BANSHEESPEED",
+      "display_name_zh": "女妖提速",
+      "description_zh": "提升女妖移动速度。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 60,
+      "researched_from": [
+        "terran/starport"
+      ],
+      "requires_techlab": true,
+      "research_ability": "RESEARCH_BANSHEEHYPERFLIGHTROTORS"
+    },
+    {
+      "id": "terran/interference_matrix",
+      "kind": "upgrade",
+      "sc2_name": "INTERFERENCEMATRIX",
+      "display_name_zh": "干扰矩阵",
+      "description_zh": "乌鸦获得干扰矩阵技能。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 60,
+      "researched_from": [
+        "terran/starport"
+      ],
+      "requires_techlab": true,
+      "research_ability": "STARPORTTECHLABRESEARCH_RESEARCHRAVENINTERFERENCEMATRIX"
+    },
+    {
+      "id": "terran/personal_cloaking",
+      "kind": "upgrade",
+      "sc2_name": "PERSONALCLOAKING",
+      "display_name_zh": "幽灵永久隐形",
+      "description_zh": "幽灵获得永久隐形能力。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 80,
+      "researched_from": [
+        "terran/ghost_academy"
+      ],
+      "requires_techlab": false,
+      "research_ability": "RESEARCH_PERSONALCLOAKING"
+    },
+    {
+      "id": "terran/battlecruiser_weapon_refit",
+      "kind": "upgrade",
+      "sc2_name": "BATTLECRUISERENABLESPECIALIZATIONS",
+      "display_name_zh": "战列巡航舰武器改装",
+      "description_zh": "解锁战列巡航舰特殊武器。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 60,
+      "researched_from": [
+        "terran/fusion_core"
+      ],
+      "requires_techlab": false,
+      "research_ability": "RESEARCH_BATTLECRUISERWEAPONREFIT"
+    },
+    {
+      "id": "terran/liberator_range",
+      "kind": "upgrade",
+      "sc2_name": "LIBERATORAGRANGEUPGRADE",
+      "display_name_zh": "解放者对地射程",
+      "description_zh": "提升解放者防卫模式射程。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 60,
+      "researched_from": [
+        "terran/fusion_core"
+      ],
+      "requires_techlab": false,
+      "research_ability": "FUSIONCORERESEARCH_RESEARCHBALLISTICRANGE"
+    },
+    {
+      "id": "terran/medivac_energy",
+      "kind": "upgrade",
+      "sc2_name": "MEDIVACCADUCEUSREACTOR",
+      "display_name_zh": "医疗运输机能量升级",
+      "description_zh": "提升医疗运输机能量恢复。",
+      "aliases_zh": [],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 60,
+      "researched_from": [
+        "terran/fusion_core"
+      ],
+      "requires_techlab": false,
+      "research_ability": "FUSIONCORERESEARCH_RESEARCHMEDIVACENERGYUPGRADE"
+    }
+  ],
+  "display_name_zh": "人类",
+  "aliases_zh": [
+    "人族",
+    "人类",
+    "T"
+  ]
+}

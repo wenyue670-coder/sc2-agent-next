@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SC2 Agent Next · Live Cockpit</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">⚡</span>
+        <div>
+          <h1>SC2 Agent Next</h1>
+          <p>Live Cockpit</p>
+        </div>
+      </div>
+      <div class="top-status">
+        <a href="/hud" target="_blank" class="hud-link">🎮 HUD</a>
+        <a href="/setup" class="hud-link" title="首次设置 / API Key">🔧 设置</a>
+        <button id="overlay-open" class="hud-link" title="打开桌面悬浮窗">🪟 悬浮窗</button>
+        <button id="shutdown" class="hud-link danger" title="退出整个 Agent 服务">⏻ 退出</button>
+        <span id="connection-status" class="badge">离线</span>
+        <span id="data-source" class="badge demo" hidden>演示数据</span>
+        <span id="game-time" class="time-badge">0.0s</span>
+      </div>
+    </header>
+
+    <!-- Trust strip: demo-data notice and commands SC2 refused to execute (005 U1/U2). -->
+    <div id="alert-strip" class="alert-strip" hidden></div>
+
+    <div class="guidance-bar">
+      <div class="guidance-status">
+        <span class="status-dot" id="guidance-dot"></span>
+        <span id="guidance-text">正在连接...</span>
+      </div>
+      <div class="guidance-actions">
+        <!-- 图标旁边必须有字：tooltip 只在鼠标悬停时出现，触屏与读屏软件都拿不到，
+             而这七个按钮此前的可访问名就是一个 emoji。 -->
+        <button class="btn quick-action" data-quick="前压" title="前压" aria-label="前压">
+          <span aria-hidden="true">⚔️</span><span class="qa-text">前压</span>
+        </button>
+        <button class="btn quick-action" data-quick="守家" title="守家" aria-label="守家">
+          <span aria-hidden="true">🛡️</span><span class="qa-text">守家</span>
+        </button>
+        <button class="btn quick-action" data-quick="撤退" title="撤退" aria-label="撤退">
+          <span aria-hidden="true">🏃</span><span class="qa-text">撤退</span>
+        </button>
+        <button class="btn quick-action" data-quick="补兵" title="补兵" aria-label="补兵">
+          <span aria-hidden="true">📥</span><span class="qa-text">补兵</span>
+        </button>
+        <button class="btn quick-action" data-quick="开矿" title="开矿" aria-label="开矿">
+          <span aria-hidden="true">⛏️</span><span class="qa-text">开矿</span>
+        </button>
+        <button class="btn quick-action" data-tab-target="tactics" title="战术工作台" aria-label="战术工作台">
+          <span aria-hidden="true">🧩</span><span class="qa-text">战术</span>
+        </button>
+        <button class="btn quick-action" data-tab-target="plan" title="规划工作台" aria-label="规划工作台">
+          <span aria-hidden="true">🗺</span><span class="qa-text">规划</span>
+        </button>
+      </div>
+    </div>
+
+    <section class="console chat-center">
+      <div class="chat-head">
+        <span class="chat-title">💬 和 Agent 对话</span>
+        <span style="display:inline-flex;gap:8px;align-items:center">
+          <button id="chat-selfcheck" class="hud-link" type="button" title="检查聊天接口/后端/LLM 状态">🩺 自检</button>
+          <span id="llm-status" class="badge">LLM 状态...</span>
+        </span>
+      </div>
+      <div id="chat-history" class="chat-history">
+        <div class="chat-msg bot">你好，我是 SC2 Agent。可以直接用自然语言指挥我，例如“前压”或“生成战术：追猎打带跑”。</div>
+      </div>
+      <form id="command-form">
+        <input id="command-input" type="text" placeholder="用自然语言指挥 Agent..." autocomplete="off" />
+        <select id="asr-mode" title="语音识别方式">
+          <option value="browser">浏览器</option>
+          <option value="cloud">云端</option>
+        </select>
+        <button type="button" id="voice-btn" title="语音指挥">🎤</button>
+        <button type="submit">发送</button>
+      </form>
+      <div id="command-result" class="command-output"></div>
+    </section>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="overview">概览</button>
+      <button class="tab" data-tab="map">地图</button>
+      <button class="tab" data-tab="production">生产</button>
+      <button class="tab" data-tab="flow">Flow</button>
+      <button class="tab" data-tab="tactics">战术</button>
+      <button class="tab" data-tab="plan">规划</button>
+    </nav>
+
+    <main>
+      <!-- Overview -->
+      <section id="overview" class="panel active">
+        <div class="resource-grid">
+          <div class="resource-card minerals">
+            <span class="icon">💎</span>
+            <div><label>晶体矿</label><strong id="minerals">-</strong></div>
+          </div>
+          <div class="resource-card vespene">
+            <span class="icon">🛢️</span>
+            <div><label>瓦斯</label><strong id="vespene">-</strong></div>
+          </div>
+          <div class="resource-card supply">
+            <span class="icon">📦</span>
+            <div><label>补给</label><strong id="supply">-</strong></div>
+          </div>
+          <div class="resource-card army">
+            <span class="icon">⚔️</span>
+            <div><label>单位</label><strong id="unit-count">-</strong></div>
+          </div>
+        </div>
+
+        <div class="card" id="current-strategy-card">
+          <h3>当前执行</h3>
+          <div id="current-strategy" class="flow-item">等待数据...</div>
+        </div>
+
+        <div class="two-col">
+          <details class="card collapsible">
+            <summary>部队构成</summary>
+            <div id="unit-summary" class="chip-list">等待数据...</div>
+          </details>
+          <details class="card collapsible">
+            <summary>建筑</summary>
+            <div id="building-summary" class="chip-list">等待数据...</div>
+          </details>
+        </div>
+        <details class="card collapsible">
+          <summary>自动运营</summary>
+          <label class="macro-toggle">
+            <input type="checkbox" id="macro-enabled" />
+            启用自动造工 / 补人口 / 造兵
+          </label>
+          <span id="macro-status" class="muted"></span>
+        </details>
+        <details class="card collapsible">
+          <summary>生产队列</summary>
+          <div id="production-queue" class="production-queue">等待数据...</div>
+        </details>
+        <details class="card collapsible">
+          <summary>战斗事件</summary>
+          <div id="event-panel" class="event-panel">等待数据...</div>
+        </details>
+      </section>
+
+      <!-- Map -->
+      <section id="map" class="panel">
+        <div class="card">
+          <h3>实时地图</h3>
+          <canvas
+            id="map-canvas"
+            width="800"
+            height="600"
+            tabindex="0"
+            role="img"
+            aria-label="实时地图：显示己方与敌方单位、建筑、区域与战术线；点击地图或使用下方的坐标下令指挥部队"
+          ></canvas>
+          <div class="legend">
+            <span><i class="dot building"></i>建筑</span>
+            <span><i class="dot unit"></i>单位</span>
+            <!-- 每个可选图层都报自己有多少格数据：打开后画面没变化时，玩家要能分清
+                 "这局本来就没有"和"这个开关坏了"。点击级走查实测：人族局里菌毯与扩建
+                 挂点永远是空的，而界面此前一个字都不说。 -->
+            <label><input type="checkbox" id="layer-creep" /> 菌毯<span id="layer-creep-count" class="layer-count"></span></label>
+            <label><input type="checkbox" id="layer-visibility" /> 视野<span id="layer-visibility-count" class="layer-count"></span></label>
+            <label><input type="checkbox" id="layer-power" /> 能量场<span id="layer-power-count" class="layer-count"></span></label>
+            <label
+              ><input type="checkbox" id="layer-addon_attachment" /> 扩建挂点<span
+                id="layer-addon_attachment-count"
+                class="layer-count"
+              ></span
+            ></label>
+            <label><input type="checkbox" id="layer-regions" checked /> 区域</label>
+            <label><input type="checkbox" id="layer-minerals" checked /> 矿区/气矿</label>
+            <label><input type="checkbox" id="layer-spawns" checked /> 出生点</label>
+            <label><input type="checkbox" id="layer-tactical" checked /> 战术线</label>
+            <!-- These two can legitimately have nothing to draw, so the count is shown:
+                 a toggle that paints nothing looks broken otherwise (005 死按钮). -->
+            <label><input type="checkbox" id="layer-planned" checked /> 未来建筑<span id="layer-planned-count" class="layer-count"></span></label>
+            <label><input type="checkbox" id="layer-clusters" /> 单位集群<span id="layer-clusters-count" class="layer-count"></span></label>
+          </div>
+          <div class="legend direct-legend">
+            <span>点击地图指挥：</span>
+            <button class="direct-action active" data-direct-action="move">移动</button>
+            <button class="direct-action" data-direct-action="attack">攻击</button>
+          </div>
+          <!-- Keyboard/screen-reader path to the same command as a map click (005 U11):
+               clicking a canvas was the only way to give a positional order. -->
+          <div class="legend direct-legend">
+            <label for="direct-x">坐标下令：X</label>
+            <input id="direct-x" type="number" step="1" min="0" style="width:80px;background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:4px" />
+            <label for="direct-y">Y</label>
+            <input id="direct-y" type="number" step="1" min="0" style="width:80px;background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:4px" />
+            <button id="direct-send" class="direct-action" type="button">下令</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Production -->
+      <section id="production" class="panel">
+        <div class="card">
+          <h3>资源曲线</h3>
+          <!-- What the projection itself says is unreliable (005 U12 / ADR-0036). -->
+          <div id="projection-warnings" class="alert-strip" style="margin:0 0 8px" hidden></div>
+          <canvas id="chart" width="800" height="300"></canvas>
+          <div class="legend">
+            <span><i class="line minerals"></i>矿物（实线）</span>
+            <span><i class="line vespene"></i>瓦斯（实线）</span>
+            <span><i class="line supply"></i>补给（实线）</span>
+            <span><i class="line proj"></i>投影（虚线）</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>生产泳道</h3>
+          <div id="production-lanes" class="production-lanes">等待数据...</div>
+        </div>
+      </section>
+
+      <!-- Tactics -->
+      <section id="tactics" class="panel">
+        <div class="card">
+          <h3>自然语言生成战术脚本</h3>
+          <div class="tactics-form" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+            <textarea id="tactics-description" placeholder="例如：追猎者打带跑，遇到敌人先集火再后撤" style="flex:1;min-width:280px;background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px;font-family:inherit" rows="2"></textarea>
+            <select id="tactics-race" style="background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:6px">
+              <option value="terran">人族</option>
+              <option value="protoss">神族</option>
+              <option value="zerg">虫族</option>
+            </select>
+            <button id="tactics-generate" class="hud-link" type="button">生成脚本</button>
+            <button id="tactics-edit" class="hud-link" type="button">AI 编辑</button>
+            <button id="tactics-apply" class="hud-link danger" type="button">应用并启用</button>
+          </div>
+          <textarea id="tactics-output" placeholder="生成的 JSON 会显示在这里，可直接编辑后应用" style="width:100%;height:280px;background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:10px;font-family:ui-monospace,Consolas,monospace;font-size:12px" spellcheck="false"></textarea>
+          <div id="tactics-status" class="muted" style="margin-top:6px"></div>
+        </div>
+      </section>
+
+      <!-- Planning Workbench -->
+      <section id="plan" class="panel">
+        <div class="two-col">
+          <div class="card">
+            <h3>规划地图</h3>
+            <div style="display:flex;gap:6px;margin-bottom:6px;flex-wrap:wrap">
+              <select id="plan-map-select" style="flex:1;min-width:180px;background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:6px"></select>
+              <select id="plan-race" title="种族" style="background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:6px">
+                <option value="">默认种族</option>
+                <option value="terran">人族</option>
+                <option value="protoss">神族</option>
+                <option value="zerg">虫族</option>
+              </select>
+              <select id="plan-strategy" title="开局策略" style="background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:6px">
+                <option value="">不自动执行策略</option>
+                <option value="sustain_push">持续步兵进攻（人族，需自动运营）</option>
+                <option value="worker_rush">工人冲锋</option>
+                <option value="worker_move">工人机动</option>
+                <option value="bio_push">两船兵前压</option>
+                <option value="hold_ramp">守斜坡</option>
+              </select>
+              <label>游戏秒数 <input id="plan-game-seconds" type="number" min="1" step="1" placeholder="留空不限时" style="width:110px;background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:6px" /></label>
+              <button id="plan-map-start" class="hud-link" type="button">启动所选地图</button>
+              <button id="plan-map-stop" class="hud-link danger" type="button">停止对局</button>
+            </div>
+            <!-- Service-mode status: without this the buttons above were dead controls (005 U4/U10). -->
+            <div id="plan-game-status" class="muted" style="margin-bottom:6px">正在读取对局状态...</div>
+            <canvas id="plan-canvas" width="400" height="300" style="width:100%;background:var(--panel-2);border:1px solid var(--border);border-radius:8px"></canvas>
+            <div id="plan-map-legend" class="legend"></div>
+          </div>
+          <div class="card">
+            <h3>战局规划</h3>
+            <p class="muted">选择「多步任务」描述目标，或在聊天框输入「规划：先造两个枪兵，等我通知再守家」。生成后请核对步骤。</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+              <input id="plan-message" type="text" placeholder="输入守家、进攻或开矿，或选择目标" style="flex:1;min-width:220px;background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px" />
+              <select id="plan-focus" style="background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:6px">
+                <option value="auto">自动</option>
+                <option value="mission">多步任务</option>
+                <option value="defend">防守</option>
+                <option value="attack">进攻</option>
+                <option value="expand">扩张</option>
+              </select>
+              <button id="plan-generate" class="hud-link" type="button">生成规划</button>
+              <button id="plan-apply" class="hud-link danger" type="button" disabled>确认应用</button>
+              <select id="plan-history" aria-label="选择要撤销的本局方案" hidden></select>
+              <button id="plan-rollback" class="hud-link" type="button" disabled>撤销选中方案</button>
+              <button id="plan-audit" class="hud-link" type="button">查看审计</button>
+            </div>
+            <div id="plan-summary" class="flow-item" style="margin-bottom:8px">等待规划...</div>
+            <div id="plan-rationale" class="flow-list" style="white-space:pre-line"></div>
+            <div id="plan-production" class="flow-list" style="margin-top:8px;white-space:pre-line"></div>
+            <div id="plan-result" class="muted" style="margin-top:8px" role="status"></div>
+            <section class="flow-item" id="directive-preview" hidden style="margin:12px 0;padding:14px">
+              <h3 style="margin:0 0 6px">本局指挥</h3>
+              <p id="directive-current" aria-live="polite"></p>
+              <p id="directive-receipts" class="muted"></p>
+              <p class="muted">预览不会发令。确认后记录本局分工，不会自动派兵，也不会叫停未绑定的部队。明确接管的单位会退出自动战术指令，归还后恢复。</p>
+              <label for="directive-input">玩家原话</label>
+              <textarea id="directive-input" rows="3" maxlength="512" style="width:100%;box-sizing:border-box"
+                placeholder="先把经济养起来，侦察别断，等我说了再出门。"></textarea>
+              <details style="margin:8px 0">
+                <summary>指定部分单位</summary>
+                <label for="directive-units" class="muted">按住 Ctrl 或 Shift 多选，变更选区后请重新预览</label>
+                <select id="directive-units" multiple size="4" style="display:block;width:100%"></select>
+              </details>
+              <button type="button" class="hud-link" id="directive-send" disabled>理解这句话</button>
+              <button type="button" class="hud-link" id="directive-check" hidden>只核对，不写入</button>
+              <button type="button" class="hud-link" id="directive-confirm" hidden>确认本局分工</button>
+              <button type="button" class="hud-link" id="directive-reset">清空预览</button>
+              <p id="directive-status" role="status" class="muted">等待本局状态。</p>
+              <div id="directive-body" style="white-space:pre-wrap;overflow-wrap:anywhere" aria-live="polite"></div>
+            </section>
+            <div id="mission-live" hidden style="border-top:1px solid var(--border);margin-top:16px;padding-top:12px">
+              <h3 id="mission-heading">任务进度</h3>
+              <div id="mission-steps" style="white-space:pre-wrap;line-height:1.7"></div>
+              <p class="muted" id="mission-message" role="status"></p>
+              <button type="button" class="hud-link" id="mission-continue" hidden>继续任务</button>
+            </div>
+            <div style="border-top:1px solid var(--border);margin-top:16px;padding-top:12px">
+              <h3>模型临场指挥</h3>
+              <p id="posture-live" class="muted"></p>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <button type="button" id="posture-preview" class="hud-link" disabled>请模型判断</button>
+                <button type="button" id="posture-apply" class="hud-link" hidden>确认调整</button>
+                <button type="button" id="posture-cancel" class="hud-link" hidden>恢复本地调度</button>
+              </div>
+              <p id="posture-result" class="muted" role="status"></p>
+              <h3>长期科技与经济规划</h3>
+              <p id="campaign-live" class="muted"></p>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <button type="button" id="campaign-local" class="hud-link" disabled>本地评估</button>
+                <button type="button" id="campaign-preview" class="hud-link" disabled>模型评估</button>
+                <button type="button" id="campaign-arbitrate" class="hud-link" disabled>联合评估</button>
+                <button type="button" id="campaign-prepare-local" class="hud-link" disabled>本地战术预案</button>
+                <button type="button" id="campaign-prepare" class="hud-link" disabled>模型战术预案</button>
+                <button type="button" id="campaign-arms-local" class="hud-link" disabled>本地混编方案</button>
+                <button type="button" id="campaign-arms" class="hud-link" disabled>模型混编方案</button>
+                <button type="button" id="campaign-stop-plan" class="hud-link" hidden>停止战术预案</button>
+                <button type="button" id="campaign-recover-local" class="hud-link" hidden>本地重整建议</button>
+                <button type="button" id="campaign-recover" class="hud-link" hidden>联合重整建议</button>
+                <button type="button" id="campaign-stop-recovery" class="hud-link" hidden>停止本波重整</button>
+                <button type="button" id="campaign-apply" class="hud-link" hidden>确认方案</button>
+                <button type="button" id="campaign-cancel" class="hud-link" hidden>停止新增投资</button>
+              </div>
+              <p id="campaign-result" class="muted" role="status"></p>
+              <h3>战术复盘</h3>
+              <p id="review-forecast" class="muted"></p>
+              <p id="review-hint" role="status" class="muted"></p>
+              <div id="review-events" style="white-space:pre-wrap;line-height:1.7;max-height:16em;overflow:auto"></div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0">
+                <input id="review-goal" aria-label="新方案目标" placeholder="留空采用建议，或输入新的后续目标" maxlength="400"
+                  style="flex:1;min-width:180px;background:var(--panel-2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px" />
+                <button id="review-replan" class="hud-link" type="button" disabled>预览新方案</button>
+              </div>
+              <div id="review-result" role="status" class="muted"></div>
+              <h3>本局对话记忆</h3>
+              <p class="muted">保留一条偏好和最近六轮对话。使用模型时，相关上下文会随咨询、复盘和规划发送。清空不会撤销任务。</p>
+              <button type="button" class="hud-link" id="memory-view">查看记忆</button>
+              <button type="button" class="hud-link" id="memory-clear">清空记忆</button>
+              <div id="memory-lines" style="white-space:pre-wrap;overflow-wrap:anywhere;margin-top:8px" role="status"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flow -->
+      <section id="flow" class="panel">
+        <div class="card">
+          <h3>策略状态</h3>
+          <div id="flow-strategies" class="flow-list">正在读取策略状态…</div>
+        </div>
+        <div class="card">
+          <h3>兵权组</h3>
+          <div id="flow-groups" class="flow-list">正在读取兵权组…</div>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SC2 Agent · 指挥中心</title><link rel="stylesheet" href="./base.css"><link rel="stylesheet" href="./live.css"><script type="module" src="./app.js"></script></head><body>
+<div id="tfc" lang="zh-CN" aria-label="SC2 Agent 战术指挥中心">
+  <div class="t-shell">
+    <header class="t-head">
+      <div class="brand"><svg width="42" height="38" viewBox="0 0 48 42" aria-hidden="true"><path fill="#40e5f7" d="M24 1 46 36l-11-4L24 15 13 32 2 36z"/><path fill="#99f4ff" d="m24 1 1 13-12 18L2 36z"/><path fill="#45dfed" d="m24 22 9 16-9-5-9 5z"/><path fill="#268fa6" d="M6 20 0 16l9-1zm36 0 6-4-9-1z"/></svg><strong>SC2 <em>AGENT</em></strong></div>
+      <nav aria-label="主导航"><button data-act="home" class="chosen"><i data-i="radar"></i>指挥中心</button><button data-act="plan"><i data-i="plan"></i>战术规划</button><button data-act="game"><i data-i="settings"></i>对局管理</button></nav>
+      <div class="resources" aria-label="本局资源">
+        <span title="晶体矿"><svg viewBox="0 0 24 24"><path fill="#3395ec" d="M1 11 6 6l5 15-7-3zm13 10 4-13 5-1-3 11z"/><path fill="#7fdafa" d="M1 11 6 6l-1 7zm17-3 5-1-5 7z"/><path fill="#1f70cd" d="m7 6 5-5 5 5-3 15h-4z"/><path fill="#67bfff" d="m7 6 5-5-1 20h-1z"/><path fill="#bfedff" d="M7 6 12 1l5 5-5 3z"/></svg><b id="ore"></b></span>
+        <span title="高能瓦斯"><svg viewBox="0 0 24 24"><path fill="#8ce6a4" d="m12 1 6 3v5l5 3v7l-6 3-5-3-5 3-6-3v-7l5-3V4z"/><path fill="#24694e" d="m7 10 5 3 5-3 5 3-5 3-5-3-5 3-5-3zM8 5l4 2 4-2v4l-4 2-4-2z"/><path fill="#44b77a" d="M7 16v5l5-3v-5zm10 0v5l5-3v-5z"/></svg><b id="gas"></b></span>
+        <span title="已用人口 / 人口上限"><i data-i="people"></i><b id="supply"></b></span>
+      </div>
+      <div class="clock"><i data-i="clock"></i><b id="time"></b></div>
+      <button class="ib headsettings" data-act="help" aria-label="使用说明"><i data-i="book"></i></button>
+    </header>
+    <div class="theater">
+      <aside class="wing leftwing">
+        <div class="section-head"><i data-i="layers"></i><h2>作战编组</h2><span class="num" id="groupCount">00</span><button class="ib end" data-act="teams" aria-label="选择单位"><i data-i="list"></i></button></div>
+        <div id="roster"></div>
+        <div class="takebar"><button id="take" data-act="take"></button></div>
+        <section class="production">
+          <div class="section-head"><i data-i="factory"></i><h2>生产队列</h2><span class="num" id="nq"></span><button data-act="build" class="ib end" aria-label="生产详情"><i data-i="list"></i></button></div>
+          <div id="queue"></div>
+        </section>
+      </aside>
+      <section class="middle">
+        <div id="terrain" role="group" aria-label="战术地图">
+          <canvas id="ground" aria-hidden="true"></canvas><canvas id="tactical" aria-hidden="true"></canvas>
+          <div id="labels"></div>
+          <div id="nativeView" hidden>
+            <canvas id="nativeScene" aria-label="本局游戏画面"></canvas>
+            <canvas id="nativeMini" title="点击小地图移动镜头" aria-label="游戏小地图，点击可移动镜头"></canvas>
+            <span id="nativeLoop"></span>
+          </div><div id="standby" hidden><h2></h2><p></p><button data-act="game">对局管理</button></div>
+          <div class="m-top"><div class="mapname"><i data-i="map"></i><span id="mapTitle">战术地图</span></div><div class="m-actions"><button id="cameraSwitch" class="localArt" disabled>原生</button><button data-act="layers" class="localArt" id="grid">网格</button>
+            
+            <button data-act="expand" id="expand" class="ib" aria-label="展开地图"><i data-i="expand"></i></button>
+          </div></div>
+          <div class="zoom"><button data-act="plus" aria-label="放大" class="ib"><i data-i="plus"></i></button><button data-act="minus" aria-label="缩小" class="ib"><i data-i="minus"></i></button><button data-act="locate" aria-label="地图复位" class="ib"><i data-i="locate"></i></button></div>
+          <div class="legend"><span><u></u>我方</span><span><u></u>敌方</span><span><u></u>已选</span></div>
+          <div id="mapNotice" hidden></div>
+          <div id="layerlist" hidden></div>
+        </div>
+        <div class="deck">
+          <div id="quick"></div>
+          <form id="say"><i data-i="terminal"></i><input aria-label="输入战术指令" autocomplete="off" id="msg" maxlength="512" placeholder="向 AI 下令，例如「补兵」"><button type="button" class="ib" aria-label="指令示例" data-act="samples"><i data-i="book"></i></button><button type="submit" class="send" aria-label="核对指令"><i data-i="send"></i></button></form>
+        </div>
+      </section>
+      <aside class="wing rightwing">
+        <section class="ai-block">
+          <div class="section-head"><i data-i="brain"></i><h2>AI 指挥官</h2><div class="end signal" id="aiState"></div></div>
+          <div class="ai-hero">
+            <canvas id="core" width="328" height="232" aria-hidden="true"></canvas>
+            <div class="eyebrow">当前战术</div>
+            <h2 id="goal"></h2>
+            <div class="phase" id="phase"></div>
+          </div>
+          <p id="decision"></p>
+          <div class="advisorLinks"><button data-act="advisor" class="details-link" id="aiOpen">AI 研判</button><button data-act="explain" class="details-link">指挥详情<i data-i="arrow"></i></button></div>
+        </section>
+        <section class="feed">
+          <div class="feedtabs"><button data-act="feed" class="chosen">战场动态</button><button data-act="orders">执行回执<span id="dot" hidden></span></button><button class="ib end" data-act="log" aria-label="全部记录"><i data-i="expand"></i></button></div>
+          <div id="events"></div>
+        </section>
+      </aside>
+    </div>
+    <footer><span class="online"><span class="lamp"></span><span id="connection">正在连接</span></span><span class="split"></span><span class="subfoot" id="subfoot"></span><span class="end" id="readout"></span><span class="split"></span><a href="/" id="original">旧驾驶舱 ↗</a></footer>
+    <div id="notice" role="status" aria-live="polite" hidden></div>
+  </div>
+  <dialog id="sheet" aria-labelledby="sheetTitle">
+    <div class="p-head"><h2 id="sheetTitle"></h2><button class="ib end" data-act="close" aria-label="关闭"><i data-i="close"></i></button></div>
+    <div class="content">
+      <div id="sheetTabs"></div>
+      <section data-view="game">
+        <h3>本地对局</h3>
+        <p id="plan-game-status">正在检查服务…</p>
+        <div class="fields">
+          <label>地图<select id="plan-map-select" aria-label="地图"></select></label>
+          <label>种族<select id="plan-race"><option value="terran">人族</option><option value="protoss">星灵</option><option value="zerg">异虫</option></select></label>
+          <label>开局策略<select id="plan-strategy"><option value="">不预设</option><option value="sustain_push">持续步兵进攻</option><option value="worker_rush">工人冲锋</option><option value="worker_move">工人机动</option><option value="bio_push">步兵前压</option><option value="hold_ramp">守斜坡</option></select></label>
+          <label>游戏秒数<input id="plan-game-seconds" type="number" min="1" step="1" placeholder="留空不限时"></label>
+        </div>
+        <div class="actions"><button id="plan-map-start" class="primary" disabled>启动对局</button><button id="plan-map-stop" class="danger" disabled>停止对局</button></div>
+        <p id="gameResult" role="status"></p>
+        <h3>其他入口</h3>
+        <div class="actions"><a href="/">打开旧驾驶舱 ↗</a><a href="/setup">连接设置 ↗</a><a href="/hud" target="_blank" rel="noopener">悬浮面板 ↗</a></div><div class="actions"><button id="exitService" class="danger" data-act="exit">退出本地服务</button></div>
+      </section>
+      <section data-view="plan" id="plan">
+        <h3>任务与战术</h3>
+        <div class="actions"><select id="plan-focus" aria-label="规划类型"><option value="auto">自动</option><option value="mission">多步任务</option><option value="defend">防守</option><option value="attack">进攻</option><option value="expand">扩张</option></select><input id="plan-message" maxlength="512" placeholder="描述目标和限制，例如守住主矿" aria-label="规划目标"></div>
+        <div class="actions"><button id="plan-generate" class="primary">生成规划</button><button id="plan-apply" disabled>确认应用</button></div>
+        <div class="info"><div id="plan-summary">等待规划</div><div id="plan-rationale"></div><div id="plan-production"></div></div>
+        <p id="plan-result" role="status"></p>
+        <div id="mission-live" hidden><h3 id="mission-heading">任务进度</h3><div id="mission-steps"></div><p id="mission-message"></p><button id="mission-continue" hidden>继续任务</button></div>
+        <div class="actions"><select id="plan-history" aria-label="方案历史" hidden></select><button id="plan-rollback" disabled>撤销所选</button><button id="plan-audit">查看审计</button></div>
+      </section>
+      <section data-view="directive">
+        <p id="directiveOff">等待本局可用的指挥信息。人族对局可通过启动选项 --directives preview 开启预览，使用 --directives confirm 允许确认。</p>
+        <div id="directive-preview" hidden>
+          <h3>本局分工</h3>
+          <div class="info"><p id="directive-current"></p><p id="directive-receipts"></p></div>
+          <label>指挥意图<textarea id="directive-input" maxlength="512" rows="3" placeholder="例如先稳经济，视野别断，没看清别上"></textarea></label>
+          <details id="pickUnits"><summary>指定接管或归还的单位</summary><label>多选可按住 Ctrl 或 Shift<select id="directive-units" multiple size="5"></select></label></details>
+          <div class="actions"><button id="directive-send" class="primary" disabled>理解这句话</button><button id="directive-check" hidden>只核对，不写入</button><button id="directive-confirm" hidden>确认本局分工</button><button id="directive-reset">清空预览</button></div>
+          <p id="directive-status" role="status"></p><div id="directive-body"></div>
+          <p>分工确认会更新本局记忆。实际派兵与战果以对局观测为准。</p>
+        </div>
+      </section>
+      <section data-view="tactics">
+        <h3>战术脚本</h3>
+        <textarea id="tactics-description" rows="2" aria-label="战术描述" placeholder="描述战术，或输入对当前脚本的修改要求"></textarea>
+        <div class="actions"><select id="tactics-race" aria-label="战术种族"><option value="terran">人族</option><option value="protoss">星灵</option><option value="zerg">异虫</option></select><button id="tactics-generate">生成脚本</button><button id="tactics-edit">AI 编辑</button></div>
+        <textarea id="tactics-output" rows="9" aria-label="战术脚本 JSON" placeholder="生成或粘贴 JSON 脚本"></textarea>
+        <div class="actions"><button id="tactics-apply" class="primary">应用并启用</button><span id="tacticsGroup"></span></div>
+        <p id="tactics-status" role="status"></p>
+      </section>
+      <section data-view="advisor" id="advisor">
+        <div class="modelBar"><strong id="modelStatus">检查模型配置…</strong><a href="/setup" target="_blank" rel="noopener">模型设置 ↗</a></div>
+        <div class="actions"><button id="delegate" class="primary" disabled>委托模型</button><span id="delegateState"></span></div>
+        <p>默认逐次确认。委托后会在安全时机提交通过校验的混编、投资、战损重整或临场调整。本页本局最多 6 次，至少间隔 45 游戏秒。切到后台暂停新请求。手动研判会暂停委托。</p>
+        <div id="modelSummary" class="modelBar" hidden><strong id="roundStats"></strong><button id="exportDecisions" type="button">导出记录</button></div>
+        <p id="gameEvidence" hidden></p>
+        <div id="modelHistory" role="log"></div>
+                      <h3>模型临场指挥</h3>
+              <p id="posture-live" class="muted"></p>
+              <div class="actions">
+                <button type="button" id="posture-preview"  disabled>请模型判断</button>
+                <button type="button" id="posture-apply" class="primary"  hidden>确认调整</button>
+                <button type="button" id="posture-cancel"  hidden>恢复本地调度</button>
+              </div>
+              <p id="posture-result" class="muted" role="status"></p>
+              <h3>长期科技与经济规划</h3>
+              <p id="campaign-live" class="muted"></p>
+              <div class="actions">
+                <button type="button" id="campaign-local"  disabled>本地评估</button>
+                <button type="button" id="campaign-preview"  disabled>模型评估</button>
+                <button type="button" id="campaign-arbitrate"  disabled>联合评估</button>
+                <button type="button" id="campaign-prepare-local"  disabled>本地战术预案</button>
+                <button type="button" id="campaign-prepare"  disabled>模型战术预案</button>
+                <button type="button" id="campaign-arms-local"  disabled>本地混编方案</button>
+                <button type="button" id="campaign-arms"  disabled>模型混编方案</button>
+                <button type="button" id="campaign-stop-plan"  hidden>停止战术预案</button>
+                <button type="button" id="campaign-recover-local"  hidden>本地重整建议</button>
+                <button type="button" id="campaign-recover"  hidden>联合重整建议</button>
+                <button type="button" id="campaign-stop-recovery"  hidden>停止本波重整</button>
+                <button type="button" id="campaign-apply" class="primary"  hidden>确认方案</button>
+                <button type="button" id="campaign-cancel"  hidden>停止新增投资</button>
+              </div>
+              <p id="campaign-result" class="muted" role="status"></p>
+              <h3>战术复盘</h3>
+              <p id="review-forecast" class="muted"></p>
+              <p id="review-hint" role="status" class="muted"></p>
+              <div id="review-events"></div>
+              <div class="actions">
+                <input id="review-goal" aria-label="新方案目标" placeholder="留空采用建议，或输入新的后续目标" maxlength="400"
+                  />
+                <button id="review-replan"  type="button" disabled>预览新方案</button>
+              </div>
+              <div id="review-result" role="status" class="muted"></div>
+              <h3>本局对话记忆</h3>
+              <p class="muted">保留一条偏好和最近六轮对话。使用模型时，相关上下文会随咨询、复盘和规划发送。清空不会撤销任务。</p>
+              <button type="button"  id="memory-view">查看记忆</button>
+              <button type="button"  id="memory-clear">清空记忆</button>
+              <div id="memory-lines" role="status"></div>
+        <h3>指挥对话</h3>
+        <p>在主界面输入指令或询问战况。模型的补充分析也会显示在这里。</p>
+        <div id="chat-history" role="log"></div>
+      </section>
+      <section data-view="detail" id="details"></section>
+    </div>
+  </dialog>
+</div>
+</body></html>

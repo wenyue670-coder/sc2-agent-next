@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest-tmp/
+.pytest-tmp2/
+.pytest-user-config/
+.pytest-work/
+.arch-check-*/
+.coverage
+htmlcov/
+.venv-check/
+venv/
+build/
+dist/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+pytest-cache-files-*/
+
+# Env and local data
+.env
+pip.ini
+logs/
+.sc2path
+config.json
+artifacts/
+# Local settings, generated game data and diagnostics
+.env.*
+!.env.example
+credentials.json
+*.pem
+*.key
+*.pfx
+*.log
+*.jsonl
+*.SC2Replay
+*.SC2Map
+*.SC2Mod
+*.SC2Assets
+*.dds
+*.mpq
+*.MPQ
+SC2_*/
+sc2mode-*/
+sc2ps-*/
+pytest-of-*/
+.coverage.*
+.coverage.xml
+coverage.xml
+node_modules/
+.DS_Store
+Thumbs.db
+/browser/static/command/sample.json

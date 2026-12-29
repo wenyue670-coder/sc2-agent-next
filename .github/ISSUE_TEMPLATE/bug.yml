@@ -1,0 +1,40 @@
+name: 问题报告
+description: 提交最小复现步骤与已脱敏的现象
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: 请勿粘贴令牌、完整配置、会话标识、私人路径、原始录像或游戏素材。安全问题请先阅读 SECURITY.md。
+  - type: input
+    id: environment
+    attributes:
+      label: 系统、Python 版本、项目版本或提交号
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 发生位置
+      options:
+        - 安装或启动
+        - 新版指挥中心
+        - 经典驾驶舱
+        - 引擎与游戏状态
+        - 模型辅助或指令理解
+        - 离线测试
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 最小复现步骤
+      description: 如涉及实战，请写明地图名、种族、难度、游戏时间和操作顺序。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 期望结果与实际表现
+      description: 尽量分别描述预览、提交回执和实际观察。仅附已脱敏的错误片段。
+    validations:
+      required: true

@@ -1,0 +1,91 @@
+{
+  "source": "artifacts/depot-resolution-20261024-200852/diagnostic/native-placement.jsonl",
+  "sha256": "73de3af29b68728f525d38011892e96a85238eb90f5e087baaf46bbc8c5d858b",
+  "observed_pairs": [
+    {
+      "submitted": [
+        145.5,
+        32.5
+      ],
+      "actual": [
+        146.0,
+        33.0
+      ],
+      "builder_position": [
+        145.68359375,
+        32.50048828125
+      ],
+      "native_structure_ref": 4352114690,
+      "issued_game_time": 16.607142857142858,
+      "observed_game_time": 17.321428571428573
+    },
+    {
+      "submitted": [
+        145.5,
+        34.5
+      ],
+      "actual": [
+        146.0,
+        35.0
+      ],
+      "builder_position": [
+        147.64306640625,
+        33.97412109375
+      ],
+      "native_structure_ref": 4361289729,
+      "issued_game_time": 93.57142857142858,
+      "observed_game_time": 94.64285714285715
+    },
+    {
+      "submitted": [
+        145.5,
+        30.5
+      ],
+      "actual": [
+        146.0,
+        31.0
+      ],
+      "builder_position": [
+        146.24169921875,
+        31.696044921875
+      ],
+      "native_structure_ref": 4365746178,
+      "issued_game_time": 160.71428571428572,
+      "observed_game_time": 162.67857142857144
+    },
+    {
+      "submitted": [
+        143.5,
+        28.5
+      ],
+      "actual": [
+        144.0,
+        29.0
+      ],
+      "builder_position": [
+        143.96142578125,
+        29.99072265625
+      ],
+      "native_structure_ref": 4371775490,
+      "issued_game_time": 281.9642857142857,
+      "observed_game_time": 283.75
+    },
+    {
+      "submitted": [
+        149.5,
+        28.5
+      ],
+      "actual": [
+        150.0,
+        29.0
+      ],
+      "builder_position": [
+        148.680419921875,
+        32.64111328125
+      ],
+      "native_structure_ref": 4364697603,
+      "issued_game_time": 425.53571428571433,
+      "observed_game_time": 427.3214285714286
+    }
+  ]
+}

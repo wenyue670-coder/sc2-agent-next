@@ -1,0 +1,1258 @@
+{
+  "catalog_schema_version": 1,
+  "race": "zerg",
+  "units": [
+    {
+      "id": "zerg/drone",
+      "kind": "worker",
+      "sc2_name": "DRONE",
+      "display_name_zh": "工蜂",
+      "description_zh": "虫族基础工人，负责采集与变形建筑。",
+      "aliases_zh": [
+        "农民",
+        "虫农"
+      ],
+      "roles": [
+        "worker"
+      ],
+      "capabilities": [
+        "build",
+        "gather",
+        "gather_gas"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 0
+      },
+      "supply_cost": 1,
+      "build_time": 12,
+      "produced_by": [
+        "zerg/hatchery"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "LARVATRAIN_DRONE"
+    },
+    {
+      "id": "zerg/zergling",
+      "kind": "army",
+      "sc2_name": "ZERGLING",
+      "display_name_zh": "跳虫",
+      "description_zh": "虫族基础近战单位，一次孵化两只。",
+      "aliases_zh": [
+        "小狗",
+        "狗"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 0
+      },
+      "supply_cost": 1,
+      "build_time": 13,
+      "produced_by": [
+        "zerg/hatchery"
+      ],
+      "requires": [
+        "zerg/spawning_pool"
+      ],
+      "requires_addon": null,
+      "production_ability": "LARVATRAIN_ZERGLING"
+    },
+    {
+      "id": "zerg/overlord",
+      "kind": "army",
+      "sc2_name": "OVERLORD",
+      "display_name_zh": "王虫",
+      "description_zh": "虫族补给与侦察单位。",
+      "aliases_zh": [
+        "房子",
+        "虫房子"
+      ],
+      "roles": [
+        "supply",
+        "scout"
+      ],
+      "capabilities": [
+        "fly",
+        "provide_supply"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "air"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 0
+      },
+      "supply_cost": 0,
+      "build_time": 12,
+      "produced_by": [
+        "zerg/hatchery"
+      ],
+      "requires": [],
+      "requires_addon": null,
+      "production_ability": "LARVATRAIN_OVERLORD",
+      "supply_provided": 8
+    },
+    {
+      "id": "zerg/queen",
+      "kind": "army",
+      "sc2_name": "QUEEN",
+      "display_name_zh": "虫后",
+      "description_zh": "虫族基地生产单位，负责注卵与防守。",
+      "aliases_zh": [
+        "女王",
+        "皇后"
+      ],
+      "roles": [
+        "army",
+        "caster"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "biological",
+        "ground",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 0
+      },
+      "supply_cost": 2,
+      "build_time": 25,
+      "produced_by": [
+        "zerg/hatchery"
+      ],
+      "requires": [
+        "zerg/spawning_pool"
+      ],
+      "requires_addon": null,
+      "production_ability": "TRAINQUEEN_QUEEN"
+    },
+    {
+      "id": "zerg/roach",
+      "kind": "army",
+      "sc2_name": "ROACH",
+      "display_name_zh": "蟑螂",
+      "description_zh": "虫族重甲地面单位，可快速回血。",
+      "aliases_zh": [
+        "蟑螂"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "biological",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 75,
+        "vespene": 25
+      },
+      "supply_cost": 2,
+      "build_time": 18,
+      "produced_by": [
+        "zerg/hatchery",
+        "zerg/lair",
+        "zerg/hive"
+      ],
+      "requires": [
+        "zerg/roach_warren"
+      ],
+      "requires_addon": null,
+      "production_ability": "LARVATRAIN_ROACH"
+    },
+    {
+      "id": "zerg/ravager",
+      "kind": "army",
+      "sc2_name": "RAVAGER",
+      "display_name_zh": "破坏者",
+      "description_zh": "蟑螂变形的远程范围攻击单位。",
+      "aliases_zh": [
+        "火蟑螂"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "biological",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 25,
+        "vespene": 75
+      },
+      "supply_cost": 3,
+      "build_time": 0,
+      "produced_by": [
+        "zerg/roach"
+      ],
+      "requires": [
+        "zerg/lair"
+      ],
+      "requires_addon": null,
+      "production_ability": "MORPHTORAVAGER_RAVAGER"
+    },
+    {
+      "id": "zerg/hydralisk",
+      "kind": "army",
+      "sc2_name": "HYDRALISK",
+      "display_name_zh": "刺蛇",
+      "description_zh": "虫族远程对空对地单位。",
+      "aliases_zh": [
+        "刺蛇",
+        "口水兵"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 50
+      },
+      "supply_cost": 2,
+      "build_time": 24,
+      "produced_by": [
+        "zerg/hatchery",
+        "zerg/lair",
+        "zerg/hive"
+      ],
+      "requires": [
+        "zerg/hydralisk_den"
+      ],
+      "requires_addon": null,
+      "production_ability": "LARVATRAIN_HYDRALISK"
+    },
+    {
+      "id": "zerg/lurker",
+      "kind": "army",
+      "sc2_name": "LURKERMP",
+      "display_name_zh": "潜伏者",
+      "description_zh": "刺蛇变形的埋地范围攻击单位。",
+      "aliases_zh": [
+        "地刺"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "biological",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 50,
+        "vespene": 100
+      },
+      "supply_cost": 3,
+      "build_time": 0,
+      "produced_by": [
+        "zerg/hydralisk"
+      ],
+      "requires": [
+        "zerg/lair",
+        "zerg/hydralisk_den"
+      ],
+      "requires_addon": null,
+      "production_ability": "MORPH_LURKER"
+    },
+    {
+      "id": "zerg/infestor",
+      "kind": "army",
+      "sc2_name": "INFESTOR",
+      "display_name_zh": "感染虫",
+      "description_zh": "虫族施法单位，可放真菌和神经寄生。",
+      "aliases_zh": [
+        "感染"
+      ],
+      "roles": [
+        "army",
+        "caster"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "biological",
+        "ground",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 150
+      },
+      "supply_cost": 2,
+      "build_time": 40,
+      "produced_by": [
+        "zerg/hatchery",
+        "zerg/lair",
+        "zerg/hive"
+      ],
+      "requires": [
+        "zerg/infestation_pit"
+      ],
+      "requires_addon": null,
+      "production_ability": "LARVATRAIN_INFESTOR"
+    },
+    {
+      "id": "zerg/swarm_host",
+      "kind": "army",
+      "sc2_name": "SWARMHOSTMP",
+      "display_name_zh": "宿主",
+      "description_zh": "可孵化免费单位攻击的虫族单位。",
+      "aliases_zh": [
+        "宿主"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "biological",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 75
+      },
+      "supply_cost": 3,
+      "build_time": 40,
+      "produced_by": [
+        "zerg/hatchery",
+        "zerg/lair",
+        "zerg/hive"
+      ],
+      "requires": [
+        "zerg/infestation_pit"
+      ],
+      "requires_addon": null,
+      "production_ability": "TRAIN_SWARMHOST"
+    },
+    {
+      "id": "zerg/baneling",
+      "kind": "army",
+      "sc2_name": "BANELING",
+      "display_name_zh": "毒爆虫",
+      "description_zh": "跳虫变形的自爆单位。",
+      "aliases_zh": [
+        "毒爆"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "ground"
+      ],
+      "costs": {
+        "minerals": 25,
+        "vespene": 25
+      },
+      "supply_cost": 1,
+      "build_time": 0,
+      "produced_by": [
+        "zerg/zergling"
+      ],
+      "requires": [
+        "zerg/baneling_nest"
+      ],
+      "requires_addon": null,
+      "production_ability": "MORPHTOBANELING_BANELING"
+    },
+    {
+      "id": "zerg/mutalisk",
+      "kind": "army",
+      "sc2_name": "MUTALISK",
+      "display_name_zh": "飞龙",
+      "description_zh": "虫族基础空中单位，弹射攻击。",
+      "aliases_zh": [
+        "飞龙"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "fly",
+        "attack"
+      ],
+      "tags": [
+        "light",
+        "biological",
+        "air"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "supply_cost": 2,
+      "build_time": 30,
+      "produced_by": [
+        "zerg/lair",
+        "zerg/hive"
+      ],
+      "requires": [
+        "zerg/spire"
+      ],
+      "requires_addon": null,
+      "production_ability": "LARVATRAIN_MUTALISK"
+    },
+    {
+      "id": "zerg/corruptor",
+      "kind": "army",
+      "sc2_name": "CORRUPTOR",
+      "display_name_zh": "腐化者",
+      "description_zh": "对空单位，可腐化敌方建筑。",
+      "aliases_zh": [
+        "腐化"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "fly",
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "biological",
+        "air"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 100
+      },
+      "supply_cost": 2,
+      "build_time": 30,
+      "produced_by": [
+        "zerg/lair",
+        "zerg/hive"
+      ],
+      "requires": [
+        "zerg/spire"
+      ],
+      "requires_addon": null,
+      "production_ability": "LARVATRAIN_CORRUPTOR"
+    },
+    {
+      "id": "zerg/viper",
+      "kind": "army",
+      "sc2_name": "VIPER",
+      "display_name_zh": "寄生王虫",
+      "description_zh": "虫族施法飞行单位，可拉拽和放雾。",
+      "aliases_zh": [
+        "飞蛇"
+      ],
+      "roles": [
+        "army",
+        "caster"
+      ],
+      "capabilities": [
+        "fly",
+        "attack"
+      ],
+      "tags": [
+        "biological",
+        "air",
+        "psionic"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 200
+      },
+      "supply_cost": 3,
+      "build_time": 40,
+      "produced_by": [
+        "zerg/hive"
+      ],
+      "requires": [
+        "zerg/greater_spire"
+      ],
+      "requires_addon": null,
+      "production_ability": "LARVATRAIN_VIPER"
+    },
+    {
+      "id": "zerg/ultralisk",
+      "kind": "army",
+      "sc2_name": "ULTRALISK",
+      "display_name_zh": "雷兽",
+      "description_zh": "虫族终极地面巨兽。",
+      "aliases_zh": [
+        "雷兽",
+        "大牛"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "biological",
+        "ground",
+        "massive"
+      ],
+      "costs": {
+        "minerals": 300,
+        "vespene": 200
+      },
+      "supply_cost": 6,
+      "build_time": 55,
+      "produced_by": [
+        "zerg/hive"
+      ],
+      "requires": [
+        "zerg/ultralisk_cavern"
+      ],
+      "requires_addon": null,
+      "production_ability": "LARVATRAIN_ULTRALISK"
+    },
+    {
+      "id": "zerg/brood_lord",
+      "kind": "army",
+      "sc2_name": "BROODLORD",
+      "display_name_zh": "巢虫领主",
+      "description_zh": "腐化者变形的远程空中单位。",
+      "aliases_zh": [
+        "大龙"
+      ],
+      "roles": [
+        "army"
+      ],
+      "capabilities": [
+        "fly",
+        "attack"
+      ],
+      "tags": [
+        "armored",
+        "biological",
+        "air",
+        "massive"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "supply_cost": 4,
+      "build_time": 0,
+      "produced_by": [
+        "zerg/corruptor"
+      ],
+      "requires": [
+        "zerg/greater_spire"
+      ],
+      "requires_addon": null,
+      "production_ability": "MORPHTOBROODLORD_BROODLORD"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "zerg/hatchery",
+      "kind": "structure",
+      "sc2_name": "HATCHERY",
+      "display_name_zh": "孵化场",
+      "description_zh": "虫族主基地，提供幼虫并生产王后。",
+      "aliases_zh": [
+        "基地",
+        "主基地"
+      ],
+      "roles": [
+        "town_hall",
+        "production"
+      ],
+      "capabilities": [
+        "train",
+        "receive_resources"
+      ],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 300,
+        "vespene": 0
+      },
+      "build_time": 71,
+      "produced_by": [
+        "zerg/drone"
+      ],
+      "requires": [],
+      "production_ability": "ZERGBUILD_HATCHERY",
+      "footprint_size": 5,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/extractor",
+      "kind": "structure",
+      "sc2_name": "EXTRACTOR",
+      "display_name_zh": "萃取器",
+      "description_zh": "建在气矿上，采集瓦斯。",
+      "aliases_zh": [
+        "气矿",
+        "气站"
+      ],
+      "roles": [
+        "resource"
+      ],
+      "capabilities": [
+        "gather_gas"
+      ],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 75,
+        "vespene": 0
+      },
+      "build_time": 21,
+      "produced_by": [
+        "zerg/drone"
+      ],
+      "requires": [],
+      "production_ability": "ZERGBUILD_EXTRACTOR",
+      "footprint_size": 3,
+      "place_on_geyser": true,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/spawning_pool",
+      "kind": "structure",
+      "sc2_name": "SPAWNINGPOOL",
+      "display_name_zh": "孵化池",
+      "description_zh": "解锁跳虫与虫族基础科技。",
+      "aliases_zh": [
+        "血池"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 200,
+        "vespene": 0
+      },
+      "build_time": 46,
+      "produced_by": [
+        "zerg/drone"
+      ],
+      "requires": [
+        "zerg/hatchery"
+      ],
+      "production_ability": "ZERGBUILD_SPAWNINGPOOL",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/evolution_chamber",
+      "kind": "structure",
+      "sc2_name": "EVOLUTIONCHAMBER",
+      "display_name_zh": "进化腔",
+      "description_zh": "研究虫族地面单位攻防。",
+      "aliases_zh": [
+        "BV"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 75,
+        "vespene": 0
+      },
+      "build_time": 35,
+      "produced_by": [
+        "zerg/drone"
+      ],
+      "requires": [
+        "zerg/hatchery"
+      ],
+      "production_ability": "ZERGBUILD_EVOLUTIONCHAMBER",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/roach_warren",
+      "kind": "structure",
+      "sc2_name": "ROACHWARREN",
+      "display_name_zh": "蟑螂巢",
+      "description_zh": "解锁蟑螂与相关科技。",
+      "aliases_zh": [
+        "蟑螂巢"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 0
+      },
+      "build_time": 40,
+      "produced_by": [
+        "zerg/drone"
+      ],
+      "requires": [
+        "zerg/hatchery"
+      ],
+      "production_ability": "ZERGBUILD_ROACHWARREN",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/baneling_nest",
+      "kind": "structure",
+      "sc2_name": "BANELINGNEST",
+      "display_name_zh": "毒爆虫巢",
+      "description_zh": "解锁毒爆虫。",
+      "aliases_zh": [
+        "毒爆巢"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 50
+      },
+      "build_time": 35,
+      "produced_by": [
+        "zerg/drone"
+      ],
+      "requires": [
+        "zerg/spawning_pool"
+      ],
+      "production_ability": "ZERGBUILD_BANELINGNEST",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/hydralisk_den",
+      "kind": "structure",
+      "sc2_name": "HYDRALISKDEN",
+      "display_name_zh": "刺蛇巢",
+      "description_zh": "解锁刺蛇与相关科技。",
+      "aliases_zh": [
+        "刺蛇巢"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 40,
+      "produced_by": [
+        "zerg/drone"
+      ],
+      "requires": [
+        "zerg/lair"
+      ],
+      "production_ability": "ZERGBUILD_HYDRALISKDEN",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/infestation_pit",
+      "kind": "structure",
+      "sc2_name": "INFESTATIONPIT",
+      "display_name_zh": "感染深渊",
+      "description_zh": "解锁感染虫等科技。",
+      "aliases_zh": [
+        "感染巢"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 40,
+      "produced_by": [
+        "zerg/drone"
+      ],
+      "requires": [
+        "zerg/lair"
+      ],
+      "production_ability": "ZERGBUILD_INFESTATIONPIT",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/spire",
+      "kind": "structure",
+      "sc2_name": "SPIRE",
+      "display_name_zh": "螺旋塔",
+      "description_zh": "解锁飞龙等空中单位。",
+      "aliases_zh": [
+        "VS"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 200,
+        "vespene": 200
+      },
+      "build_time": 50,
+      "produced_by": [
+        "zerg/drone"
+      ],
+      "requires": [
+        "zerg/lair"
+      ],
+      "production_ability": "ZERGBUILD_SPIRE",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/greater_spire",
+      "kind": "structure",
+      "sc2_name": "GREATERSPIRE",
+      "display_name_zh": "巨型螺旋塔",
+      "description_zh": "解锁巢虫领主等终极空军。",
+      "aliases_zh": [
+        "大螺旋塔"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 100,
+        "vespene": 150
+      },
+      "build_time": 50,
+      "produced_by": [
+        "zerg/spire"
+      ],
+      "requires": [
+        "zerg/hive"
+      ],
+      "production_ability": "UPGRADETOGREATERSPIRE_GREATERSPIRE",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": "zerg/spire",
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/nydus_network",
+      "kind": "structure",
+      "sc2_name": "NYDUSNETWORK",
+      "display_name_zh": "坑道网络",
+      "description_zh": "虫族传送网络。",
+      "aliases_zh": [
+        "坑道"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 200
+      },
+      "build_time": 60,
+      "produced_by": [
+        "zerg/drone"
+      ],
+      "requires": [
+        "zerg/hive"
+      ],
+      "production_ability": "ZERGBUILD_NYDUSNETWORK",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/ultralisk_cavern",
+      "kind": "structure",
+      "sc2_name": "ULTRALISKCAVERN",
+      "display_name_zh": "雷兽洞穴",
+      "description_zh": "解锁雷兽。",
+      "aliases_zh": [
+        "雷兽洞"
+      ],
+      "roles": [
+        "tech"
+      ],
+      "capabilities": [],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 200,
+        "vespene": 200
+      },
+      "build_time": 60,
+      "produced_by": [
+        "zerg/drone"
+      ],
+      "requires": [
+        "zerg/hive"
+      ],
+      "production_ability": "ZERGBUILD_ULTRALISKCAVERN",
+      "footprint_size": 3,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": null,
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/lair",
+      "kind": "structure",
+      "sc2_name": "LAIR",
+      "display_name_zh": "巢穴",
+      "description_zh": "虫族二级基地，解锁更多科技。",
+      "aliases_zh": [
+        "二本"
+      ],
+      "roles": [
+        "town_hall",
+        "production"
+      ],
+      "capabilities": [
+        "train",
+        "receive_resources"
+      ],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 150,
+        "vespene": 100
+      },
+      "build_time": 50,
+      "produced_by": [
+        "zerg/hatchery"
+      ],
+      "requires": [
+        "zerg/spawning_pool"
+      ],
+      "production_ability": "UPGRADETOLAIR_LAIR",
+      "footprint_size": 5,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": "zerg/hatchery",
+      "supply_provided": 0
+    },
+    {
+      "id": "zerg/hive",
+      "kind": "structure",
+      "sc2_name": "HIVE",
+      "display_name_zh": "蜂巢",
+      "description_zh": "虫族三级基地，解锁终极单位。",
+      "aliases_zh": [
+        "三本"
+      ],
+      "roles": [
+        "town_hall",
+        "production"
+      ],
+      "capabilities": [
+        "train",
+        "receive_resources"
+      ],
+      "tags": [
+        "structure",
+        "ground",
+        "biological"
+      ],
+      "costs": {
+        "minerals": 200,
+        "vespene": 150
+      },
+      "build_time": 50,
+      "produced_by": [
+        "zerg/lair"
+      ],
+      "requires": [
+        "zerg/infestation_pit"
+      ],
+      "production_ability": "UPGRADETOHIVE_HIVE",
+      "footprint_size": 5,
+      "place_on_geyser": false,
+      "requires_power": false,
+      "is_addon": false,
+      "addon_of": null,
+      "morphs_from": "zerg/lair",
+      "supply_provided": 0
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "zerg/metabolic_boost",
+      "kind": "upgrade",
+      "sc2_name": "ZERGLINGMOVEMENTSPEED",
+      "display_name_zh": "跳虫代谢提速",
+      "description_zh": "提升跳虫移动速度。",
+      "aliases_zh": [
+        "狗速"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 43,
+      "researched_from": [
+        "zerg/spawning_pool"
+      ],
+      "requires_techlab": false,
+      "research_ability": "RESEARCH_ZERGLINGMETABOLICBOOST"
+    },
+    {
+      "id": "zerg/zergling_adrenal_glands",
+      "kind": "upgrade",
+      "sc2_name": "ZERGLINGADRENALGLANDS",
+      "display_name_zh": "跳虫肾上腺",
+      "description_zh": "大幅提升跳虫攻击速度。",
+      "aliases_zh": [
+        "狗速攻"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 200,
+        "vespene": 200
+      },
+      "build_time": 80,
+      "researched_from": [
+        "zerg/spawning_pool"
+      ],
+      "requires_techlab": false,
+      "research_ability": "RESEARCH_ZERGLINGADRENALGLANDS"
+    },
+    {
+      "id": "zerg/roach_speed",
+      "kind": "upgrade",
+      "sc2_name": "ROACHSPEED",
+      "display_name_zh": "蟑螂提速",
+      "description_zh": "提升蟑螂移动速度。",
+      "aliases_zh": [
+        "蟑螂速"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 150,
+        "vespene": 150
+      },
+      "build_time": 80,
+      "researched_from": [
+        "zerg/roach_warren"
+      ],
+      "requires_techlab": false,
+      "research_ability": "RESEARCH_GLIALREGENERATION"
+    },
+    {
+      "id": "zerg/hydralisk_speed",
+      "kind": "upgrade",
+      "sc2_name": "HYDRALISKSPEED",
+      "display_name_zh": "刺蛇提速",
+      "description_zh": "提升刺蛇移动速度。",
+      "aliases_zh": [
+        "刺蛇速"
+      ],
+      "roles": [
+        "upgrade"
+      ],
+      "capabilities": [],
+      "tags": [],
+      "costs": {
+        "minerals": 100,
+        "vespene": 100
+      },
+      "build_time": 80,
+      "researched_from": [
+        "zerg/hydralisk_den"
+      ],
+      "requires_techlab": false,
+      "research_ability": "RESEARCH_MUSCULARAUGMENTS"
+    }
+  ],
+  "display_name_zh": "虫族",
+  "aliases_zh": [
+    "虫族",
+    "Z"
+  ]
+}

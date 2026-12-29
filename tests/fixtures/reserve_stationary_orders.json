@@ -1,0 +1,2885 @@
+{
+  "provenance": "actual native takeover_context observations from visible-memory natural seed5016",
+  "input_manifest": {
+    "path": "artifacts/visible-memory-20261026-205913/SHA256SUMS-final.json",
+    "sha256": "9d5cdf7e1df15c11d393767f23269ea0f2b76cb4eff8b38d1601cc8f2b930ee2",
+    "files_verified": 59
+  },
+  "limits": [
+    "Prior trace has no exact pre-apply pool ledger. A reserve exemption is conditional on current pool.free, not inferred only from old sample membership.",
+    "Integration is sampled exposure, not proof of the counterfactual delay to a wave; ongoing attack intentionally holds recruits for regroup.",
+    "Missing first group/attack remains null, including late recruits; do not delete them to improve metrics.",
+    "Exact self-MOVE may be engine settle/rally/collision behavior; its source is not proved for every occurrence. Same-shape player input is indistinguishable."
+  ],
+  "replay_context": "Conditional replay with an explicit free infantry pool and no expectation, not a reconstruction of the missing exact prior ledger.",
+  "records": [
+    {
+      "t": 201.25,
+      "unit": {
+        "ref": "4365746178",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          143.5,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(143.5, 36.625)",
+            "target_point": {
+              "x": 143.5,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 202.67857142857144,
+      "unit": {
+        "ref": "4364435458",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          149.5,
+          38.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(149.5, 38.625)",
+            "target_point": {
+              "x": 149.5,
+              "y": 38.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 210.35714285714286,
+      "unit": {
+        "ref": "4365746178",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          143.5,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(143.5, 36.625)",
+            "target_point": {
+              "x": 143.5,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 223.21428571428572,
+      "unit": {
+        "ref": "4365746178",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          143.5,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(143.5, 36.625)",
+            "target_point": {
+              "x": 143.5,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 224.10714285714286,
+      "unit": {
+        "ref": "4366794754",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          144.221923828125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.221923828125, 36.625)",
+            "target_point": {
+              "x": 144.221923828125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 228.92857142857144,
+      "unit": {
+        "ref": "4366270466",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          150.221923828125,
+          38.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(150.221923828125, 38.625)",
+            "target_point": {
+              "x": 150.221923828125,
+              "y": 38.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 236.42857142857144,
+      "unit": {
+        "ref": "4372037633",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          139.5,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(139.5, 40.625)",
+            "target_point": {
+              "x": 139.5,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 253.39285714285717,
+      "unit": {
+        "ref": "4357619716",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          148.77783203125,
+          38.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(148.77783203125, 38.625)",
+            "target_point": {
+              "x": 148.77783203125,
+              "y": 38.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 260.17857142857144,
+      "unit": {
+        "ref": "4366794754",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          144.221923828125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.221923828125, 36.625)",
+            "target_point": {
+              "x": 144.221923828125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 267.3214285714286,
+      "unit": {
+        "ref": "4366270466",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          150.221923828125,
+          38.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(150.221923828125, 38.625)",
+            "target_point": {
+              "x": 150.221923828125,
+              "y": 38.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 272.3214285714286,
+      "unit": {
+        "ref": "4352901123",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          142.07470703125,
+          36.89501953125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.07470703125, 36.89501953125)",
+            "target_point": {
+              "x": 142.07470703125,
+              "y": 36.89501953125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 277.5,
+      "unit": {
+        "ref": "4360503299",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          140.221923828125,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(140.221923828125, 40.625)",
+            "target_point": {
+              "x": 140.221923828125,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 279.4642857142857,
+      "unit": {
+        "ref": "4366794754",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          144.221923828125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.221923828125, 36.625)",
+            "target_point": {
+              "x": 144.221923828125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 280.0,
+      "unit": {
+        "ref": "4365484035",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          148.07470703125,
+          38.89501953125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(148.07470703125, 38.89501953125)",
+            "target_point": {
+              "x": 148.07470703125,
+              "y": 38.89501953125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 284.1071428571429,
+      "unit": {
+        "ref": "4362600457",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          151.46337890625,
+          38.943603515625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(152.0, 33.75)",
+            "target_point": {
+              "x": 152.0,
+              "y": 33.75
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "other"
+    },
+    {
+      "t": 285.7142857142857,
+      "unit": {
+        "ref": "4364435458",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          149.44775390625,
+          38.627685546875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(149.44775390625, 38.627685546875)",
+            "target_point": {
+              "x": 149.44775390625,
+              "y": 38.627685546875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 286.0714285714286,
+      "unit": {
+        "ref": "4357619716",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          148.75927734375,
+          38.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(148.75927734375, 38.625)",
+            "target_point": {
+              "x": 148.75927734375,
+              "y": 38.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 288.75,
+      "unit": {
+        "ref": "4372037633",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          139.5,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(139.5, 40.625)",
+            "target_point": {
+              "x": 139.5,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 292.8571428571429,
+      "unit": {
+        "ref": "4360503299",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          140.221923828125,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(140.221923828125, 40.625)",
+            "target_point": {
+              "x": 140.221923828125,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 295.5357142857143,
+      "unit": {
+        "ref": "4362600457",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          151.7529296875,
+          36.147216796875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(151.7529296875, 36.147216796875)",
+            "target_point": {
+              "x": 151.7529296875,
+              "y": 36.147216796875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 296.0714285714286,
+      "unit": {
+        "ref": "4364435458",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          149.44775390625,
+          38.627685546875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(149.44775390625, 38.627685546875)",
+            "target_point": {
+              "x": 149.44775390625,
+              "y": 38.627685546875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 302.5,
+      "unit": {
+        "ref": "4365221893",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          141.625,
+          37.4892578125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(141.625, 37.4892578125)",
+            "target_point": {
+              "x": 141.625,
+              "y": 37.4892578125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 305.89285714285717,
+      "unit": {
+        "ref": "4366794754",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          144.221923828125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.221923828125, 36.625)",
+            "target_point": {
+              "x": 144.221923828125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 306.42857142857144,
+      "unit": {
+        "ref": "4368891914",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          138.77783203125,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(138.77783203125, 40.625)",
+            "target_point": {
+              "x": 138.77783203125,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 306.7857142857143,
+      "unit": {
+        "ref": "4357619716",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          148.841552734375,
+          38.570556640625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(148.841552734375, 38.570556640625)",
+            "target_point": {
+              "x": 148.841552734375,
+              "y": 38.570556640625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 308.39285714285717,
+      "unit": {
+        "ref": "4371775490",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          142.77783203125,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.77783203125, 40.625)",
+            "target_point": {
+              "x": 142.77783203125,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 327.67857142857144,
+      "unit": {
+        "ref": "4357619716",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          148.77783203125,
+          38.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(148.77783203125, 38.625)",
+            "target_point": {
+              "x": 148.77783203125,
+              "y": 38.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 335.17857142857144,
+      "unit": {
+        "ref": "4375969794",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          149.654052734375,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(149.654052734375, 38.4375)",
+            "target_point": {
+              "x": 149.654052734375,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 347.8571428571429,
+      "unit": {
+        "ref": "4357619716",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          148.77783203125,
+          38.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(148.77783203125, 38.625)",
+            "target_point": {
+              "x": 148.77783203125,
+              "y": 38.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 352.8571428571429,
+      "unit": {
+        "ref": "4375969794",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          149.654052734375,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(149.654052734375, 38.4375)",
+            "target_point": {
+              "x": 149.654052734375,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 359.28571428571433,
+      "unit": {
+        "ref": "4377018370",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          139.5,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(139.5, 40.625)",
+            "target_point": {
+              "x": 139.5,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 364.1071428571429,
+      "unit": {
+        "ref": "4371775490",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          141.541748046875,
+          40.053466796875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(141.541748046875, 40.053466796875)",
+            "target_point": {
+              "x": 141.541748046875,
+              "y": 40.053466796875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 368.2142857142857,
+      "unit": {
+        "ref": "4378066946",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          140.095458984375,
+          40.61279296875
+        ],
+        "orders": [
+          {
+            "ability": "ATTACK",
+            "target": "4373086209",
+            "target_point": null,
+            "target_tag": 4373086209
+          },
+          {
+            "ability": "MOVE",
+            "target": "(140.221923828125, 40.625)",
+            "target_point": {
+              "x": 140.221923828125,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "other"
+    },
+    {
+      "t": 368.39285714285717,
+      "unit": {
+        "ref": "4377018370",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          139.326416015625,
+          40.6279296875
+        ],
+        "orders": [
+          {
+            "ability": "ATTACK",
+            "target": "4373086209",
+            "target_point": null,
+            "target_tag": 4373086209
+          },
+          {
+            "ability": "MOVE",
+            "target": "(139.326416015625, 40.6279296875)",
+            "target_point": {
+              "x": 139.326416015625,
+              "y": 40.6279296875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "other"
+    },
+    {
+      "t": 368.39285714285717,
+      "unit": {
+        "ref": "4379115522",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          143.361083984375,
+          40.4580078125
+        ],
+        "orders": [
+          {
+            "ability": "ATTACK",
+            "target": "4373086209",
+            "target_point": null,
+            "target_tag": 4373086209
+          },
+          {
+            "ability": "MOVE",
+            "target": "(143.5, 40.4375)",
+            "target_point": {
+              "x": 143.5,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "other"
+    },
+    {
+      "t": 379.64285714285717,
+      "unit": {
+        "ref": "4379639809",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          142.77783203125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.77783203125, 36.625)",
+            "target_point": {
+              "x": 142.77783203125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 380.17857142857144,
+      "unit": {
+        "ref": "4375969794",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          149.654052734375,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(149.654052734375, 38.4375)",
+            "target_point": {
+              "x": 149.654052734375,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 381.9642857142857,
+      "unit": {
+        "ref": "4357619716",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          148.77783203125,
+          38.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(148.77783203125, 38.625)",
+            "target_point": {
+              "x": 148.77783203125,
+              "y": 38.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 385.89285714285717,
+      "unit": {
+        "ref": "4378591234",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          144.221923828125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.221923828125, 36.625)",
+            "target_point": {
+              "x": 144.221923828125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 386.6071428571429,
+      "unit": {
+        "ref": "4361814024",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          147.852294921875,
+          38.852294921875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(147.852294921875, 38.852294921875)",
+            "target_point": {
+              "x": 147.852294921875,
+              "y": 38.852294921875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 390.17857142857144,
+      "unit": {
+        "ref": "4377542659",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          144.57861328125,
+          40.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.57861328125, 40.4375)",
+            "target_point": {
+              "x": 144.57861328125,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 391.42857142857144,
+      "unit": {
+        "ref": "4375969794",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          149.654052734375,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(149.654052734375, 38.4375)",
+            "target_point": {
+              "x": 149.654052734375,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 397.5,
+      "unit": {
+        "ref": "4378066946",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          140.221923828125,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(140.221923828125, 40.625)",
+            "target_point": {
+              "x": 140.221923828125,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 397.67857142857144,
+      "unit": {
+        "ref": "4378591234",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          144.221923828125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.221923828125, 36.625)",
+            "target_point": {
+              "x": 144.221923828125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 399.28571428571433,
+      "unit": {
+        "ref": "4379639809",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          142.77783203125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.77783203125, 36.625)",
+            "target_point": {
+              "x": 142.77783203125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 400.53571428571433,
+      "unit": {
+        "ref": "4369154052",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          142.421142578125,
+          40.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.421142578125, 40.4375)",
+            "target_point": {
+              "x": 142.421142578125,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 407.3214285714286,
+      "unit": {
+        "ref": "4361814024",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          147.852294921875,
+          38.852294921875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(147.852294921875, 38.852294921875)",
+            "target_point": {
+              "x": 147.852294921875,
+              "y": 38.852294921875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 415.0,
+      "unit": {
+        "ref": "4377280513",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          143.5,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(143.5, 36.625)",
+            "target_point": {
+              "x": 143.5,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 415.3571428571429,
+      "unit": {
+        "ref": "4371775490",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          141.541748046875,
+          40.053466796875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(141.541748046875, 40.053466796875)",
+            "target_point": {
+              "x": 141.541748046875,
+              "y": 40.053466796875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 415.7142857142857,
+      "unit": {
+        "ref": "4375707652",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          138.633544921875,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(138.633544921875, 40.625)",
+            "target_point": {
+              "x": 138.633544921875,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 415.89285714285717,
+      "unit": {
+        "ref": "4369154052",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          142.421142578125,
+          40.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.421142578125, 40.4375)",
+            "target_point": {
+              "x": 142.421142578125,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 417.3214285714286,
+      "unit": {
+        "ref": "4379639809",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          142.77783203125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.77783203125, 36.625)",
+            "target_point": {
+              "x": 142.77783203125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 419.1071428571429,
+      "unit": {
+        "ref": "4377018370",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          139.326416015625,
+          40.6279296875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(139.326416015625, 40.6279296875)",
+            "target_point": {
+              "x": 139.326416015625,
+              "y": 40.6279296875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 422.14285714285717,
+      "unit": {
+        "ref": "4358144010",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          141.625,
+          37.4892578125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(141.625, 37.4892578125)",
+            "target_point": {
+              "x": 141.625,
+              "y": 37.4892578125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 424.28571428571433,
+      "unit": {
+        "ref": "4357619716",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          148.77783203125,
+          38.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(148.77783203125, 38.625)",
+            "target_point": {
+              "x": 148.77783203125,
+              "y": 38.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 425.0,
+      "unit": {
+        "ref": "4375969794",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          149.654052734375,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(149.654052734375, 38.4375)",
+            "target_point": {
+              "x": 149.654052734375,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 425.17857142857144,
+      "unit": {
+        "ref": "4379377665",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          150.73291015625,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(150.73291015625, 38.4375)",
+            "target_point": {
+              "x": 150.73291015625,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 428.2142857142857,
+      "unit": {
+        "ref": "4379115522",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          143.5,
+          40.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(143.5, 40.4375)",
+            "target_point": {
+              "x": 143.5,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 428.75,
+      "unit": {
+        "ref": "4379901959",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          147.4375,
+          39.883544921875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(147.4375, 39.883544921875)",
+            "target_point": {
+              "x": 147.4375,
+              "y": 39.883544921875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 429.28571428571433,
+      "unit": {
+        "ref": "4375707652",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          138.633544921875,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(138.633544921875, 40.625)",
+            "target_point": {
+              "x": 138.633544921875,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 432.14285714285717,
+      "unit": {
+        "ref": "4353163268",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          142.07470703125,
+          36.89501953125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.07470703125, 36.89501953125)",
+            "target_point": {
+              "x": 142.07470703125,
+              "y": 36.89501953125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 433.2142857142857,
+      "unit": {
+        "ref": "4378591234",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          144.221923828125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.221923828125, 36.625)",
+            "target_point": {
+              "x": 144.221923828125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 435.3571428571429,
+      "unit": {
+        "ref": "4371513350",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          137.98486328125,
+          40.98486328125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(137.98486328125, 40.98486328125)",
+            "target_point": {
+              "x": 137.98486328125,
+              "y": 40.98486328125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 435.7142857142857,
+      "unit": {
+        "ref": "4371775490",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          141.541748046875,
+          40.053466796875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(141.541748046875, 40.053466796875)",
+            "target_point": {
+              "x": 141.541748046875,
+              "y": 40.053466796875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 436.9642857142857,
+      "unit": {
+        "ref": "4379377665",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          150.73291015625,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(150.73291015625, 38.4375)",
+            "target_point": {
+              "x": 150.73291015625,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 441.25,
+      "unit": {
+        "ref": "4354736133",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          140.925048828125,
+          40.894775390625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(140.925048828125, 40.894775390625)",
+            "target_point": {
+              "x": 140.925048828125,
+              "y": 40.894775390625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 441.42857142857144,
+      "unit": {
+        "ref": "4364697606",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          147.625,
+          40.788818359375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(147.625, 40.788818359375)",
+            "target_point": {
+              "x": 147.625,
+              "y": 40.788818359375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 443.03571428571433,
+      "unit": {
+        "ref": "4379639809",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          142.77783203125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.77783203125, 36.625)",
+            "target_point": {
+              "x": 142.77783203125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 447.5,
+      "unit": {
+        "ref": "4377018370",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          139.326416015625,
+          40.6279296875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(139.326416015625, 40.6279296875)",
+            "target_point": {
+              "x": 139.326416015625,
+              "y": 40.6279296875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 447.5,
+      "unit": {
+        "ref": "4379901959",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          147.4375,
+          39.883544921875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(147.4375, 39.883544921875)",
+            "target_point": {
+              "x": 147.4375,
+              "y": 39.883544921875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 450.00000000000006,
+      "unit": {
+        "ref": "4375707652",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          138.633544921875,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(138.633544921875, 40.625)",
+            "target_point": {
+              "x": 138.633544921875,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 450.89285714285717,
+      "unit": {
+        "ref": "4377542659",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          144.57861328125,
+          40.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.57861328125, 40.4375)",
+            "target_point": {
+              "x": 144.57861328125,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 454.8214285714286,
+      "unit": {
+        "ref": "4379377665",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          150.73291015625,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(150.73291015625, 38.4375)",
+            "target_point": {
+              "x": 150.73291015625,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 455.53571428571433,
+      "unit": {
+        "ref": "4378066946",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          140.221923828125,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(140.221923828125, 40.625)",
+            "target_point": {
+              "x": 140.221923828125,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 455.53571428571433,
+      "unit": {
+        "ref": "4364697606",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          147.625,
+          40.788818359375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(147.625, 40.788818359375)",
+            "target_point": {
+              "x": 147.625,
+              "y": 40.788818359375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 455.7142857142857,
+      "unit": {
+        "ref": "4359979010",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          141.804931640625,
+          41.164794921875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(141.804931640625, 41.164794921875)",
+            "target_point": {
+              "x": 141.804931640625,
+              "y": 41.164794921875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 460.7142857142857,
+      "unit": {
+        "ref": "4375969794",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          149.654052734375,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(149.654052734375, 38.4375)",
+            "target_point": {
+              "x": 149.654052734375,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 463.92857142857144,
+      "unit": {
+        "ref": "4356309000",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          154.221923828125,
+          30.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(154.221923828125, 30.625)",
+            "target_point": {
+              "x": 154.221923828125,
+              "y": 30.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 466.9642857142857,
+      "unit": {
+        "ref": "4377542659",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          144.57861328125,
+          40.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.57861328125, 40.4375)",
+            "target_point": {
+              "x": 144.57861328125,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 470.89285714285717,
+      "unit": {
+        "ref": "4379639809",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          142.77783203125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.77783203125, 36.625)",
+            "target_point": {
+              "x": 142.77783203125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 474.64285714285717,
+      "unit": {
+        "ref": "4379377665",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          150.73291015625,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(150.73291015625, 38.4375)",
+            "target_point": {
+              "x": 150.73291015625,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 475.7142857142857,
+      "unit": {
+        "ref": "4378066946",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          140.221923828125,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(140.221923828125, 40.625)",
+            "target_point": {
+              "x": 140.221923828125,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 476.6071428571429,
+      "unit": {
+        "ref": "4377018370",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          139.326416015625,
+          40.6279296875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(139.326416015625, 40.6279296875)",
+            "target_point": {
+              "x": 139.326416015625,
+              "y": 40.6279296875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 476.6071428571429,
+      "unit": {
+        "ref": "4375969794",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          149.654052734375,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(149.654052734375, 38.4375)",
+            "target_point": {
+              "x": 149.654052734375,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 480.00000000000006,
+      "unit": {
+        "ref": "4377542659",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          144.57861328125,
+          40.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.57861328125, 40.4375)",
+            "target_point": {
+              "x": 144.57861328125,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 480.00000000000006,
+      "unit": {
+        "ref": "4359979010",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          141.804931640625,
+          41.164794921875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(141.804931640625, 41.164794921875)",
+            "target_point": {
+              "x": 141.804931640625,
+              "y": 41.164794921875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 481.25000000000006,
+      "unit": {
+        "ref": "4354736133",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          140.925048828125,
+          40.894775390625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(140.925048828125, 40.894775390625)",
+            "target_point": {
+              "x": 140.925048828125,
+              "y": 40.894775390625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 482.67857142857144,
+      "unit": {
+        "ref": "4356309000",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          154.221923828125,
+          30.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(154.221923828125, 30.625)",
+            "target_point": {
+              "x": 154.221923828125,
+              "y": 30.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 484.1071428571429,
+      "unit": {
+        "ref": "4358144010",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          141.625,
+          37.4892578125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(141.625, 37.4892578125)",
+            "target_point": {
+              "x": 141.625,
+              "y": 37.4892578125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 484.8214285714286,
+      "unit": {
+        "ref": "4379639809",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          142.77783203125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.77783203125, 36.625)",
+            "target_point": {
+              "x": 142.77783203125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 487.3214285714286,
+      "unit": {
+        "ref": "4375707652",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          138.633544921875,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(138.633544921875, 40.625)",
+            "target_point": {
+              "x": 138.633544921875,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 487.3214285714286,
+      "unit": {
+        "ref": "4369154052",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          142.421142578125,
+          40.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.421142578125, 40.4375)",
+            "target_point": {
+              "x": 142.421142578125,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 487.50000000000006,
+      "unit": {
+        "ref": "4360241156",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          141.625,
+          42.64453125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(141.625, 42.64453125)",
+            "target_point": {
+              "x": 141.625,
+              "y": 42.64453125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 491.6071428571429,
+      "unit": {
+        "ref": "4364697606",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          147.625,
+          40.788818359375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(147.625, 40.788818359375)",
+            "target_point": {
+              "x": 147.625,
+              "y": 40.788818359375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 492.50000000000006,
+      "unit": {
+        "ref": "4378066946",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          140.221923828125,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(140.221923828125, 40.625)",
+            "target_point": {
+              "x": 140.221923828125,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 494.28571428571433,
+      "unit": {
+        "ref": "4371513350",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          137.98486328125,
+          40.98486328125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(137.98486328125, 40.98486328125)",
+            "target_point": {
+              "x": 137.98486328125,
+              "y": 40.98486328125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 495.00000000000006,
+      "unit": {
+        "ref": "4375969794",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          149.654052734375,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(149.654052734375, 38.4375)",
+            "target_point": {
+              "x": 149.654052734375,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 496.6071428571429,
+      "unit": {
+        "ref": "4354736133",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          140.925048828125,
+          40.894775390625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(140.925048828125, 40.894775390625)",
+            "target_point": {
+              "x": 140.925048828125,
+              "y": 40.894775390625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 498.75000000000006,
+      "unit": {
+        "ref": "4358144010",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          141.625,
+          37.4892578125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(141.625, 37.4892578125)",
+            "target_point": {
+              "x": 141.625,
+              "y": 37.4892578125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 500.00000000000006,
+      "unit": {
+        "ref": "4378591234",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          144.221923828125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.221923828125, 36.625)",
+            "target_point": {
+              "x": 144.221923828125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 500.00000000000006,
+      "unit": {
+        "ref": "4375707652",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          138.633544921875,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(138.633544921875, 40.625)",
+            "target_point": {
+              "x": 138.633544921875,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 500.17857142857144,
+      "unit": {
+        "ref": "4377542659",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          144.57861328125,
+          40.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.57861328125, 40.4375)",
+            "target_point": {
+              "x": 144.57861328125,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 502.50000000000006,
+      "unit": {
+        "ref": "4379901959",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          147.4375,
+          39.883544921875
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(147.4375, 39.883544921875)",
+            "target_point": {
+              "x": 147.4375,
+              "y": 39.883544921875
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 504.8214285714286,
+      "unit": {
+        "ref": "4361551874",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          141.625,
+          41.92236328125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(141.625, 41.92236328125)",
+            "target_point": {
+              "x": 141.625,
+              "y": 41.92236328125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 505.00000000000006,
+      "unit": {
+        "ref": "4379639809",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          142.77783203125,
+          36.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.77783203125, 36.625)",
+            "target_point": {
+              "x": 142.77783203125,
+              "y": 36.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 507.67857142857144,
+      "unit": {
+        "ref": "4369154052",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          142.421142578125,
+          40.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.421142578125, 40.4375)",
+            "target_point": {
+              "x": 142.421142578125,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 508.92857142857144,
+      "unit": {
+        "ref": "4311220228",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          151.375,
+          41.366455078125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(151.375, 41.366455078125)",
+            "target_point": {
+              "x": 151.375,
+              "y": 41.366455078125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 509.8214285714286,
+      "unit": {
+        "ref": "4379115522",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          143.5,
+          40.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(143.5, 40.4375)",
+            "target_point": {
+              "x": 143.5,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 511.6071428571429,
+      "unit": {
+        "ref": "4299161604",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          141.625,
+          38.211181640625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(141.625, 38.211181640625)",
+            "target_point": {
+              "x": 141.625,
+              "y": 38.211181640625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 512.1428571428572,
+      "unit": {
+        "ref": "4356309000",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          154.221923828125,
+          30.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(154.221923828125, 30.625)",
+            "target_point": {
+              "x": 154.221923828125,
+              "y": 30.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 514.1071428571429,
+      "unit": {
+        "ref": "4378066946",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          140.221923828125,
+          40.625
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(140.221923828125, 40.625)",
+            "target_point": {
+              "x": 140.221923828125,
+              "y": 40.625
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 516.9642857142858,
+      "unit": {
+        "ref": "4377542659",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          144.57861328125,
+          40.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(144.57861328125, 40.4375)",
+            "target_point": {
+              "x": 144.57861328125,
+              "y": 40.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 519.1071428571429,
+      "unit": {
+        "ref": "4375969794",
+        "owner": 0,
+        "type": "terran/marauder",
+        "pos": [
+          149.654052734375,
+          38.4375
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(149.654052734375, 38.4375)",
+            "target_point": {
+              "x": 149.654052734375,
+              "y": 38.4375
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    },
+    {
+      "t": 519.1071428571429,
+      "unit": {
+        "ref": "4353163268",
+        "owner": 0,
+        "type": "terran/marine",
+        "pos": [
+          142.07470703125,
+          36.89501953125
+        ],
+        "orders": [
+          {
+            "ability": "MOVE",
+            "target": "(142.07470703125, 36.89501953125)",
+            "target_point": {
+              "x": 142.07470703125,
+              "y": 36.89501953125
+            },
+            "target_tag": null
+          }
+        ]
+      },
+      "expectations": [],
+      "kind": "single_exact_self_move"
+    }
+  ]
+}

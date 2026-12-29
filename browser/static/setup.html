@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SC2 Agent Next · 首次设置</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <style>
+    body { padding: 24px; display: flex; justify-content: center; }
+    .setup {
+      max-width: 640px; width: 100%;
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 16px; padding: 24px;
+    }
+    .setup h1 { margin-top: 0; }
+    .field { margin-bottom: 14px; }
+    .field label { display: block; margin-bottom: 4px; color: var(--muted); font-size: 13px; }
+    .field input, .field select {
+      width: 100%; background: var(--panel-2); border: 1px solid var(--border);
+      color: var(--text); padding: 10px; border-radius: 10px; font-size: 14px;
+    }
+    .field.check { display: flex; align-items: center; gap: 8px; }
+    .field.check input { width: auto; }
+    .env-status { margin: 16px 0; padding: 12px; border-radius: 10px; background: var(--panel-2); font-size: 13px; white-space: pre-line; line-height: 1.6; }
+    .next-steps { margin: 0 0 16px; padding: 12px; border-radius: 10px; background: rgba(88,166,255,0.08); border: 1px solid var(--border); font-size: 13px; line-height: 1.6; }
+    .actions { display: flex; gap: 10px; margin-top: 16px; }
+    .actions button { flex: 1; padding: 12px; border-radius: 10px; border: none; cursor: pointer; font-size: 15px; }
+    .actions .save { background: var(--accent); color: white; }
+    .actions .launch { background: var(--green); color: white; }
+    #save-result { margin-top: 12px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="setup">
+    <h1>⚡ SC2 Agent Next 设置 / 状态</h1>
+    <p class="muted">这里会告诉你 Agent 当前是否可用、LLM 是否接入，以及下一步该做什么。配置只保存在本地，不会上传。</p>
+
+    <div id="env-status" class="env-status">正在检查环境...</div>
+    <div id="next-steps" class="next-steps">正在生成下一步建议...</div>
+
+    <div class="field">
+      <label>星际争霸 II 安装目录</label>
+      <input id="sc2-path" type="text" placeholder="例如：C:\Program Files (x86)\StarCraft II" />
+    </div>
+    <div class="field">
+      <label>种族</label>
+      <select id="race">
+        <option value="terran">人类（人族）</option>
+        <option value="protoss">星灵（神族）</option>
+        <option value="zerg">虫族</option>
+      </select>
+    </div>
+    <!-- These three now apply at startup (ADR-0037). Command-line arguments still win,
+         so a scripted run can override whatever is saved here. -->
+    <div class="field">
+      <label>策略 <small style="color:#8b949e">（保存后下次启动生效；命令行 --strategy-ref 优先。选"不自动执行"就正常游玩）</small></label>
+      <select id="strategy-ref">
+        <option value="">不自动执行（推荐，正常游玩）</option>
+        <option value="sustain_push">持续步兵进攻（人族，需自动运营）</option>
+                <option value="worker_rush">工人冲锋</option>
+        <option value="worker_move">SCV 机动演示</option>
+        <option value="bio_push">两船兵前压</option>
+        <option value="hold_ramp">守斜坡/守二矿</option>
+      </select>
+    </div>
+    <div class="field">
+      <label>工人/单位类型</label>
+      <input id="group-type-ref" type="text" placeholder="terran/scv" />
+    </div>
+    <div class="field">
+      <label>游戏秒数 <small style="color:#8b949e">（留空 = 不限时，正常游玩请留空；填数字则下次启动限时，命令行 --game-seconds 优先）</small></label>
+      <input id="game-seconds" type="number" min="5" placeholder="留空 = 不限时" />
+    </div>
+    <div class="field check">
+      <input id="macro-enabled" type="checkbox" />
+      <label for="macro-enabled">启用自动运营 <small style="color:#8b949e">（保存后下次启动生效；命令行 --no-macro 可强制关闭）</small></label>
+    </div>
+    <div class="field check">
+      <input id="overlay" type="checkbox" />
+      <label for="overlay">启动时打开桌面悬浮窗</label>
+    </div>
+
+    <div class="field">
+      <label>API Key（可选，用于 Agent LLM）</label>
+      <p>咨询、复盘和规划可能向该服务发送战局摘要、近期事件、本局偏好及最多六轮对话。可在规划页查看、清空本局记忆。</p>
+      <input id="api-key" type="password" placeholder="sk-..." autocomplete="off" />
+    </div>
+    <div class="field">
+      <label>Base URL（可选）</label>
+      <input id="openai-base-url" type="text" placeholder="https://api.openai.com/v1" />
+    </div>
+    <div class="field">
+      <label>Model（可选）</label>
+      <input id="llm-model" type="text" placeholder="gpt-4o-mini" />
+    </div>
+
+    <div class="actions">
+      <button class="save" id="save-btn">保存配置</button>
+      <button class="launch" id="launch-btn">保存并进入驾驶舱</button>
+    </div>
+    <div id="save-result"></div>
+  </div>
+
+  <script src="/static/setup.js"></script>
+</body>
+</html>

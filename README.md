@@ -1,0 +1,91 @@
+# SC2 Agent Next
+
+**《星际争霸 II》本地指挥台。** 引擎负责运营和进攻，你可以接管小队、用中文下令，或让大模型参与决策。
+
+[安装](#安装) · [第一局](#开始第一局) · [指挥中心](docs/COMMAND.md) · [模型](#模型可选) · [实战对照](docs/MATCHES.md) · [架构](docs/ARCHITECTURE.md)
+
+[![SC2 Agent Next 实战演示。人族对阵困难虫族，点击查看一分钟视频](docs/media/cover.jpg)](docs/media/demo.mp4)
+
+**[观看实战 · 1 分钟](docs/media/demo.mp4)**　`00:15` 接敌后撤　`00:20` 战术图　`00:31` 调整兵种　`00:46` 攻入主矿
+
+**游戏时间 03:47**，第一波步兵在虫族基地外遇阻。引擎下令撤退，把下一波的集结目标从 8 人提高到 13 人。第二次后撤后，兵营继续补兵，重工厂优先出坦克。人族在 **09:30** 获胜。
+
+这场 Acropolis LE 对局由本地规则全程指挥，未调用模型。演示用玩家视角加速剪辑，穿插同局指挥中心回放，静音并附中文字幕。另见[本地引擎与 DeepSeek 的四组对照](docs/MATCHES.md)。
+
+## 同一秒的两个视角
+
+| 原生镜头 · 08:17 | 战术图 · 08:17 |
+| :--- | :--- |
+| [![原生镜头下，步兵与坦克攻入虫族主矿](docs/media/native.png)](docs/media/native.png) | [![战术图上，主力在右下角作战，援军正从左上方赶来](docs/media/tactical.png)](docs/media/tactical.png) |
+| 看前线交火，核对坦克和步兵的位置。 | 看全图兵力，选中编组，用 M 移动、A 攻击。 |
+
+点击图片查看原图。两张图均由本局数据在指挥中心回放生成。看右侧的「执行回执」，就能分清指令是刚刚提交、已被替换，还是已收到游戏响应。
+
+## 能做什么
+
+SC2 Agent Next is a local StarCraft II command center for matches against the built-in computer. Take over a squad, let rules run the match, or invite an LLM to advise. The interface and examples are in Chinese.
+
+| 你想做的事 | 操作 | 去哪里确认结果 |
+| --- | --- | --- |
+| 观察自主推进 | 选人族、持续步兵进攻，开启自动运营 | 看生产队列、集结人数、前线与回防状态 |
+| 接管一支部队 | 选择单位，按 M 移动或 A 攻击，再点击战术图 | 核对目标坐标、执行回执和单位实际位置 |
+| 用中文安排任务 | 在本局指挥中输入分工，检查理解结果并确认 | 核对受控单位、任务进度和归还状态 |
+| 让模型参与指挥 | 在 AI 研判中预览建议，或显式开启委托 | 分别查看请求、接纳和现场确认记录 |
+
+人族持续步兵进攻是这版的主要实测路线。其他种族有数据和策略支持，自动运营与战术覆盖范围各不相同。推荐先在本地电脑对局中试用。
+
+## 安装
+
+推荐 Windows、PowerShell 7.4+、CPython 3.12。实战需要玩家自己的 SC2 客户端和本机可用的 1v1 地图。仓库中的游戏画面仅用于演示，不含客户端、地图包、原生贴图或游戏回放文件。基础运行不要求 API 密钥。
+
+在解压后的项目根目录运行以下 PowerShell 命令。若使用 Git，请先进入克隆得到的目录。
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -c requirements/constraints-win-py312.txt -e ".[api,driver]"
+```
+
+默认安装位置为 `C:\Program Files (x86)\StarCraft II`。若游戏装在其他位置，请先将当前终端的 `SC2PATH` 指向实际安装根目录。非默认路径示例为 `$env:SC2PATH = 'D:\Games\StarCraft II'`。
+
+```powershell
+.\.venv\Scripts\python.exe main.py check
+.\browser\command_runtime\launch.ps1 -PlanOnly
+```
+
+第二条命令只检查启动参数和本地文件。地图与客户端能否完成开局仍需实测。
+
+## 开始第一局
+
+1. 先关闭已开的游戏客户端。在上面的 PowerShell 窗口执行下方启动命令，保持终端开启。
+2. 打开[新版指挥中心](http://127.0.0.1:8000/static/command/index.html)，选择「对局管理」。默认预选 AcropolisLE，若本机没有这张图，选择已安装的标准 1v1 地图。
+3. 用人族对阵电脑虫族，保留「持续步兵进攻」和「自动运营」。点击「启动对局」，等游戏时钟和资源数值更新。
+4. 在「原生」和「战术图」之间切换。收到有效的本局画面后可查看玩家视角。镜头暂不可用时仍可使用战术图。
+5. 通过「对局管理」停止对局。结束使用时退出本地服务，等启动脚本完成清理。
+
+```powershell
+.\browser\command_runtime\launch.ps1 -Difficulty medium
+```
+
+[经典 SC2 指挥舱](http://127.0.0.1:8000/) 和 [HUD](http://127.0.0.1:8000/hud) 仍然可用。它们与新页面控制同一局，建议仅用一个页面发令。经典桌面入口的安装见[本机使用说明](docs/LOCAL_PLAY.md)。
+
+## 模型可选
+
+打开[连接设置](http://127.0.0.1:8000/setup)，填写兼容接口的服务地址、模型名和密钥，保存后重启。也可以用进程环境变量 `OPENAI_BASE_URL`、`LLM_MODEL` 和 `OPENAI_API_KEY`。不要把密钥写进源码或问题报告。
+
+启用外部模型会将相关指挥文本、战况摘要或候选项发送给选定服务，可能产生费用。自动委托需要在页面上确认开启。战况变化时，引擎可拒绝过时建议。详见[界面与回退](docs/COMMAND.md)和[隐私说明](SECURITY.md)。
+
+## 开发与离线验证
+
+不启动游戏也能检查引擎逻辑、页面资源和调度规则。建议安装 Node.js 22.12+ 以覆盖前端测试。在上面创建的环境中运行以下命令。
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -c requirements/constraints-win-py312.txt -e ".[dev,api,driver]"
+.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe tools/benchmark.py --offline --frames 11 --out artifacts/bench-offline.json
+```
+
+- [贡献流程](CONTRIBUTING.md)和[架构决策](docs/adr/README.md)说明如何检查改动。云端工作流仅供手动触发。
+- [历史验证快照](docs/STATUS.md)记录生成时的工程状态。最新试验的配置和适用范围见[实战观察](docs/MATCHES.md)。
+- [变更记录](CHANGELOG.md) · [功能范围](SCOPE.md) · [MIT 许可](LICENSE)
+
+本项目为非官方工具，与 Blizzard Entertainment 无隶属关系。项目许可适用于仓库中的项目代码，游戏及其素材归各自权利人所有。

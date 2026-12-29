@@ -1,0 +1,104 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sc2-agent-next"
+version = "0.2.0a3"
+description = "Local StarCraft II command cockpit with rule-based control and optional model advice."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.12"
+dependencies = [
+    # JSON Schema is the M1 decision: dataclasses for in-memory models,
+    # jsonschema for catalog/manifest validation.
+    "jsonschema>=4.26",
+    # flow/planner use pydantic for assembly/projection descriptions.
+    "pydantic>=2.7",
+]
+
+[project.optional-dependencies]
+driver = [
+    # burnysc2 is the ONLY package allowed to import SC2, and only from driver.
+    "burnysc2==7.3.0",
+]
+dev = [
+    "pytest>=9.0",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.9",
+    "mypy>=1.10",
+    "pre-commit>=3.8",
+    "pytest-cov>=5",
+]
+api = [
+    "fastapi>=0.136",
+    "uvicorn>=0.30",
+    "httpx>=0.28",
+]
+hud = [
+    "pywebview>=6",
+]
+
+[tool.setuptools]
+py-modules = ["main", "run"]
+packages = { find = { include = [
+    "core*",
+    "game*",
+    "mechanics*",
+    "tactical_map*",
+    "constraint*",
+    "planner*",
+    "flow*",
+    "runtime*",
+    "tactics*",
+    "planning*",
+    "driver*",
+    "agent*",
+    "api*",
+    "browser*",
+    "view*",
+    "tools*",
+] } }
+
+[tool.setuptools.package-data]
+# 前端静态资源不是 .py：不显式声明，打出来的 wheel 里就没有驾驶舱。
+"browser.static" = ["*", "command/*.html", "command/*.css", "command/*.js"]
+"tools" = ["*.js"]
+"browser.command_runtime" = ["launch.ps1"]
+"game" = ["catalog/*.json"]
+"driver" = ["command_policy.json"]
+"agent" = ["route_weights.json", "verb_evidence.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+# 注意 --basetemp 有破坏性语义（每次启动先 rmtree 整个目录），在本机的受限令牌下
+# 反而多制造一处失败：Python 3.13 起 Windows 把 os.mkdir(mode=0o700) 落成 owner-only ACL，
+# 进程连自己建的目录都删不掉。tmp_path 相关的两条 teardown 报错是环境问题，不是代码问题。
+addopts = "-ra -p no:cacheprovider"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+exclude = ["pytest-cache-files-*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+follow_imports = "skip"
+warn_unused_configs = true
+check_untyped_defs = true
+disallow_untyped_defs = false
+
+[[tool.mypy.overrides]]
+# Q1: strict-ish for the four engine packages that were verified to expose only 11
+# errors (7 untyped defs + 4 no-any-return). core/tactics/driver/agent/api/view stay on
+# the global config until their own pass.
+module = ["flow.*", "runtime.*", "game.*", "mechanics.*"]
+disallow_untyped_defs = true
+warn_return_any = true
+

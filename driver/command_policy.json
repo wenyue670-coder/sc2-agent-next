@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "actions": [
+    {"action": "move_to", "ability": "MOVE", "status": "verified", "note": "持续直到被替换；目标 Point2"},
+    {"action": "attack_move_to", "ability": "ATTACK", "status": "verified", "note": "攻击移动；目标会被吸附/微调"},
+    {"action": "focus_fire", "ability": "ATTACK", "status": "verified", "note": "E2E MICRO PASS：target=敌方 unit tag 产生 ATTACK"},
+    {"action": "hold_position", "ability": "HOLDPOSITION", "status": "verified", "note": "target=0，持续"},
+    {"action": "patrol", "ability": "PATROL", "status": "verified", "note": "E2E MICRO PASS：target=Point2 产生 PATROL"},
+    {"action": "stop", "ability": "STOP", "status": "verified", "note": "E2E MICRO PASS：move 后 stop 清除 MOVE"},
+    {"action": "follow", "ability": "MOVE", "status": "verified", "note": "E2E MICRO PASS：follow 产生 MOVE order；跟随目标中心变化时重发 MOVE"},
+    {"action": "load", "ability": "LOAD_MEDIVAC", "status": "verified", "note": "E2E TRANSPORT PASS：LOAD order 已观察到；target=被装载单位 tag"},
+    {"action": "unload", "ability": "UNLOADALLAT", "status": "verified", "note": "E2E TRANSPORT PASS：UNLOADALLAT order 已观察到；target=卸载点"},
+    {"action": "use_ability", "ability": "MEDIVACHEAL_HEAL", "status": "verified", "note": "E2E MICRO PASS：use_ability(HOLDPOSITION) 产生 HOLDPOSITION order；params.ability 指定 AbilityId 名"},
+    {"action": "cancel", "ability": "CANCEL", "status": "verified", "note": "E2E CANCEL PASS：训练队列被取消清空；用于生产回滚"},
+    {"action": "train", "ability": "TRAIN", "status": "verified", "note": "unit_refs=生产建筑 tag，type_ref=要训练的单位"},
+    {"action": "build", "ability": "BUILD", "status": "verified", "note": "E2E BUILD PASS：SCV 建造补给站产生 BUILD order/建筑"},
+    {"action": "research", "ability": "RESEARCH", "status": "verified", "note": "E2E RESEARCH PASS：跳虫代谢提速研究 order 出现"},
+    {"action": "morph", "ability": "MORPH", "status": "verified", "note": "E2E MORPH PASS：Drone 在气泉处变形为 Extractor"}
+  ]
+}

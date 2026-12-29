@@ -1,0 +1,430 @@
+{
+  "provenance": "two frozen native records, no reconstructed orders or targets",
+  "limit": "Explains one bounded numeric/context band, not proof of order source for identical player input",
+  "cases": [
+    {
+      "name": "legacy-05",
+      "source_path": "artifacts/objective-cycle-20261026-001724/legacy-05/trace/events.jsonl",
+      "source_sha256": "5600302738599ad3e73080824f5fc03103509909e921afc49dabb19f7f39e4d9",
+      "context": {
+        "t": 518.2142857142858,
+        "expectations": {
+          "4380688386": [
+            {
+              "ability": "ATTACK",
+              "target": [
+                "point",
+                [
+                  33.5,
+                  138.5
+                ]
+              ],
+              "created": 454.28571428571433,
+              "seen": 518.0357142857143
+            },
+            {
+              "ability": "ATTACK",
+              "target": [
+                "point",
+                [
+                  33.5,
+                  138.5
+                ]
+              ],
+              "created": 509.28571428571433,
+              "seen": null
+            },
+            {
+              "ability": "ATTACK",
+              "target": [
+                "point",
+                [
+                  33.5,
+                  138.5
+                ]
+              ],
+              "created": 514.2857142857143,
+              "seen": null
+            }
+          ]
+        },
+        "affected": [
+          {
+            "ref": "4380688386",
+            "owner": 0,
+            "type": "terran/marine",
+            "pos": [
+              40.109619140625,
+              113.256591796875
+            ],
+            "orders": [
+              {
+                "ability": "MOVE",
+                "target": "(39.73681640625, 115.73291015625)",
+                "target_point": {
+                  "x": 39.73681640625,
+                  "y": 115.73291015625
+                },
+                "target_tag": null
+              }
+            ]
+          }
+        ],
+        "current_enemies": [
+          {
+            "ref": "4311220227",
+            "owner": 1,
+            "type": "zerg/zergling",
+            "pos": [
+              37.92236328125,
+              125.51416015625
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4387766273",
+            "owner": 1,
+            "type": "unknown/changelingmarine",
+            "pos": [
+              41.08935546875,
+              115.785400390625
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4368629761",
+            "owner": 1,
+            "type": "zerg/drone",
+            "pos": [
+              29.372314453125,
+              115.8779296875
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4357619713",
+            "owner": 1,
+            "type": "zerg/drone",
+            "pos": [
+              29.36279296875,
+              118.63134765625
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4378066947",
+            "owner": 1,
+            "type": "unknown/larva",
+            "pos": [
+              32.63037109375,
+              110.328857421875
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4380950530",
+            "owner": 1,
+            "type": "zerg/drone",
+            "pos": [
+              31.9287109375,
+              118.66845703125
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4385144833",
+            "owner": 1,
+            "type": "zerg/overlord",
+            "pos": [
+              36.978271484375,
+              131.61376953125
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4358668290",
+            "owner": 1,
+            "type": "unknown/larva",
+            "pos": [
+              31.35205078125,
+              110.353515625
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4371775490",
+            "owner": 1,
+            "type": "unknown/larva",
+            "pos": [
+              30.0546875,
+              110.72119140625
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4363649025",
+            "owner": 1,
+            "type": "zerg/queen",
+            "pos": [
+              37.03857421875,
+              128.11083984375
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4386193410",
+            "owner": 1,
+            "type": "unknown/changelingmarine",
+            "pos": [
+              40.56005859375,
+              113.9267578125
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4370202627",
+            "owner": 1,
+            "type": "zerg/overlord",
+            "pos": [
+              39.427734375,
+              132.052490234375
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4367319042",
+            "owner": 1,
+            "type": "zerg/overlord",
+            "pos": [
+              39.01904296875,
+              130.408447265625
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4353687553",
+            "owner": 1,
+            "type": "zerg/drone",
+            "pos": [
+              30.6875,
+              119.62841796875
+            ],
+            "orders": []
+          }
+        ]
+      }
+    },
+    {
+      "name": "refresh-05",
+      "source_path": "artifacts/objective-cycle-20261026-001724/refresh-05/trace/events.jsonl",
+      "source_sha256": "5600302738599ad3e73080824f5fc03103509909e921afc49dabb19f7f39e4d9",
+      "context": {
+        "t": 518.2142857142858,
+        "expectations": {
+          "4380688386": [
+            {
+              "ability": "ATTACK",
+              "target": [
+                "point",
+                [
+                  33.5,
+                  138.5
+                ]
+              ],
+              "created": 454.28571428571433,
+              "seen": 518.0357142857143
+            },
+            {
+              "ability": "ATTACK",
+              "target": [
+                "point",
+                [
+                  33.5,
+                  138.5
+                ]
+              ],
+              "created": 509.28571428571433,
+              "seen": null
+            },
+            {
+              "ability": "ATTACK",
+              "target": [
+                "point",
+                [
+                  33.5,
+                  138.5
+                ]
+              ],
+              "created": 514.2857142857143,
+              "seen": null
+            }
+          ]
+        },
+        "affected": [
+          {
+            "ref": "4380688386",
+            "owner": 0,
+            "type": "terran/marine",
+            "pos": [
+              40.109619140625,
+              113.256591796875
+            ],
+            "orders": [
+              {
+                "ability": "MOVE",
+                "target": "(39.73681640625, 115.73291015625)",
+                "target_point": {
+                  "x": 39.73681640625,
+                  "y": 115.73291015625
+                },
+                "target_tag": null
+              }
+            ]
+          }
+        ],
+        "current_enemies": [
+          {
+            "ref": "4311220227",
+            "owner": 1,
+            "type": "zerg/zergling",
+            "pos": [
+              37.92236328125,
+              125.51416015625
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4387766273",
+            "owner": 1,
+            "type": "unknown/changelingmarine",
+            "pos": [
+              41.08935546875,
+              115.785400390625
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4368629761",
+            "owner": 1,
+            "type": "zerg/drone",
+            "pos": [
+              29.372314453125,
+              115.8779296875
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4357619713",
+            "owner": 1,
+            "type": "zerg/drone",
+            "pos": [
+              29.36279296875,
+              118.63134765625
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4378066947",
+            "owner": 1,
+            "type": "unknown/larva",
+            "pos": [
+              32.63037109375,
+              110.328857421875
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4380950530",
+            "owner": 1,
+            "type": "zerg/drone",
+            "pos": [
+              31.9287109375,
+              118.66845703125
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4385144833",
+            "owner": 1,
+            "type": "zerg/overlord",
+            "pos": [
+              36.978271484375,
+              131.61376953125
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4358668290",
+            "owner": 1,
+            "type": "unknown/larva",
+            "pos": [
+              31.35205078125,
+              110.353515625
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4371775490",
+            "owner": 1,
+            "type": "unknown/larva",
+            "pos": [
+              30.0546875,
+              110.72119140625
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4363649025",
+            "owner": 1,
+            "type": "zerg/queen",
+            "pos": [
+              37.03857421875,
+              128.11083984375
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4386193410",
+            "owner": 1,
+            "type": "unknown/changelingmarine",
+            "pos": [
+              40.56005859375,
+              113.9267578125
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4370202627",
+            "owner": 1,
+            "type": "zerg/overlord",
+            "pos": [
+              39.427734375,
+              132.052490234375
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4367319042",
+            "owner": 1,
+            "type": "zerg/overlord",
+            "pos": [
+              39.01904296875,
+              130.408447265625
+            ],
+            "orders": []
+          },
+          {
+            "ref": "4353687553",
+            "owner": 1,
+            "type": "zerg/drone",
+            "pos": [
+              30.6875,
+              119.62841796875
+            ],
+            "orders": []
+          }
+        ]
+      }
+    }
+  ]
+}

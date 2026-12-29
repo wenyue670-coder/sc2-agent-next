@@ -1,0 +1,1071 @@
+[
+  {
+    "case": "adaptive-04",
+    "t": 354.64285714285717,
+    "unit": {
+      "ref": "4362600449",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        141.194091796875,
+        60.68017578125
+      ],
+      "orders": [
+        {
+          "ability": "ATTACK",
+          "target": "4354211846",
+          "target_point": null,
+          "target_tag": 4354211846
+        },
+        {
+          "ability": "ATTACK",
+          "target": "(142.5, 33.5)",
+          "target_point": {
+            "x": 142.5,
+            "y": 33.5
+          },
+          "target_tag": null
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 259.2857142857143,
+        "seen": 354.4642857142857
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 349.28571428571433,
+        "seen": null
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 354.28571428571433,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4379639810",
+      "4368629762"
+    ],
+    "unexplained_target_identity": true
+  },
+  {
+    "case": "adaptive-04",
+    "t": 354.64285714285717,
+    "unit": {
+      "ref": "4370989058",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        139.807373046875,
+        57.812744140625
+      ],
+      "orders": [
+        {
+          "ability": "ATTACK",
+          "target": "4354211846",
+          "target_point": null,
+          "target_tag": 4354211846
+        },
+        {
+          "ability": "ATTACK",
+          "target": "(142.5, 33.5)",
+          "target_point": {
+            "x": 142.5,
+            "y": 33.5
+          },
+          "target_tag": null
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 259.2857142857143,
+        "seen": 354.4642857142857
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 349.28571428571433,
+        "seen": null
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 354.28571428571433,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4379639810",
+      "4368629762"
+    ],
+    "unexplained_target_identity": true
+  },
+  {
+    "case": "adaptive-04",
+    "t": 354.64285714285717,
+    "unit": {
+      "ref": "4359454723",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        143.123291015625,
+        55.19482421875
+      ],
+      "orders": [
+        {
+          "ability": "ATTACK",
+          "target": "4354211846",
+          "target_point": null,
+          "target_tag": 4354211846
+        },
+        {
+          "ability": "ATTACK",
+          "target": "(142.5, 33.5)",
+          "target_point": {
+            "x": 142.5,
+            "y": 33.5
+          },
+          "target_tag": null
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 259.2857142857143,
+        "seen": 354.4642857142857
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 349.28571428571433,
+        "seen": null
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 354.28571428571433,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4379639810",
+      "4368629762"
+    ],
+    "unexplained_target_identity": true
+  },
+  {
+    "case": "adaptive-04",
+    "t": 354.64285714285717,
+    "unit": {
+      "ref": "4374659074",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        140.093505859375,
+        59.84375
+      ],
+      "orders": [
+        {
+          "ability": "ATTACK",
+          "target": "4354211846",
+          "target_point": null,
+          "target_tag": 4354211846
+        },
+        {
+          "ability": "ATTACK",
+          "target": "(142.5, 33.5)",
+          "target_point": {
+            "x": 142.5,
+            "y": 33.5
+          },
+          "target_tag": null
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 259.2857142857143,
+        "seen": 354.4642857142857
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 349.28571428571433,
+        "seen": null
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 354.28571428571433,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4379639810",
+      "4368629762"
+    ],
+    "unexplained_target_identity": true
+  },
+  {
+    "case": "adaptive-04",
+    "t": 354.64285714285717,
+    "unit": {
+      "ref": "4371251203",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        138.083251953125,
+        56.09521484375
+      ],
+      "orders": [
+        {
+          "ability": "ATTACK",
+          "target": "4354211846",
+          "target_point": null,
+          "target_tag": 4354211846
+        },
+        {
+          "ability": "ATTACK",
+          "target": "(142.5, 33.5)",
+          "target_point": {
+            "x": 142.5,
+            "y": 33.5
+          },
+          "target_tag": null
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 259.2857142857143,
+        "seen": 354.4642857142857
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 349.28571428571433,
+        "seen": null
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 354.28571428571433,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4379639810",
+      "4368629762"
+    ],
+    "unexplained_target_identity": true
+  },
+  {
+    "case": "adaptive-04",
+    "t": 354.64285714285717,
+    "unit": {
+      "ref": "4373086210",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        141.696533203125,
+        54.65380859375
+      ],
+      "orders": [
+        {
+          "ability": "ATTACK",
+          "target": "4354211846",
+          "target_point": null,
+          "target_tag": 4354211846
+        },
+        {
+          "ability": "ATTACK",
+          "target": "(142.5, 33.5)",
+          "target_point": {
+            "x": 142.5,
+            "y": 33.5
+          },
+          "target_tag": null
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 259.2857142857143,
+        "seen": 354.4642857142857
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 349.28571428571433,
+        "seen": null
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 354.28571428571433,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4379639810",
+      "4368629762"
+    ],
+    "unexplained_target_identity": true
+  },
+  {
+    "case": "adaptive-04",
+    "t": 354.64285714285717,
+    "unit": {
+      "ref": "4373610498",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        138.083984375,
+        55.18896484375
+      ],
+      "orders": [
+        {
+          "ability": "ATTACK",
+          "target": "4354211846",
+          "target_point": null,
+          "target_tag": 4354211846
+        },
+        {
+          "ability": "ATTACK",
+          "target": "(142.5, 33.5)",
+          "target_point": {
+            "x": 142.5,
+            "y": 33.5
+          },
+          "target_tag": null
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 259.2857142857143,
+        "seen": 354.4642857142857
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 349.28571428571433,
+        "seen": null
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 354.28571428571433,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4379639810",
+      "4368629762"
+    ],
+    "unexplained_target_identity": true
+  },
+  {
+    "case": "adaptive-04",
+    "t": 354.64285714285717,
+    "unit": {
+      "ref": "4369940484",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        139.53369140625,
+        59.36474609375
+      ],
+      "orders": [
+        {
+          "ability": "ATTACK",
+          "target": "4354211846",
+          "target_point": null,
+          "target_tag": 4354211846
+        },
+        {
+          "ability": "ATTACK",
+          "target": "(142.5, 33.5)",
+          "target_point": {
+            "x": 142.5,
+            "y": 33.5
+          },
+          "target_tag": null
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 259.2857142857143,
+        "seen": 354.4642857142857
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 349.28571428571433,
+        "seen": null
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 354.28571428571433,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4379639810",
+      "4368629762"
+    ],
+    "unexplained_target_identity": true
+  },
+  {
+    "case": "adaptive-04",
+    "t": 354.64285714285717,
+    "unit": {
+      "ref": "4370726915",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        138.208984375,
+        54.51171875
+      ],
+      "orders": [
+        {
+          "ability": "ATTACK",
+          "target": "4354211846",
+          "target_point": null,
+          "target_tag": 4354211846
+        },
+        {
+          "ability": "ATTACK",
+          "target": "(142.5, 33.5)",
+          "target_point": {
+            "x": 142.5,
+            "y": 33.5
+          },
+          "target_tag": null
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 259.2857142857143,
+        "seen": 354.4642857142857
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 349.28571428571433,
+        "seen": null
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 354.28571428571433,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4379639810",
+      "4368629762"
+    ],
+    "unexplained_target_identity": true
+  },
+  {
+    "case": "adaptive-06",
+    "t": 370.3571428571429,
+    "unit": {
+      "ref": "4378329089",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        132.245361328125,
+        43.90673828125
+      ],
+      "orders": [
+        {
+          "ability": "ATTACK",
+          "target": "4366532610",
+          "target_point": null,
+          "target_tag": 4366532610
+        },
+        {
+          "ability": "HOLDPOSITION",
+          "target": "0",
+          "target_point": null,
+          "target_tag": 0
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "MOVE",
+        "target": [
+          "point",
+          [
+            123.5,
+            32.5
+          ]
+        ],
+        "created": 323.03571428571433,
+        "seen": 365.89285714285717
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            123.5,
+            32.5
+          ]
+        ],
+        "created": 366.0714285714286,
+        "seen": 367.3214285714286
+      },
+      {
+        "ability": "HOLDPOSITION",
+        "target": null,
+        "created": 366.78571428571433,
+        "seen": 370.17857142857144
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            123.5,
+            32.5
+          ]
+        ],
+        "created": 367.3214285714286,
+        "seen": null
+      },
+      {
+        "ability": "HOLDPOSITION",
+        "target": null,
+        "created": 367.5,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4366532610",
+      "4369678337",
+      "4364435457",
+      "4364959745",
+      "4369940481",
+      "4365221889",
+      "4367056898",
+      "4365746177",
+      "4363649025",
+      "4362862593",
+      "4366008321",
+      "4369154049",
+      "4363386881",
+      "4362600449",
+      "4364697601"
+    ],
+    "unexplained_target_identity": false
+  },
+  {
+    "case": "fixed-06",
+    "t": 844.2857142857143,
+    "unit": {
+      "ref": "4369416199",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        141.41455078125,
+        35.362548828125
+      ],
+      "orders": [
+        {
+          "ability": "MOVE",
+          "target": "(142.063232421875, 32.931396484375)",
+          "target_point": {
+            "x": 142.063232421875,
+            "y": 32.931396484375
+          },
+          "target_tag": null
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 800.3571428571429,
+        "seen": 844.1071428571429
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 835.3571428571429,
+        "seen": null
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 840.3571428571429,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4360241153",
+      "4356308995"
+    ],
+    "unexplained_target_identity": false
+  },
+  {
+    "case": "adaptive-07",
+    "t": 372.5,
+    "unit": {
+      "ref": "4366270465",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        42.8671875,
+        126.813720703125
+      ],
+      "orders": [
+        {
+          "ability": "ATTACK",
+          "target": "4368105474",
+          "target_point": null,
+          "target_tag": 4368105474
+        },
+        {
+          "ability": "HOLDPOSITION",
+          "target": "0",
+          "target_point": null,
+          "target_tag": 0
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "MOVE",
+        "target": [
+          "point",
+          [
+            52.5,
+            139.5
+          ]
+        ],
+        "created": 323.39285714285717,
+        "seen": 365.89285714285717
+      },
+      {
+        "ability": "HOLDPOSITION",
+        "target": null,
+        "created": 366.0714285714286,
+        "seen": 372.3214285714286
+      },
+      {
+        "ability": "HOLDPOSITION",
+        "target": null,
+        "created": 367.8571428571429,
+        "seen": null
+      },
+      {
+        "ability": "HOLDPOSITION",
+        "target": null,
+        "created": 370.3571428571429,
+        "seen": null
+      },
+      {
+        "ability": "HOLDPOSITION",
+        "target": null,
+        "created": 371.42857142857144,
+        "seen": null
+      },
+      {
+        "ability": "HOLDPOSITION",
+        "target": null,
+        "created": 372.14285714285717,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4364697601",
+      "4368105474",
+      "4364435457",
+      "4363124737",
+      "4365484035",
+      "4364959745",
+      "4369154049",
+      "4367056898",
+      "4371251203",
+      "4362076162",
+      "4374659074",
+      "4374921217",
+      "4366532610",
+      "4362862594",
+      "4365221889"
+    ],
+    "unexplained_target_identity": false
+  },
+  {
+    "case": "adaptive-07",
+    "t": 372.5,
+    "unit": {
+      "ref": "4361289731",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        42.504638671875,
+        126.203125
+      ],
+      "orders": [
+        {
+          "ability": "ATTACK",
+          "target": "4368105474",
+          "target_point": null,
+          "target_tag": 4368105474
+        },
+        {
+          "ability": "HOLDPOSITION",
+          "target": "0",
+          "target_point": null,
+          "target_tag": 0
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "MOVE",
+        "target": [
+          "point",
+          [
+            52.5,
+            139.5
+          ]
+        ],
+        "created": 323.39285714285717,
+        "seen": 365.89285714285717
+      },
+      {
+        "ability": "HOLDPOSITION",
+        "target": null,
+        "created": 366.0714285714286,
+        "seen": 372.3214285714286
+      },
+      {
+        "ability": "HOLDPOSITION",
+        "target": null,
+        "created": 367.8571428571429,
+        "seen": null
+      },
+      {
+        "ability": "HOLDPOSITION",
+        "target": null,
+        "created": 370.3571428571429,
+        "seen": null
+      },
+      {
+        "ability": "HOLDPOSITION",
+        "target": null,
+        "created": 371.42857142857144,
+        "seen": null
+      },
+      {
+        "ability": "HOLDPOSITION",
+        "target": null,
+        "created": 372.14285714285717,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4364697601",
+      "4368105474",
+      "4364435457",
+      "4363124737",
+      "4365484035",
+      "4364959745",
+      "4369154049",
+      "4367056898",
+      "4371251203",
+      "4362076162",
+      "4374659074",
+      "4374921217",
+      "4366532610",
+      "4362862594",
+      "4365221889"
+    ],
+    "unexplained_target_identity": false
+  },
+  {
+    "case": "fixed-09",
+    "t": 631.9642857142858,
+    "unit": {
+      "ref": "4370464770",
+      "owner": 0,
+      "type": "terran/marine",
+      "pos": [
+        139.562255859375,
+        33.87646484375
+      ],
+      "orders": [
+        {
+          "ability": "MOVE",
+          "target": "(143.4931640625, 33.3798828125)",
+          "target_point": {
+            "x": 143.4931640625,
+            "y": 33.3798828125
+          },
+          "target_tag": null
+        }
+      ]
+    },
+    "expectations": [
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 511.6071428571429,
+        "seen": 631.7857142857143
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 622.1428571428572,
+        "seen": null
+      },
+      {
+        "ability": "ATTACK",
+        "target": [
+          "point",
+          [
+            142.5,
+            33.5
+          ]
+        ],
+        "created": 627.1428571428572,
+        "seen": null
+      }
+    ],
+    "hostile_refs": [
+      "4352376835",
+      "4353163270",
+      "4352114691",
+      "4352901127",
+      "4359979010",
+      "4353687554",
+      "4367843334"
+    ],
+    "unexplained_target_identity": false
+  }
+]

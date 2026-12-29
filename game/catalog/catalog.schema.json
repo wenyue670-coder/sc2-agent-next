@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sc2-agent-next.local/schemas/catalog.schema.json",
+  "title": "SC2 type catalog",
+  "description": "One race data file: stable type IDs plus driver mapping and zh localization. See ADR-0002.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "catalog_schema_version",
+    "race",
+    "units",
+    "buildings",
+    "upgrades"
+  ],
+  "properties": {
+    "catalog_schema_version": { "const": 1 },
+    "race": { "enum": ["terran", "protoss", "zerg"] },
+    "display_name_zh": { "type": "string", "minLength": 1 },
+    "aliases_zh": { "$ref": "#/$defs/string_list" },
+    "units": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/unit_entry" }
+    },
+    "buildings": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/building_entry" }
+    },
+    "upgrades": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/upgrade_entry" }
+    }
+  },
+  "$defs": {
+    "stable_id": {
+      "type": "string",
+      "pattern": "^(terran|protoss|zerg)/[a-z][a-z0-9_]*$"
+    },
+    "costs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["minerals", "vespene"],
+      "properties": {
+        "minerals": { "type": "number", "minimum": 0 },
+        "vespene": { "type": "number", "minimum": 0 }
+      }
+    },
+    "string_list": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "common_entry": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "sc2_name",
+        "display_name_zh",
+        "description_zh",
+        "aliases_zh",
+        "roles",
+        "capabilities",
+        "tags",
+        "costs"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/stable_id" },
+        "kind": {
+          "enum": ["worker", "army", "structure", "addon", "upgrade"]
+        },
+        "sc2_name": { "type": "string", "minLength": 1 },
+        "display_name_zh": { "type": "string", "minLength": 1 },
+        "description_zh": { "type": "string" },
+        "aliases_zh": { "$ref": "#/$defs/string_list" },
+        "roles": { "$ref": "#/$defs/string_list" },
+        "capabilities": { "$ref": "#/$defs/string_list" },
+        "tags": { "$ref": "#/$defs/string_list" },
+        "costs": { "$ref": "#/$defs/costs" },
+        "supply_cost": { "type": ["integer", "null"], "minimum": 0 },
+        "build_time": { "type": ["number", "null"], "minimum": 0 },
+        "produced_by": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/stable_id" }
+        },
+        "requires": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/stable_id" }
+        },
+        "requires_addon": {
+          "type": ["string", "null"],
+          "enum": ["techlab", "reactor", null]
+        },
+        "production_ability": { "type": ["string", "null"] },
+        "layers_provided": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["layer_id"],
+            "properties": {
+              "layer_id": { "type": "string", "minLength": 1 },
+              "radius": { "type": ["number", "null"], "minimum": 0 }
+            }
+          }
+        },
+        "layers_required": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "unit_entry": {
+      "type": "object",
+      "allOf": [
+        { "$ref": "#/$defs/common_entry" },
+        {
+          "properties": {
+            "kind": { "enum": ["worker", "army"] },
+            "supply_provided": { "type": "integer", "minimum": 0 }
+          },
+          "required": [
+            "produced_by",
+            "requires",
+            "requires_addon",
+            "production_ability"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "building_entry": {
+      "type": "object",
+      "allOf": [
+        { "$ref": "#/$defs/common_entry" },
+        {
+          "properties": {
+            "kind": { "enum": ["structure", "addon"] },
+            "footprint_size": { "type": "integer", "minimum": 1, "maximum": 10 },
+            "place_on_geyser": { "type": "boolean" },
+            "requires_power": { "type": "boolean" },
+            "is_addon": { "type": "boolean" },
+            "addon_of": {
+              "anyOf": [
+                { "$ref": "#/$defs/stable_id" },
+                { "type": "null" }
+              ]
+            },
+            "morphs_from": {
+              "anyOf": [
+                { "$ref": "#/$defs/stable_id" },
+                { "type": "null" }
+              ]
+            },
+            "supply_provided": { "type": "integer", "minimum": 0 }
+          },
+          "required": [
+            "produced_by",
+            "requires",
+            "production_ability",
+            "footprint_size",
+            "place_on_geyser",
+            "requires_power",
+            "is_addon",
+            "addon_of",
+            "morphs_from",
+            "supply_provided"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "upgrade_entry": {
+      "type": "object",
+      "allOf": [
+        { "$ref": "#/$defs/common_entry" },
+        {
+          "properties": {
+            "kind": { "const": "upgrade" },
+            "researched_from": {
+              "type": "array",
+              "items": { "$ref": "#/$defs/stable_id" }
+            },
+            "requires_techlab": { "type": "boolean" },
+            "research_ability": { "type": ["string", "null"] }
+          },
+          "required": [
+            "researched_from",
+            "requires_techlab",
+            "research_ability"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  }
+}
