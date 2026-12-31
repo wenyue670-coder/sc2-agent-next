@@ -2,6 +2,8 @@
 
 **《星际争霸 II》本地指挥台。** 引擎负责运营和进攻，你可以接管小队、用中文下令，或让大模型参与决策。
 
+我已经停止维护这个项目，源码和预览版留在这里，供大家试用和参考。接着改之前，建议先看一眼[已知问题](#已知问题)。
+
 [![下载 Windows 一键启动包（64 位，59.6 MB）](docs/media/download-windows.svg)](https://github.com/wenyue670-coder/sc2-agent-next/releases/download/v0.2.0a3/SC2-Agent-Next-0.2.0a3-Win64.zip)
 
 **[直接下载 ZIP](https://github.com/wenyue670-coder/sc2-agent-next/releases/download/v0.2.0a3/SC2-Agent-Next-0.2.0a3-Win64.zip)**　·　Windows 10 / 11 x64　·　[v0.2.0a3 预览版说明与校验值](https://github.com/wenyue670-coder/sc2-agent-next/releases/tag/v0.2.0a3)
@@ -90,6 +92,22 @@ py -3.12 -m venv .venv
 一键启动包可在启动器中打开「模型设置」。从源码按默认端口启动时，打开[连接设置](http://127.0.0.1:8000/setup)，填写兼容接口的服务地址、模型名和密钥，保存后重启。也可以用进程环境变量 `OPENAI_BASE_URL`、`LLM_MODEL` 和 `OPENAI_API_KEY`。不要把密钥写进源码或问题报告。
 
 启用外部模型会将相关指挥文本、战况摘要或候选项发送给选定服务，可能产生费用。自动委托需要在页面上确认开启。战况变化时，引擎可拒绝过时建议。详见[界面与回退](docs/COMMAND.md)和[隐私说明](SECURITY.md)。
+
+## 已知问题
+
+如果有人接手，我建议先看前两项。
+
+- **升级 `burnysc2` 可能影响原生画面和外部客户端连接。** [画面推流](browser/command_runtime/stream.py)绕过了 `driver/`，直接替换了 `burnysc2` 的私有方法 `Client._execute`。[外部客户端适配](driver/external_sc2.py)也改写了进程的启动和清理逻辑。[架构测试](tests/architecture/test_imports.py)对 SDK 导入的限制只覆盖了 `game/`，漏掉了推流这条路径。建议把推流适配移到 `driver/`，由 `core/` 接入，再补上导入检查和兼容性测试。
+
+- **同一句中文指令，两个入口可能理解得不一样。** [经典指挥舱](agent/intent_heuristics.py)和[新版指挥中心](agent/local_preview.py)各有一套处理否定和分句的规则，改一边容易漏掉另一边。可以让两个入口共用一组测试。比如输入「先别进攻，等援军到了再打」，先检查两边会不会把它当成立即进攻的命令。
+
+- **有些函数管得太多。** [真机驱动](driver/real_game_port.py)把指令分发、单位映射和调试逻辑放在同一个工厂函数里。[战役推进](core/campaign.py)的 `Campaign.update()` 既判断局势，又改写战役状态。可以先拆出局势判断，单独写测试。拆驱动时要保留 SDK 的延迟加载，否则没装 `burnysc2` 可能连模块都导入不了。
+
+- **目录名容易把人带错路。** [`planner/`](planner/) 推算经济和生产时间线，[`planning/`](planning/) 才负责战役和任务规划。前者改叫 `projection/` 会清楚得多。[`core/`](core/) 里的配置、进程管理、对局主循环和指令处理也值得分开整理。
+
+那我为什么不修？
+
+**懒得修了。**
 
 ## 开发与离线验证
 
